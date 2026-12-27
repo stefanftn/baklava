@@ -23,7 +23,7 @@ Polja: `id, order, title, short` (najviše oko 10 slova, staje na pločicu)`, em
 | kind | polja |
 |---|---|
 | `cover` | `title, text` (crta se amblem priče) |
-| bez `kind` | `title, text`, pa `art` ili `image` (`"fit": "contain"` kad slika ne sme da se seče: portreti, minijature, predmeti) |
+| bez `kind` | `title, text`, pa `art` ili `image` (`"fit": "contain"` kad slika ne sme da se seče: portreti, minijature, predmeti; `"fit": "left"` kad je lice uz levu ivicu) |
 | `compare` | `before` i `after`: `{label, art ili image}`, obe slike istog kadra; klizač |
 | `layers` | `art` sa delovima `data-part="0..n"`, `layers: [{label, text}]` |
 | `guess` | `title` je pitanje, `art` ili `image`, `options` (3), `answer` (od 0), `reveal` |
