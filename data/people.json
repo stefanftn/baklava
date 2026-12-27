@@ -23,10 +23,14 @@
   "tag": "Legenda",
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "t",
-   "trim": "w",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "tree"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -56,9 +60,10 @@
   "look": {
    "hat": "bigturban",
    "beard": 2,
-   "robe": "k",
+   "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k"
   }
  },
  {
@@ -90,9 +95,10 @@
   "look": {
    "hat": "bigturban",
    "beard": 2,
-   "robe": "m",
+   "robe": "k",
    "trim": "w",
-   "bg": "l"
+   "bg": "l",
+   "beardc": "w"
   }
  },
  {
@@ -124,10 +130,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "bolt"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -136,7 +146,7 @@
   "native": "I. Mehmed",
   "group": "sultan",
   "no": 5,
-  "born": "oko 1386.",
+  "born": "1386. ili 1387.",
   "died": "1421.",
   "reign": [
    [
@@ -156,7 +166,10 @@
    "beard": 1,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "leaf"
+   ]
   }
  },
  {
@@ -194,8 +207,9 @@
    "hat": "bigturban",
    "beard": 1,
    "robe": "m",
-   "trim": "w",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "beardc": "k"
   }
  },
  {
@@ -219,7 +233,7 @@
   "father": "murad-ii",
   "mother": "Huma-hatun",
   "role": "7. osmanski sultan, zvani Osvajač",
-  "text": "Sa dvadeset i jednom godinom osvaja grad koji je odoleo desetinama opsada. Sebe zove i rimskim carem. Skuplja rukopise na grčkom i latinskom, a iz Venecije poziva slikara Đentilea Belinija da mu naslika portret. Portret i danas postoji.",
+  "text": "Sa dvadeset i jednom godinom osvaja grad koji je odoleo mnogim opsadama. Sebe zove i rimskim carem. Skuplja rukopise na grčkom i latinskom, a iz Venecije poziva slikara Đentilea Belinija da mu naslika portret. Portret i danas postoji.",
   "sources": [
    "w-mehmed-ii"
   ],
@@ -232,9 +246,13 @@
   "look": {
    "hat": "bigturban",
    "beard": 1,
-   "robe": "r",
+   "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "with": [
+    "rose"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -263,7 +281,8 @@
    "beard": 2,
    "robe": "t",
    "trim": "k",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w"
   }
  },
  {
@@ -292,10 +311,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
    "trim": "r",
-   "bg": "l"
+   "bg": "l",
+   "moustache": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -332,7 +355,12 @@
    "beard": 2,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w",
+   "with": [
+    "cintamani"
+   ],
+   "cap": "tall"
   }
  },
  {
@@ -365,10 +393,11 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "r",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "p"
   }
  },
  {
@@ -388,7 +417,7 @@
   "father": "selim-ii",
   "mother": "nurbanu",
   "role": "12. osmanski sultan",
-  "text": "Godinama je veran samo jednoj ženi, Safiji, na veliko nezadovoljstvo majke Nurbanu. Kasnije ih je u haremu bilo mnogo. Iz palate skoro da ne izlazi. U Topkapiju ostavlja odaju obloženu najlepšim izničkim pločicama, kraj fontane koja skriva razgovore.",
+  "text": "Godinama je veran samo jednoj ženi, Safiji, na veliko nezadovoljstvo majke Nurbanu. Kasnije ih je u haremu bilo mnogo. Iz palate skoro da ne izlazi. U Topkapiju ostavlja odaju obloženu najlepšim izničkim pločicama.",
   "sources": [
    "w-murad-iii"
   ],
@@ -403,7 +432,11 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "l"
+   "bg": "l",
+   "with": [
+    "plume"
+   ],
+   "beardc": "m"
   }
  },
  {
@@ -431,8 +464,12 @@
    "hat": "bigturban",
    "beard": 2,
    "robe": "m",
-   "trim": "k",
-   "bg": "p"
+   "trim": "w",
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -452,7 +489,7 @@
   "father": "mehmed-iii",
   "mother": "Handan-sultan",
   "role": "14. osmanski sultan",
-  "text": "Na presto dolazi sa trinaest godina i prvi prekida običaj da novi sultan pobije braću. Gradi Plavu džamiju tačno naspram Aja Sofije. Ima šest minareta, a toliko je tada imala samo džamija u Meki. Zato je, kažu, u Meku poslao pare za sedmi.",
+  "text": "Na presto dolazi sa trinaest godina i prvi prekida običaj da novi sultan pobije braću. Gradi Plavu džamiju tačno naspram Aja Sofije. Ima šest minareta, a toliko je tada imala samo džamija u Meki. Priča kaže da je zato u Meku poslao pare za sedmi.",
   "sources": [
    "w-ahmed-i"
   ],
@@ -461,11 +498,15 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
-  }
+   "bg": "p",
+   "with": [
+    "dome"
+   ]
+  },
+  "tag": "Istorija i legenda"
  },
  {
   "id": "mustafa-i",
@@ -473,7 +514,7 @@
   "native": "I. Mustafa",
   "group": "sultan",
   "no": 15,
-  "born": "oko 1600.",
+  "born": "1601. ili 1602.",
   "died": "1639.",
   "reign": [
    [
@@ -496,8 +537,11 @@
    "hat": "bigturban",
    "beard": 1,
    "robe": "w",
-   "trim": "t",
-   "bg": "p"
+   "trim": "m",
+   "bg": "p",
+   "with": [
+    "coins"
+   ]
   }
  },
  {
@@ -524,9 +568,12 @@
   "look": {
    "hat": "bigturban",
    "beard": 0,
-   "robe": "r",
+   "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -546,7 +593,7 @@
   "father": "ahmed-i",
   "mother": "kosem",
   "role": "17. osmanski sultan",
-  "text": "Kao dete vlada pod majkom Kosem. Kad poraste, uzima vlast gvozdenom rukom. Zabranjuje duvan, zatvara kafane, a kazna je smrt. Svojevremeno je i sam voleo vino. Umire sa 27 godina, a za sobom ostavlja red i strah.",
+  "text": "Kao dete vlada pod majkom Kosem. Kad poraste, uzima vlast gvozdenom rukom. Zabranjuje duvan, zatvara kafane, a kazna je smrt. A i sam je voleo da popije. Umire sa 27 godina, a za sobom ostavlja red i strah.",
   "sources": [
    "w-murad-iv"
   ],
@@ -555,10 +602,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "k",
    "trim": "r",
-   "bg": "l"
+   "bg": "l",
+   "with": [
+    "mace"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -587,10 +638,11 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
-   "robe": "m",
+   "beard": 1,
+   "robe": "w",
    "trim": "r",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k"
   }
  },
  {
@@ -621,8 +673,11 @@
    "hat": "bigturban",
    "beard": 1,
    "robe": "t",
-   "trim": "k",
-   "bg": "p"
+   "trim": "w",
+   "bg": "p",
+   "with": [
+    "bow"
+   ]
   }
  },
  {
@@ -651,7 +706,8 @@
    "beard": 2,
    "robe": "w",
    "trim": "k",
-   "bg": "p"
+   "bg": "l",
+   "beardc": "w"
   }
  },
  {
@@ -660,7 +716,7 @@
   "native": "II. Ahmed",
   "group": "sultan",
   "no": 21,
-  "born": "1643.",
+  "born": "1642. ili 1643.",
   "died": "1695.",
   "reign": [
    [
@@ -680,7 +736,8 @@
    "beard": 2,
    "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w"
   }
  },
  {
@@ -700,7 +757,7 @@
   "father": "mehmed-iv",
   "mother": "gulnus",
   "role": "22. osmanski sultan",
-  "text": "Poslednji sultan koji lično predvodi vojsku. Kod Sente 1697, na Tisi, gubi i bitku i velikog vezira. Dve godine kasnije mir se potpisuje u Sremskim Karlovcima. Da bi sve strane ušle istovremeno, tamo je, priča se, sagrađena kuća sa četvora vrata.",
+  "text": "Hoće da vrati izgubljene zemlje, pa lično predvodi vojsku. Kod Sente 1697, na Tisi, gubi i bitku i velikog vezira. Dve godine kasnije mir se potpisuje u Sremskim Karlovcima, i carstvo ostaje bez Ugarske.",
   "sources": [
    "w-mustafa-ii"
   ],
@@ -709,7 +766,11 @@
    "beard": 2,
    "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -736,9 +797,13 @@
   "look": {
    "hat": "bigturban",
    "beard": 1,
-   "robe": "r",
-   "trim": "t",
-   "bg": "l"
+   "robe": "m",
+   "trim": "w",
+   "bg": "l",
+   "with": [
+    "tulip"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -758,7 +823,7 @@
   "father": "mustafa-ii",
   "mother": "Saliha-sultan",
   "role": "24. osmanski sultan",
-  "text": "Dolazi na vlast u pobuni, a zatim mirno upokorava pobunjenike. Voli knjige: otvara biblioteku u Aja Sofiji sa četiri hiljade rukopisa i dolazi tamo da sluša čitanje. Umire na konju, vraćajući se sa molitve.",
+  "text": "Dolazi na vlast u pobuni, a godinu dana kasnije vođu pobune daje da zadave. Voli knjige: otvara biblioteku u Aja Sofiji sa četiri hiljade rukopisa i dolazi tamo da sluša čitanje. Umire na konju, vraćajući se sa molitve.",
   "sources": [
    "w-mahmud-i"
   ],
@@ -767,7 +832,10 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "book"
+   ]
   }
  },
  {
@@ -796,7 +864,8 @@
    "beard": 2,
    "robe": "m",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w"
   }
  },
  {
@@ -828,7 +897,11 @@
    "beard": 2,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -857,7 +930,11 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -884,9 +961,13 @@
   "look": {
    "hat": "bigturban",
    "beard": 2,
-   "robe": "r",
+   "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "flute"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -912,10 +993,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "moustache": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -935,19 +1020,25 @@
   "father": "abdul-hamid-i",
   "mother": "Nakšidil-sultan",
   "role": "30. osmanski sultan, reformator",
-  "text": "Život mu spasava sluškinja Dževri. Ubicama u oči baca pepeo, a princ beži preko krova. Osamnaest godina čeka, pa 1826. za jedan dan ukida janičare. Uvodi fes umesto turbana, novine i školu za lekare.",
+  "text": "Život mu spasava sluškinja Dževri. Ubicama u oči baca pepeo, a princ beži preko krova. Osamnaest godina čeka, pa 1826. ukida janičare. Vojnicima i činovnicima stavlja fes umesto turbana i pokreće prve novine na turskom.",
   "sources": [
    "w-mahmud-ii"
   ],
   "consorts": [
-   "bezmialem"
+   "bezmialem",
+   "pertevnijal"
   ],
   "look": {
    "hat": "fez",
-   "beard": 2,
+   "beard": 1,
    "robe": "k",
-   "trim": "r",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "uniform",
+    "sash"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -975,8 +1066,12 @@
    "hat": "fez",
    "beard": 1,
    "robe": "k",
-   "trim": "t",
-   "bg": "l"
+   "trim": "k",
+   "bg": "l",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1003,9 +1098,13 @@
   "look": {
    "hat": "fez",
    "beard": 2,
-   "robe": "m",
-   "trim": "r",
-   "bg": "p"
+   "robe": "k",
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -1025,16 +1124,20 @@
   "father": "abdul-medzid-i",
   "mother": "Ševkefza-sultan",
   "role": "33. osmanski sultan",
-  "text": "Sultan samo 93 dana, najkraće od svih. Obrazovan i osetljiv, slomi se pod pritiskom i brat ga zameni na prestolu. Ostatak života, 28 godina, provodi zatvoren u palati Čiragan, gde svira klavir i komponuje.",
+  "text": "Sultan samo 93 dana, najkraće od svih. Obrazovan i osetljiv, slomi se pod pritiskom i brat ga zameni na prestolu. Ostatak života, 28 godina, provodi zatvoren u palati Čiragan. Pristalice su tri puta pokušale da ga oslobode.",
   "sources": [
    "w-murad-v"
   ],
   "look": {
    "hat": "fez",
-   "beard": 1,
+   "beard": 0,
    "robe": "t",
-   "trim": "k",
-   "bg": "p"
+   "trim": "t",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "moustache": "k"
   }
  },
  {
@@ -1061,9 +1164,13 @@
   "look": {
    "hat": "fez",
    "beard": 2,
-   "robe": "k",
-   "trim": "w",
-   "bg": "p"
+   "robe": "m",
+   "trim": "m",
+   "bg": "l",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1089,10 +1196,14 @@
   ],
   "look": {
    "hat": "fez",
-   "beard": 2,
+   "beard": 1,
    "robe": "t",
-   "trim": "w",
-   "bg": "p"
+   "trim": "t",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -1121,10 +1232,14 @@
   ],
   "look": {
    "hat": "fez",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
-   "trim": "t",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "moustache": "m"
   }
  },
  {
@@ -1148,8 +1263,13 @@
    "beard": 2,
    "robe": "m",
    "trim": "w",
-   "bg": "p"
-  }
+   "bg": "p",
+   "with": [
+    "palette"
+   ],
+   "beardc": "w"
+  },
+  "mother": "Hajranidil-kadin"
  },
  {
   "id": "nilufer",
@@ -1158,8 +1278,8 @@
   "group": "zene",
   "role": "žena sultana Orhana, majka Murata I",
   "born": null,
-  "died": "oko 1383.",
-  "text": "Po predanju je bila Vizantinka Holofira, nevesta oteta sa svadbe u Biledžiku. Istoričari misle da su se tu pomešale dve različite žene. Sigurno je samo da je bila majka Murata Prvog i da se o njoj pričalo sa poštovanjem.",
+  "died": "oko 1363. ili 1380.",
+  "text": "Po predanju je bila Vizantinka Holofira, nevesta oteta sa svadbe u Biledžiku. Istoričari misle da su se tu pomešale priče o drugim ženama. Sigurno je samo da je bila majka Murata Prvog.",
   "sources": [
    "w-nilufer-hatun"
   ],
@@ -1169,7 +1289,8 @@
    "beard": 0,
    "robe": "l",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "t"
   }
  },
  {
@@ -1178,7 +1299,7 @@
   "native": "Hafsa Sultan",
   "group": "zene",
   "role": "majka Sulejmana Veličanstvenog",
-  "born": null,
+  "born": "1478. ili 1479.",
   "died": "1534.",
   "text": "Prva majka sultana čije se ime pominje sa titulom valide. Dok je Sulejman mlad princ u Manisi, ona je uz njega i vodi njegov dvor. Kad on postane sultan, njena reč se u palati sluša odmah posle njegove.",
   "sources": [
@@ -1189,7 +1310,8 @@
    "beard": 0,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "w"
   }
  },
  {
@@ -1198,7 +1320,7 @@
   "native": "Hürrem Sultan, Roxelana",
   "group": "zene",
   "role": "žena Sulejmana Veličanstvenog",
-  "born": "oko 1504.",
+  "born": "oko 1505.",
   "died": "1558.",
   "text": "Devojka iz Rutenije, današnje Ukrajine, dovedena kao robinja. Ime Hurem znači vesela. Sulejman učini nečuveno: oslobodi je i venča se sa njom. Kad je na pohodu, pišu jedno drugom pisma puna ljubavi, ali i vesti šta se sprema u gradu.",
   "sources": [
@@ -1212,9 +1334,15 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "r",
+   "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "hair": "r",
+   "c": "l",
+   "with": [
+    "letter"
+   ],
+   "cap": "cone"
   }
  },
  {
@@ -1240,7 +1368,11 @@
    "beard": 0,
    "robe": "k",
    "trim": "t",
-   "bg": "l"
+   "bg": "l",
+   "c": "m",
+   "with": [
+    "dome"
+   ]
   }
  },
  {
@@ -1261,9 +1393,10 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "m",
-   "trim": "r",
-   "bg": "p"
+   "robe": "w",
+   "trim": "t",
+   "bg": "p",
+   "c": "m"
   }
  },
  {
@@ -1281,9 +1414,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "t",
-   "trim": "r",
-   "bg": "p"
+   "robe": "m",
+   "trim": "w",
+   "bg": "p",
+   "c": "t",
+   "with": [
+    "pearls"
+   ]
   }
  },
  {
@@ -1292,7 +1429,7 @@
   "native": "Kösem Sultan",
   "group": "zene",
   "role": "majka Murata IV i Ibrahima",
-  "born": "oko 1589.",
+  "born": "1589.",
   "died": "1651.",
   "text": "Najmoćnija žena u istoriji carstva. Žena je jednog sultana, majka dvojice i baka trećeg. Iza zavese vodi državu za maloletnog sina, pa i za unuka. Kad nije htela da prepusti vlast snaji Turhan, udavljena je u palati.",
   "sources": [
@@ -1305,9 +1442,14 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "r",
+   "robe": "k",
    "trim": "t",
-   "bg": "l"
+   "bg": "l",
+   "c": "k",
+   "with": [
+    "pearls"
+   ],
+   "cap": "diadem"
   }
  },
  {
@@ -1328,9 +1470,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "k",
-   "trim": "r",
-   "bg": "p"
+   "robe": "t",
+   "trim": "w",
+   "bg": "p",
+   "c": "k",
+   "with": [
+    "dome"
+   ]
   }
  },
  {
@@ -1348,9 +1494,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "l",
-   "trim": "r",
-   "bg": "p"
+   "robe": "k",
+   "trim": "w",
+   "bg": "p",
+   "c": "l",
+   "with": [
+    "bud"
+   ]
   }
  },
  {
@@ -1368,9 +1518,10 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "t",
-   "trim": "w",
-   "bg": "p"
+   "robe": "m",
+   "trim": "k",
+   "bg": "p",
+   "c": "w"
   }
  },
  {
@@ -1388,9 +1539,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "m",
-   "trim": "w",
-   "bg": "p"
+   "robe": "w",
+   "trim": "m",
+   "bg": "p",
+   "c": "t",
+   "with": [
+    "bridge"
+   ]
   }
  },
  {
@@ -1409,9 +1564,10 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "k",
+   "robe": "l",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "k"
   }
  },
  {
@@ -1433,8 +1589,13 @@
    "robe": "k",
    "trim": "w",
    "bg": "p",
-   "halo": true
-  }
+   "halo": true,
+   "with": [
+    "city"
+   ]
+  },
+  "father": "Konstancije Hlor",
+  "mother": "Jelena"
  },
  {
   "id": "justinijan",
@@ -1454,11 +1615,17 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "r",
+   "robe": "k",
    "trim": "w",
    "bg": "l",
-   "halo": true
-  }
+   "halo": true,
+   "with": [
+    "dome"
+   ]
+  },
+  "consorts": [
+   "teodora"
+  ]
  },
  {
   "id": "teodora",
@@ -1466,7 +1633,7 @@
   "native": "Theodora",
   "group": "licnosti",
   "role": "vizantijska carica",
-  "born": "oko 500.",
+  "born": "između 490. i 500.",
   "died": "548.",
   "text": "Otac joj je čuvao medvede na hipodromu, a ona je bila glumica. Zakon je branio da se plemić oženi glumicom, pa je zakon promenjen. Kao carica, brani prava žena i u pobuni Nika ne pristaje na bekstvo.",
   "sources": [
@@ -1478,10 +1645,14 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "t",
-   "trim": "r",
+   "robe": "k",
+   "trim": "t",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "with": [
+    "pearls"
+   ],
+   "hair": "m"
   }
  },
  {
@@ -1490,7 +1661,7 @@
   "native": "Konstantinos Palaiologos",
   "group": "licnosti",
   "role": "poslednji vizantijski car",
-  "born": "1405.",
+  "born": "1404.",
   "died": "1453.",
   "text": "Majka mu je Jelena, ćerka srpskog gospodina Konstantina Dejanovića. Poslednjeg jutra skida carske oznake i ulazi u borbu na bedemu. Telo nikad nije pouzdano pronađeno. Zato legenda kaže da car od mermera spava ispod Zlatne kapije i čeka.",
   "sources": [
@@ -1506,8 +1677,14 @@
    "beard": 1,
    "robe": "k",
    "trim": "r",
-   "bg": "p"
-  }
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "star"
+   ]
+  },
+  "father": "Car Manojlo II",
+  "mother": "jelena-dragas"
  },
  {
   "id": "orban",
@@ -1529,9 +1706,14 @@
   "look": {
    "hat": "hood",
    "beard": 1,
-   "robe": "m",
+   "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "ball"
+   ],
+   "beardc": "k",
+   "c": "m"
   }
  },
  {
@@ -1540,7 +1722,7 @@
   "native": "Mimar Koca Sinan",
   "group": "licnosti",
   "role": "glavni carski arhitekta",
-  "born": "oko 1490.",
+  "born": "između 1488. i 1490.",
   "died": "1588.",
   "text": "Dete iz hrišćanske porodice, odveden u janičare. Na pohodima gradi mostove, a arhitekta postaje tek sa skoro pedeset. Onda za pola veka podigne preko tri stotine građevina. Sam kaže: Šehzade je delo šegrta, Sulejmanija kalfe, a Selimija majstora.",
   "sources": [
@@ -1556,7 +1738,11 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "dividers"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -1580,7 +1766,11 @@
    "beard": 1,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "wings"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1591,7 +1781,7 @@
   "role": "osnivač i prvi predsednik Republike Turske",
   "born": "1881.",
   "died": "1938.",
-  "text": "Rođen je u Solunu. Posle Prvog svetskog rata predvodi borbu za nezavisnost i 1923. proglašava republiku. Uvodi latinicu i lično sa tablom i kredom ide od grada do grada. Umire u palati Dolmabahče, 10. novembra u 9 i 5.",
+  "text": "Rođen je u Solunu. Posle Prvog svetskog rata predvodi borbu za nezavisnost i 1923. proglašava republiku. Uvodi latinicu i sam putuje po zemlji da ljude nauči nova slova. Umire u palati Dolmabahče, 10. novembra u 9 i 5.",
   "sources": [
    "w-mustafa-kemal-ataturk"
   ],
@@ -1604,7 +1794,12 @@
    "beard": 0,
    "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "with": [
+    "suit"
+   ],
+   "brows": 1,
+   "cap": "sidepart"
   }
  },
  {
@@ -1626,11 +1821,20 @@
   "look": {
    "hat": "crown",
    "beard": 2,
-   "robe": "r",
+   "robe": "k",
    "trim": "w",
    "bg": "l",
-   "halo": true
-  }
+   "halo": true,
+   "beardc": "w",
+   "with": [
+    "cross"
+   ]
+  },
+  "father": "Kralj Uroš I",
+  "mother": "Kraljica Jelena",
+  "consorts": [
+   "simonida"
+  ]
  },
  {
   "id": "simonida",
@@ -1651,11 +1855,17 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "k",
-   "trim": "r",
+   "robe": "t",
+   "trim": "w",
    "bg": "l",
-   "halo": true
-  }
+   "halo": true,
+   "hair": "k",
+   "with": [
+    "pearls"
+   ]
+  },
+  "father": "Car Andronik II",
+  "mother": "Carica Irina"
  },
  {
   "id": "stefan-decanski",
@@ -1663,9 +1873,9 @@
   "native": "Stefan Uroš III",
   "group": "srbija",
   "role": "srpski kralj, 1322. do 1331.",
-  "born": "oko 1276.",
+  "born": "oko 1276. ili 1284.",
   "died": "1331.",
-  "text": "Pobuni se protiv oca Milutina i izgubi. Otac ga daje oslepiti i šalje u Carigrad, u manastir Pantokrator, na sedam godina. Kad se vrati i Milutin umre, skida zavoj sa očiju i objavi da mu je sveti Nikola vratio vid.",
+  "text": "Pobuni se protiv oca Milutina i izgubi. Otac ga daje oslepiti i šalje u Carigrad, u izgnanstvo koje traje sedam godina. Kad se vrati i Milutin umre, skida zavoj sa očiju i objavi da mu je sveti Nikola vratio vid.",
   "sources": [
    "w-sr-стефан-дечански"
   ],
@@ -1679,8 +1889,13 @@
    "robe": "t",
    "trim": "w",
    "bg": "l",
-   "halo": true
-  }
+   "halo": true,
+   "with": [
+    "blindfold"
+   ],
+   "beardc": "m"
+  },
+  "father": "milutin"
  },
  {
   "id": "olivera",
@@ -1702,10 +1917,13 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "t",
+   "robe": "m",
    "trim": "w",
-   "bg": "p"
-  }
+   "bg": "p",
+   "hair": "m"
+  },
+  "father": "Knez Lazar",
+  "mother": "Kneginja Milica"
  },
  {
   "id": "stefan-lazarevic",
@@ -1729,8 +1947,14 @@
    "robe": "k",
    "trim": "r",
    "bg": "l",
-   "halo": true
-  }
+   "halo": true,
+   "beardc": "k",
+   "with": [
+    "pen"
+   ]
+  },
+  "father": "Knez Lazar",
+  "mother": "Kneginja Milica"
  },
  {
   "id": "jelena-dragas",
@@ -1751,10 +1975,13 @@
    "hat": "crown",
    "beard": 0,
    "robe": "m",
-   "trim": "r",
+   "trim": "w",
    "bg": "l",
-   "halo": true
-  }
+   "halo": true,
+   "c": "w",
+   "cap": "diadem"
+  },
+  "father": "Konstantin Dejanović"
  },
  {
   "id": "djuradj",
@@ -1776,9 +2003,15 @@
    "hat": "crown",
    "beard": 2,
    "robe": "m",
-   "trim": "r",
-   "bg": "p"
-  }
+   "trim": "k",
+   "bg": "p",
+   "beardc": "w",
+   "with": [
+    "city"
+   ]
+  },
+  "father": "Vuk Branković",
+  "mother": "Mara, ćerka kneza Lazara"
  },
  {
   "id": "mara",
@@ -1803,8 +2036,12 @@
    "beard": 0,
    "robe": "k",
    "trim": "w",
-   "bg": "p"
-  }
+   "bg": "p",
+   "c": "t",
+   "cap": "diadem"
+  },
+  "father": "djuradj",
+  "mother": "Irina Kantakuzin"
  },
  {
   "id": "konstantin-mihailovic",
@@ -1827,7 +2064,11 @@
    "beard": 1,
    "robe": "k",
    "trim": "r",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "pen"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1836,9 +2077,9 @@
   "native": "Sokollu Mehmed Paşa",
   "group": "srbija",
   "role": "veliki vezir trojice sultana",
-  "born": "oko 1505.",
+  "born": "1505. ili 1506.",
   "died": "1579.",
-  "text": "Rođen je kao Bajica Nenadić u selu Sokolovići kod Rudog. Odveden u danku u krvi, stiže do velikog vezira i petnaest godina drži carstvo. U rodnom kraju podiže most na Drini. Ubio ga je u Istanbulu čovek prerušen u derviša.",
+  "text": "Rođen je kao Bajica Nenadić u selu Sokolovići kod Rudog. Odveden u danku u krvi, stiže do velikog vezira i petnaest godina drži carstvo. U rodnom kraju podiže most na Drini. Jedne večeri u Istanbulu ubio ga je sumanuti derviš.",
   "sources": [
    "w-sr-мехмед-паша-соколовић",
    "w-sokollu-mehmed-pasha"
@@ -1855,7 +2096,11 @@
    "beard": 2,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "bridge"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1878,9 +2123,14 @@
    "hat": "hood",
    "beard": 2,
    "robe": "k",
-   "trim": "r",
+   "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "with": [
+    "cross"
+   ],
+   "beardc": "w",
+   "cap": "mitre"
   }
  }
 ]
