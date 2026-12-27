@@ -1,30 +1,81 @@
 // Downloads the whole site to the device and reports truthfully whether it is all there.
 import { icon } from './icons.js';
 
-const state = { supported: 'serviceWorker' in navigator, ready: false, running: false, done: 0, total: 0, failed: 0 };
+const state = { supported: 'serviceWorker' in navigator, ready: false, running: false, done: 0, total: 0, failed: 0, full: false };
 const listeners = new Set();
 export const offlineState = () => state;
 export const onOffline = (fn) => { listeners.add(fn); fn(state); return () => listeners.delete(fn); };
-const emit = () => listeners.forEach((fn) => fn(state));
-const send = async (msg) => (await navigator.serviceWorker.ready).active?.postMessage(msg);
-export const download = () => { state.failed = 0; send('download'); };
+
+let shown = '';
+const update = (change) => {
+  Object.assign(state, change);
+  const now = offlineHtml(state);
+  if (now === shown) return; // screen readers hear only real changes
+  shown = now;
+  listeners.forEach((fn) => fn(state));
+};
+
+let reg = null, quiet, retry;
+// The browser may stop a worker in the middle of a long download. If it goes silent, start it again: it continues where it stopped.
+const listen = () => {
+  clearTimeout(quiet);
+  quiet = setTimeout(() => { if (!state.ready && state.running) ask(); }, 30000);
+};
+function ask() {
+  clearTimeout(retry);
+  if (!reg?.active) return;
+  reg.active.postMessage('download');
+  listen();
+}
+// The first installation has no active worker yet. When it fails (connection, space) nobody else would tell the reader.
+function watch(worker) {
+  worker?.addEventListener('statechange', () => {
+    if (worker.state === 'activated') ask();
+    if (worker.state === 'redundant' && !reg.active) failed();
+  });
+}
+function failed() {
+  update({ running: false, failed: 1 });
+  clearTimeout(retry);
+  retry = setTimeout(() => { if (navigator.onLine) connect(); }, 60000);
+}
+async function connect() {
+  try {
+    const found = await navigator.serviceWorker.register('sw.js');
+    if (found !== reg) found.addEventListener('updatefound', () => watch(found.installing));
+    reg = found;
+    if (reg.active) ask(); else watch(reg.installing || reg.waiting);
+  } catch (e) {
+    if (e.name === 'SecurityError' || e.name === 'NotSupportedError') update({ supported: false }); else failed();
+  }
+}
+export const download = () => { update({ running: true, failed: 0, full: false }); connect(); };
+
+// Ask the browser not to clear the site when space runs low. Firefox would open a question about it, so there we do not ask.
+const keep = () => { if (!/firefox/i.test(navigator.userAgent)) navigator.storage?.persist?.().catch(() => {}); };
 
 export async function startOffline() {
   if (!state.supported) return;
   navigator.serviceWorker.addEventListener('message', (e) => {
-    if (e.data?.type !== 'offline-status') return;
-    Object.assign(state, { failed: 0 }, e.data);
-    emit();
+    const m = e.data;
+    if (m?.type !== 'offline-status' || (reg && m.scope !== reg.scope)) return;
+    update({ ready: m.ready, running: m.running, done: m.done, total: m.total, failed: m.failed, full: m.full });
+    clearTimeout(quiet);
+    if (m.running) listen();
+    else if (!m.ready && !m.full) failed();
+    if (m.ready) keep();
   });
   // a new version took over: check again, only changed files are missing
-  navigator.serviceWorker.addEventListener('controllerchange', () => send('download'));
-  try { await navigator.serviceWorker.register('sw.js'); await send('download'); } catch { state.supported = false; emit(); }
-  addEventListener('online', () => { if (!state.ready) send('download'); });
+  navigator.serviceWorker.addEventListener('controllerchange', ask);
+  addEventListener('online', () => { if (!state.ready) download(); });
+  state.running = true;
+  await connect();
 }
 export function offlineHtml(s) {
   if (!s.supported) return '';
   if (s.ready) return `${icon('check')}<span>Spremno za rad bez interneta</span>`;
+  if (s.full) return `${icon('offline')}<span>Na uređaju nema dovoljno mesta za ceo sajt</span><button type="button" class="link" data-retry>Pokušaj ponovo</button>`;
   if (s.failed && !s.running) return `${icon('offline')}<span>Nije sve preuzeto</span><button type="button" class="link" data-retry>Preuzmi ostatak</button>`;
-  const pct = s.total ? Math.floor((s.done / s.total) * 100) : 0;
+  const pct = s.total ? Math.floor((s.done / s.total) * 20) * 5 : 0;
   return `${icon('offline')}<span>Preuzimanje za rad bez interneta: ${pct}%</span>`;
 }
