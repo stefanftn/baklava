@@ -1,0 +1,16 @@
+{
+ "id": "aja-sofija", "order": 2, "title": "Aja Sofija: jedna građevina, četiri života", "short": "Aja Sofija", "emblem": "hagia", "epoch": "vizantija",
+ "slides": [
+  { "kind": "cover", "title": "Aja Sofija: jedna građevina, četiri života", "text": "Crkva, džamija, muzej, pa opet džamija. Zidovi su isti skoro hiljadu i po godina.", "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "kind": "layers", "art": "aja-sofija-presek", "title": "Kako stoji kupola?",
+    "layers": [
+     { "label": "Kupola", "text": "Prečnik je oko 32 metra. Vrh je 55 i po metara iznad poda. Ispod nje bi stala zgrada od osamnaest spratova." },
+     { "label": "40 prozora", "text": "U dnu kupole je venac od četrdeset prozora. Kroz njega ulazi svetlost, pa kupola izgleda kao da lebdi." },
+     { "label": "Pandantifi", "text": "Kupola je krug, a prostor ispod nje kvadrat. Četiri zakrivljena trougla spajaju jedno sa drugim." },
+     { "label": "Polukupole", "text": "Dve velike polukupole podupiru glavnu i produžavaju prostor. Zato unutra nema šume stubova." },
+     { "label": "Stubovi", "text": "Mermer je stizao sa svih strana Sredozemlja. Stubovi nose galerije, a ne samu kupolu." }
+    ], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "kind": "compare", "title": "Šta se promenilo 1453?", "text": "Sultan Mehmed Drugi pretvara crkvu u džamiju. Krst silazi sa kupole, a tokom narednih vekova niču četiri minareta. Zgrada ostaje.",
+    "before": { "label": "Crkva", "art": "aja-sofija-crkva" }, "after": { "label": "Džamija", "art": "aja-sofija-dzamija" }, "people": ["mehmed-ii"], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] }
+ ]
+}
