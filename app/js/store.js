@@ -35,7 +35,9 @@ try { opened = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch {
 export const progress = {
   has: (id) => opened.has(id),
   count: () => (db.presentations || []).filter((p) => opened.has(p.id)).length,
-  open(id) { if (opened.has(id)) return false; opened.add(id); try { localStorage.setItem(KEY, JSON.stringify([...opened])); } catch { /* private mode */ } return true; },
+  save() { try { localStorage.setItem(KEY, JSON.stringify([...opened])); } catch { /* private mode */ } },
+  open(id) { if (opened.has(id)) return false; opened.add(id); progress.save(); return true; },
+  toggle(id) { const on = !opened.delete(id); if (on) opened.add(id); progress.save(); return on; },
   reset() { opened.clear(); try { localStorage.removeItem(KEY); } catch { /* private mode */ } },
 };
 export const esc = (s = '') => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

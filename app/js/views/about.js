@@ -40,7 +40,7 @@ function wall() {
   box.innerHTML = n ? `<p>Možete da obrišete boju i krenete iz početka, na primer kada zid otkriva neko novi.</p>
       <button type="button" class="btn quiet" data-ask>${icon('again')}<span>Vrati zid na početak</span></button>
       <div class="ab-sure" hidden><p><b>Sve pločice će opet biti samo crtež. Priče ostaju.</b></p><button type="button" class="btn" data-reset>Vrati na početak</button><button type="button" class="btn quiet" data-keep>Ostavi kako jeste</button></div>`
-    : '<p>Nijedna pločica još nije obojena. Oboji je priča koju otvorite.</p>';
+    : '<p>Nijedna pločica još nije obojena. Oboji je priča koju otvorite ili dug dodir.</p>';
   if (!n) return;
   const ask = box.querySelector('[data-ask]'), sure = box.querySelector('.ab-sure');
   const toggle = (on) => { sure.hidden = !on; ask.hidden = on; (on ? sure.querySelector('[data-keep]') : ask).focus(); };
@@ -60,7 +60,7 @@ export function render(el) {
   root.innerHTML = `<div class="ab">
     <h1>O sajtu</h1>
     <section class="ab-lead"><p>Ovo je porodična prezentacija Istanbula. Pravimo je za sebe, da je gledamo zajedno i čitamo naglas: na telefonu, tabletu ili televizoru.</p>
-      <p>Zid pločica pamti dokle smo stigli. Svaka otvorena priča oboji svoju pločicu, i to samo na ovom uređaju. Niko ne vidi šta gledate i ništa se nikome ne šalje.</p></section>
+      <p>Zid pločica pamti dokle smo stigli. Svaka otvorena priča oboji svoju pločicu, i to samo na ovom uređaju. Ako pločicu zadržite pritisnutu, boja se doda ili skloni i bez otvaranja priče. Niko ne vidi šta gledate i ništa se nikome ne šalje.</p></section>
     <section><h2>Bez interneta</h2><p class="ab-offline" role="status"></p><p class="ab-more"></p></section>
     <section><h2>Kako znamo da je tačno</h2>
       <p>Sve činjenice su proverene u člancima navedenim niže, a napisane su našim rečima. Ono što nije sigurno ima crvenu oznaku:</p>
