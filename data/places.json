@@ -149,7 +149,7 @@
   "built": 1609,
   "tier": 1,
   "sub": "Šest minareta",
-  "text": "Mladi sultan Ahmed je želeo džamiju ravnu Aja Sofiji, tačno preko puta nje. Ime je dobila po plavim izničkim pločicama iznutra. Šest minareta je izazvalo čuđenje, jer ih je toliko imala samo džamija u Meki.",
+  "text": "Mladi sultan Ahmed je želeo džamiju ravnu Aja Sofiji, tačno preko puta nje. Ime je dobila po plavim izničkim pločicama iznutra. Ima šest minareta. Priča kaže da ih je toliko imala samo džamija u Meki, pa je sultan tamo platio sedmi.",
   "phases": [
    {
     "year": 1609,
@@ -177,11 +177,11 @@
   "built": 337,
   "tier": 3,
   "sub": "Crkva Božjeg mira",
-  "text": "Starija je od Justinijanove Aja Sofije i jedna od retkih crkava koje nikad nisu postale džamija. Osmanlije su je koristile kao skladište oružja. Danas se u njoj sviraju koncerti.",
+  "text": "Prva crkva na ovom mestu bila je starija i od Aja Sofije. Jedna je od retkih crkava koje nikad nisu postale džamija. Osmanlije su je koristile kao skladište oružja. Danas se u njoj sviraju koncerti.",
   "phases": [
    {
     "year": 337,
-    "text": "Crkva iz 4. veka"
+    "text": "Prva crkva, po predanju Konstantinova"
    },
    {
     "year": 532,
@@ -208,7 +208,7 @@
   "built": 328,
   "tier": 3,
   "sub": "Stariji od svega oko sebe",
-  "text": "Na vrhu je stajao kip cara Konstantina, sa zracima oko glave kao bog sunca. Kip je oluja oborila pre devet vekova. Stub je preživeo požare i zemljotrese, opasan gvozdenim obručima. Zato ga i zovu Stub sa obručima.",
+  "text": "Na vrhu je stajao kip cara Konstantina, sa zracima oko glave kao bog sunca. Kip je oluja oborila 1106. godine. Stub je preživeo požare i zemljotrese, opasan gvozdenim obručima. Zato ga i zovu Stub sa obručima.",
   "phases": [
    {
     "year": 328,
@@ -217,6 +217,10 @@
    {
     "year": 1106,
     "text": "Oluja obara carev kip"
+   },
+   {
+    "year": 1515,
+    "text": "Dobija gvozdene obruče"
    }
   ],
   "sources": [
@@ -692,15 +696,15 @@
   "built": 1348,
   "tier": 1,
   "sub": "Pogled u krug",
-  "text": "Podigli su je Đenovljani, trgovci iz Italije, koji su ovde imali svoj mali grad. Kasnije je bila zatvor i osmatračnica za požare. Sa njenog vrha je, kaže legenda, Hezarfen poleteo na krilima preko Bosfora.",
+  "text": "Podigli su je Đenovljani, trgovci iz Italije, koji su ovde imali svoj mali grad. Kasnije je služila kao zatvor za ratne zarobljenike, pa kao osmatračnica za požare. Sa njenog vrha je, kaže legenda, Hezarfen poleteo na krilima preko Bosfora.",
   "phases": [
    {
     "year": 1348,
     "text": "Podižu je Đenovljani"
    },
    {
-    "year": 1717,
-    "text": "Osmatračnica za požare"
+    "year": 1794,
+    "text": "Posle požara dobija kafanu pri vrhu"
    },
    {
     "year": 2020,
@@ -724,7 +728,7 @@
   "built": 1843,
   "tier": 1,
   "sub": "Poslednji dvor carstva",
-  "text": "Palata za sultana koji želi da živi kao evropski kralj. Koštala je koliko 35 tona zlata i pomogla da država bankrotira. Ovde je 1938. umro Ataturk.",
+  "text": "Palata za sultana koji želi da živi kao evropski kralj. Koštala je koliko 35 tona zlata, i to uglavnom pozajmljenog. Dve decenije kasnije država nije mogla da vrati dugove. Ovde je 1938. umro Ataturk.",
   "phases": [
    {
     "year": 1843,
@@ -780,7 +784,7 @@
   "built": 1452,
   "tier": 1,
   "sub": "Nož na grlu Bosfora",
-  "text": "Tvrđava podignuta za samo četiri meseca, na najužem delu Bosfora. Mehmed je njome zatvorio put brodovima ka Carigradu. Zvali su je i Boğazkesen: ona koja seče moreuz, ali i ona koja seče grlo.",
+  "text": "Tvrđava podignuta uoči opsade, na uskom delu Bosfora. Mehmed je njome zatvorio put brodovima ka Carigradu. Zvali su je i Boğazkesen: ona koja seče moreuz, ali i ona koja seče grlo.",
   "phases": [
    {
     "year": 1452,
@@ -826,15 +830,15 @@
   "built": 1110,
   "tier": 1,
   "sub": "Car, ćerka i zmija",
-  "text": "Kula na steni usred mora. Bila je carinarnica, svetionik i karantin. Legenda kaže da je car ovde sakrio ćerku od zmije, a da je zmija stigla u korpi voća.",
+  "text": "Kula na steni usred mora. Bila je straža, svetionik i karantin. Legenda kaže da je car ovde sakrio ćerku od zmije, a da je zmija stigla u korpi voća.",
   "phases": [
    {
     "year": 1110,
     "text": "Drvena kula cara Aleksija Komnina"
    },
    {
-    "year": 1725,
-    "text": "Posle požara, kula od kamena"
+    "year": 1763,
+    "text": "Posle požara, kula od tvrdog kamena"
    },
    {
     "year": 2023,
@@ -922,20 +926,17 @@
   "built": 1521,
   "tier": 1,
   "sub": "Šuma sa našim imenom",
-  "text": "Hrastova šuma na severu grada. Beograđani dovedeni 1521. naselili su ovde selo i čuvali vodovode, pa je šuma dobila ime po njima.",
+  "text": "Hrastova šuma na severu grada. Beograđani dovedeni 1521. dobili su ovde selo, pa se i šuma zove po njima. Iz nje je grad dobijao vodu. Kad se videlo da selo prlja izvore, sultan je naredio da se preseli. Ime je ostalo.",
   "phases": [
    {
     "year": 1521,
     "text": "Naseljavaju se Beograđani"
-   },
-   {
-    "year": 1890,
-    "text": "Selo se raseljava zbog čistoće vode"
    }
   ],
   "sources": [
    "w-belgrade-forest",
-   "w-sr-београдска-шума"
+   "w-sr-београдска-шума",
+   "w-tr-belgrad-ormani"
   ]
  }
 ]

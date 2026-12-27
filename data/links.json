@@ -241,11 +241,6 @@
 },
 {
 "person": "murad-iv",
-"place": "plava-dzamija",
-"type": "sahranjen"
-},
-{
-"person": "murad-iv",
 "place": "topkapi",
 "type": "podigao paviljon Bagdad"
 },
@@ -267,7 +262,7 @@
 {
 "person": "ahmed-iii",
 "place": "topkapi",
-"type": "biblioteka i soba sa voćem"
+"type": "sagradio biblioteku"
 },
 {
 "person": "mahmud-i",
@@ -347,7 +342,7 @@
 {
 "person": "nurbanu",
 "place": "topkapi",
-"type": "vodila harem"
+"type": "majka sultana na vlasti"
 },
 {
 "person": "safija",
@@ -431,8 +426,8 @@
 },
 {
 "person": "jelena-dragas",
-"place": "pantokrator",
-"type": "sahranjena"
+"place": "bedemi",
+"type": "majka poslednjeg branioca"
 },
 {
 "person": "djuradj",
