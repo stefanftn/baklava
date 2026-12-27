@@ -157,7 +157,7 @@ body[data-view=prica] #view { padding: 0; }
 .layer-tabs button, .options button { min-height: 48px; padding: .35rem .9rem; background: var(--glaze); border: 2px solid var(--cobalt); font-weight: 700; line-height: 1.15; text-align: left; display: inline-flex; align-items: center; gap: .5rem; }
 .layer-tabs button[aria-pressed=true] { background: var(--cobalt); color: var(--glaze); }
 [data-part] { cursor: pointer; transition: opacity .25s; } [data-part].dim { opacity: .28; }
-.options { flex-direction: column; } .options button:disabled { cursor: default; opacity: .6; }
+.options { flex-direction: column; } .options button:disabled { cursor: default; opacity: 1; color: var(--muted); border-color: var(--mid); }
 .options .right { background: var(--cobalt); color: var(--glaze); opacity: 1 !important; } .options .miss { border-color: var(--tomato); color: var(--tomato); opacity: 1 !important; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
