@@ -9,7 +9,7 @@ import { figureHtml, creditHtml, chip, tagHtml, iconButton, reducedMotion } from
 let story, at = 0, root, onKey;
 const count = () => story.slides.length + 1; // one closing screen
 
-const pic = (o, cls = '') => (o.image ? `<img class="${cls} ${o.fit === 'contain' ? 'contain' : ''}" src="img/${o.image}.webp" alt="${esc(db.images[o.image]?.alt || '')}">` : scene(o.art));
+const pic = (o, cls = '') => (o.image ? `<img class="${cls} ${o.fit || ''}" src="img/${o.image}.webp" alt="${esc(db.images[o.image]?.alt || '')}">` : scene(o.art));
 const media = (s) => {
   if (s.kind === 'cover') return `<div class="media cover">${coverArt(story.emblem)}</div>`;
   if (s.kind === 'compare') return `<div class="media compare" data-still>
@@ -19,7 +19,7 @@ const media = (s) => {
       <input type="range" min="0" max="100" value="50" aria-label="Pomeri: ${esc(s.before.label)} ili ${esc(s.after.label)}">
       ${[s.before, s.after].some((x) => x.image) ? `<p class="cap">${[s.before, s.after].filter((x) => x.image).map((x) => creditHtml(x.image)).join('<br>')}</p>` : ''}</div>`;
   if (s.kind === 'layers') return `<div class="media layers" data-still>${scene(s.art)}</div>`;
-  if (s.image) return figureHtml(s.image, { cls: `media ${s.fit === 'contain' ? 'contain' : ''}`, eager: true });
+  if (s.image) return figureHtml(s.image, { cls: `media ${s.fit || ''}`, eager: true });
   return `<div class="media">${scene(s.art)}</div>`;
 };
 const links = (s) => {
