@@ -1,0 +1,14 @@
+[
+ {
+  "id": "coast",
+  "query": "[out:json][timeout:180];(way[\"natural\"=\"coastline\"](40.955,28.88,41.225,29.15);way[\"natural\"=\"water\"][\"water\"~\"lake|reservoir\"][\"name\"](40.955,28.88,41.225,29.15););out geom(40.955,28.88,41.225,29.15);"
+ },
+ {
+  "id": "walls",
+  "query": "[out:json][timeout:180];(way[\"barrier\"=\"city_wall\"](40.955,28.88,41.225,29.15);way[\"historic\"=\"citywalls\"](40.955,28.88,41.225,29.15);way[\"bridge\"][\"name\"~\"Köprüsü\"][\"highway\"~\"motorway|trunk|primary|secondary\"](40.955,28.88,41.225,29.15););out geom(40.955,28.88,41.225,29.15);"
+ },
+ {
+  "id": "forest",
+  "query": "[out:json][timeout:180];(relation[\"name\"=\"Belgrad Ormanı\"];way[\"name\"=\"Belgrad Ormanı\"];way[\"name\"~\"Belgradkap|Belgrad Kap\"](40.95,28.88,41.1,29.1);node[\"name\"~\"Belgradkap|Belgrad Kap\"](40.95,28.88,41.1,29.1););out geom;"
+ }
+]
