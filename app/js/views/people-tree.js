@@ -6,7 +6,7 @@ import { icon } from '../icons.js';
 import { epochMotif } from '../art/tiles.js';
 import { P, C, G, saz, carnation, star, crescent, rep } from '../art/svg.js';
 import { iconButton, reducedMotion, tagHtml } from '../ui.js';
-import { bustArt } from './people-art.js';
+import { bustArt } from '../art/bust.js';
 import { shortName, reignText, tied } from './people-text.js';
 
 const motif = (inner) => `<svg class="art epoch" viewBox="-32 -32 64 64" aria-hidden="true">${inner}</svg>`;

@@ -39,7 +39,7 @@ export const EPOCH = {
   republika: () => star(0, 0, 26, 'r o'),
 };
 export const epochMotif = (e) => `<svg class="art epoch" viewBox="-32 -32 64 64" aria-hidden="true">${(EPOCH[e] || EPOCH.osmansko)()}</svg>`;
-export const personArt = (look) => `<svg class="art portrait" viewBox="0 0 100 120" aria-hidden="true">${portrait(look)}</svg>`;
+export { bustArt as personArt } from './bust.js';
 // Arch panel used on story covers: border, spandrels with saz leaves
 export const coverArt = (emblem) => `<svg class="art cover-art" viewBox="0 0 400 400" aria-hidden="true">${R(0, 0, 400, 400, 'k')}` +
   `${P('M12 12H388V388H12ZM20 20H380V380H20Z', 'ln wl s1')}${G(saz(0, 0, 1.15, 128, false, 'm'), 52, 40)}${G(saz(0, 0, 1.15, -128, true, 'm'), 348, 40)}${rosette(46, 150, 15, 8, 'w', 'm')}${rosette(354, 150, 15, 8, 'w', 'm')}` +

@@ -5,7 +5,7 @@ import { icon } from '../icons.js';
 import { tile } from '../art/tiles.js';
 import { P, R, G, saz, rosette } from '../art/svg.js';
 import { tagHtml } from '../ui.js';
-import { bust, bustArt } from './people-art.js';
+import { bust, bustArt } from '../art/bust.js';
 import { shortName, reignText, lifeText, isWoman, tied } from './people-text.js';
 
 const get = (id) => byId.people.get(id);

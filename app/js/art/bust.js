@@ -1,6 +1,6 @@
 // Portraits with the one thing each person is remembered by: Osman's tree, Sinan's dividers, Hezarfen's wings.
 // Extends portrait() from svg.js through look.cap (own hats), look.with, look.hair, look.beardc, look.moustache; other screens ignore the extra keys.
-import { P, C, E, R, G, rep, archPath, head, tulip, bud, saz, star } from '../art/svg.js';
+import { P, C, E, R, G, rep, archPath, head, tulip, bud, saz, star } from './svg.js';
 
 const beardIn = (h, c) => (c ? h.replace(/class="m o"(?= d="M-10 2C)/, `class="${c} o"`) : h);
 // Hats that svg.js does not have. Same origin as head(): centre of the face.
