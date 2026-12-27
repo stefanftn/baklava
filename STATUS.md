@@ -11,10 +11,9 @@
 | 8. i 10. Rad bez interneta, kviz, O sajtu | `feature/quiz` | gotovo |
 | 9. Ostale teme | `data/pad-1453-sinan`, `data/topkapi-carsija`, `data/iznik-legende`, `data/bosfor-republika-macke` | gotovo, po dve ili tri teme na grani jer dele crteže |
 | Priče bez potvrde | `feature/unproven-tales` | gotovo |
-| 11. Završni pregled | `fix/final-review` | u toku |
+| 11. Završni pregled | `fix/final-review` | gotovo |
 
 ## Otvoreno
 - **Turske reči** u celini o Srbiji: izvor potvrđuje da su pozajmljene, ali turski oblici i objašnjenja nisu poređeni sa rečnikom.
-- **Latinski carevi (1204 do 1261)** na klizaču: godine nisu poređene sa tabelom. Vizantijski jesu.
 - **Pravi telefon i Safari:** rad bez interneta je proveren samo u Chromium-u.
-- **Slike:** deo pretraga na Commons-u još traje, pa neke teme imaju samo jednu fotografiju. Umesto ostalih stoje naši crteži.
+- **Slike:** neke teme imaju samo jednu fotografiju, a na ostalim slajdovima su naši crteži. Nove slike se dodaju u `data/image-requests/<tema>.json`; predlozi sa Commons-a su na grani `data/research`.
