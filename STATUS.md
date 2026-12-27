@@ -4,15 +4,17 @@
 |---|---|---|
 | 1. Kostur, CI, objava | `main` | gotovo, na sajtu |
 | 2. Dizajn, početna, tri slajda | `feature/design` | gotovo, na sajtu |
-| 3. Plejer i prve tri teme | `feature/presentations` | priče i crteži gotovi, čekaju se slike |
-| 4. Mapa | `feature/map` | gotovo lokalno, spaja se posle koraka 3 |
-| 5. Loza i ličnosti | `feature/dynasty` | u toku |
-| 6. Srbija i Carigrad | `feature/serbia` | u toku |
-| 7. Rute | `feature/routes` | gotovo lokalno, spaja se posle mape |
-| 8. Rad bez interneta | `feature/offline` | u toku |
-| 9. Ostale teme | `data/<tema>` | u toku |
-| 10. Kviz | `feature/quiz` | u toku |
-| 11. Završni pregled | `fix/final-review` | čeka |
+| 3. Plejer i prve tri teme | `feature/presentations` | gotovo |
+| 4. i 7. Mapa i rute | `feature/map` | gotovo, zajedno sa alatom i skill-om `nova-ruta` |
+| 5. Loza i ličnosti | `feature/dynasty` | gotovo |
+| 6. Srbija i Carigrad | `feature/serbia` | gotovo |
+| 8. i 10. Rad bez interneta, kviz, O sajtu | `feature/quiz` | gotovo |
+| 9. Ostale teme | `data/pad-1453-sinan`, `data/topkapi-carsija`, `data/iznik-legende`, `data/bosfor-republika-macke` | gotovo, po dve ili tri teme na grani jer dele crteže |
+| Priče bez potvrde | `feature/unproven-tales` | gotovo |
+| 11. Završni pregled | `fix/final-review` | u toku |
 
 ## Otvoreno
-Ništa.
+- **Turske reči** u celini o Srbiji: izvor potvrđuje da su pozajmljene, ali turski oblici i objašnjenja nisu poređeni sa rečnikom.
+- **Latinski carevi (1204 do 1261)** na klizaču: godine nisu poređene sa tabelom. Vizantijski jesu.
+- **Pravi telefon i Safari:** rad bez interneta je proveren samo u Chromium-u.
+- **Slike:** deo pretraga na Commons-u još traje, pa neke teme imaju samo jednu fotografiju. Umesto ostalih stoje naši crteži.

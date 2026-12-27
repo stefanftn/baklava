@@ -53,8 +53,13 @@ app/js/art/scenes/<tema>.js               crteži za slajdove
 data/map.json                             GENERISANO: uprošćene obale iz OSM-a
 scripts/                                  build, validate, add-route, fetch-data, static-server
 tests/smoke.mjs                           Playwright test; tests/live.mjs proverava objavljen sajt
+app/js/art/bust.js                        portreti; polje `look` u people.json bira kapu, bradu i predmet
 docs/DESIGN.md, docs/AUTHORING.md         dizajn sistem; kako se piše i crta sadržaj
 ```
+
+Adrese: `#/`, `#/prica/<id>/<slajd>`, `#/mapa`, `#/mesto/<id>`, `#/mapa-osoba/<id>`, `#/loza[/<id>]`, `#/osoba/<id>`, `#/srbija[/<id>]`, `#/rute`, `#/ruta/<id>[/<stanica>]`, `#/kviz`, `#/o-sajtu`.
+
+**Priče bez potvrde** ne brišu se i ne mešaju sa proverenim tekstom: idu u polje `tales`, u okvir sa oznakom „Legenda“ ili „Nepotvrđeno“ (vidi `docs/AUTHORING.md`).
 
 ## Podaci sa interneta
 Okruženje za rad možda nema pristup Vikipediji, Commons-u i OSM-u. Izmeni fajl sa zahtevima (`data/image-requests/*.json`, `research/*.json`), push na granu, i workflow `Fetch data` upisuje rezultat na istu granu. Sirovi tekstovi za proveru činjenica stoje na grani `data/research`, koja se ne spaja u `main`.
