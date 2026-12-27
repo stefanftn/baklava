@@ -168,7 +168,7 @@
   "dy": 16
  },
  {
-  "id": "aja-irina",
+  "id": "aja-irina", "image": "mesto-aja-irina",
   "name": "Aja Irina",
   "native": "Aya İrini",
   "art": "irina",
@@ -349,7 +349,7 @@
   ]
  },
  {
-  "id": "valensov-akvadukt",
+  "id": "valensov-akvadukt", "image": "mesto-valens",
   "name": "Valensov akvadukt",
   "native": "Bozdoğan Kemeri",
   "art": "valens",
@@ -400,7 +400,7 @@
   ]
  },
  {
-  "id": "pantokrator",
+  "id": "pantokrator", "image": "mesto-pantokrator",
   "name": "Manastir Pantokrator",
   "native": "Zeyrek Camii",
   "art": "pantokrator",
@@ -540,7 +540,7 @@
   ]
  },
  {
-  "id": "jedikule",
+  "id": "jedikule", "image": "mesto-jedikule",
   "name": "Jedikule i Zlatna kapija",
   "native": "Yedikule Hisarı",
   "art": "jedikule",
@@ -603,7 +603,7 @@
   "label": "Sokolovićeva"
  },
  {
-  "id": "ejup",
+  "id": "ejup", "image": "mesto-ejup",
   "name": "Ejup sultan",
   "native": "Eyüp Sultan Camii",
   "art": "ejup",
@@ -917,7 +917,7 @@
   ]
  },
  {
-  "id": "beogradska-suma",
+  "id": "beogradska-suma", "image": "mesto-beogradska-suma",
   "name": "Beogradska šuma",
   "native": "Belgrad Ormanı",
   "art": "suma",

@@ -1,4 +1,11 @@
 [
-{"id":"srbija-janicar-belini","file":"Yenieri-aturkishjanissary-gentilebellini.jpg","alt":"Crtež perom: janičar sedi na zemlji, sa visokom presavijenom kapom","caption":"Janičar, kako ga je nacrtao Đentile Belini, 1479. do 1481.","width":640},
-{"id":"srbija-most-drina","file":"Mehmed Paša Sokolović Bridge, Višegrad.JPG","alt":"Kameni most sa šiljatim lukovima preko zelene Drine","caption":"Most Mehmed-paše Sokolovića u Višegradu.","width":1280,"q":66}
+ {"id": "srbija-janicar-belini", "file": "Yenieri-aturkishjanissary-gentilebellini.jpg", "alt": "Crtež perom: janičar sedi na zemlji, sa visokom presavijenom kapom", "caption": "Janičar, kako ga je nacrtao Đentile Belini, 1479. do 1481.", "width": 640},
+ {"id": "srbija-most-drina", "file": "Mehmed Paša Sokolović Bridge, Višegrad.JPG", "alt": "Kameni most sa šiljatim lukovima preko zelene Drine", "caption": "Most Mehmed-paše Sokolovića u Višegradu.", "width": 1280, "q": 66},
+ {"id": "srbija-gracanica", "file": "Simonida.jpg", "alt": "Freska kraljice u dugoj crvenoj haljini sa biserima", "caption": "Kraljica Simonida, Gračanica.", "width": 760, "q": 70},
+ {"id": "srbija-visoki-decani", "file": "Manastir Visoki Dečani (Манастир Високи Дечани) - by Pudelek..jpg", "alt": "Kamena crkva sa kupolom na zelenoj livadi", "caption": "Visoki Dečani, manastir po kome je Stefan dobio ime.", "width": 1200, "q": 66},
+ {"id": "srbija-timur", "file": "Chlebowski-Bajazyt w niewoli.jpg", "alt": "Starac leži pored prozora, a pred njim stoji pobednik", "caption": "Timur i zarobljeni Bajazit. Slika Stanislava Hlebovskog iz 19. veka, zamišljen prizor.", "width": 1200, "q": 66},
+ {"id": "srbija-porodica", "file": "Tsar Lazar and his family.jpg", "alt": "Srednjovekovna porodica oko stola sa dvoglavim orlom", "caption": "Knez Lazar sa porodicom. Litografija iz 19. veka, zamišljen prizor.", "width": 1200, "q": 66},
+ {"id": "srbija-povelja", "file": "Mara Branković, Esphigmenou charter (1429).jpg", "alt": "Oštećen lik mlade žene sa zlatnom krunom", "caption": "Mara Branković kao devojka. Povelja iz 1429.", "width": 760, "q": 70},
+ {"id": "srbija-danak-minijatura", "file": "Janissary Recruitment in the Balkans-Suleymanname.jpg", "alt": "Minijatura: dečaci u crvenom stoje pred činovnicima, a roditelji gledaju", "caption": "Danak u krvi. Minijatura iz 1558.", "width": 800, "q": 74},
+ {"id": "srbija-1521", "file": "Capture of Nándorfehérvár (Belgrade) 1521.jpg", "alt": "Minijatura grada sa kulama i zastavama", "caption": "Osvajanje Beograda, osmanska minijatura.", "width": 900, "q": 72}
 ]

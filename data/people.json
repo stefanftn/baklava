@@ -681,7 +681,7 @@
   }
  },
  {
-  "id": "sulejman-ii",
+  "id": "sulejman-ii", "image": "lik-sulejman-ii",
   "name": "Sulejman II",
   "native": "II. Süleyman",
   "group": "sultan",
@@ -712,7 +712,7 @@
   }
  },
  {
-  "id": "ahmed-ii",
+  "id": "ahmed-ii", "image": "lik-ahmed-ii",
   "name": "Ahmed II",
   "native": "II. Ahmed",
   "group": "sultan",
@@ -775,7 +775,7 @@
   }
  },
  {
-  "id": "ahmed-iii",
+  "id": "ahmed-iii", "image": "lik-ahmed-iii",
   "name": "Ahmed III",
   "native": "III. Ahmed",
   "group": "sultan",
@@ -840,7 +840,7 @@
   }
  },
  {
-  "id": "osman-iii",
+  "id": "osman-iii", "image": "lik-osman-iii",
   "name": "Osman III",
   "native": "III. Osman",
   "group": "sultan",
@@ -870,7 +870,7 @@
   }
  },
  {
-  "id": "mustafa-iii",
+  "id": "mustafa-iii", "image": "lik-mustafa-iii",
   "name": "Mustafa III",
   "native": "III. Mustafa",
   "group": "sultan",
@@ -906,7 +906,7 @@
   }
  },
  {
-  "id": "abdul-hamid-i",
+  "id": "abdul-hamid-i", "image": "lik-abdul-hamid-i",
   "name": "Abdul Hamid I",
   "native": "I. Abdülhamid",
   "group": "sultan",
@@ -972,7 +972,7 @@
   }
  },
  {
-  "id": "mustafa-iv",
+  "id": "mustafa-iv", "image": "lik-mustafa-iv",
   "name": "Mustafa IV",
   "native": "IV. Mustafa",
   "group": "sultan",
@@ -1076,7 +1076,7 @@
   }
  },
  {
-  "id": "abdul-aziz",
+  "id": "abdul-aziz", "image": "lik-abdul-aziz",
   "name": "Abdul Aziz",
   "native": "Abdülaziz",
   "group": "sultan",
@@ -1142,7 +1142,7 @@
   }
  },
  {
-  "id": "abdul-hamid-ii",
+  "id": "abdul-hamid-ii", "image": "lik-abdul-hamid-ii",
   "name": "Abdul Hamid II",
   "native": "II. Abdülhamid",
   "group": "sultan",
@@ -1244,7 +1244,7 @@
   }
  },
  {
-  "id": "abdul-medzid-ii",
+  "id": "abdul-medzid-ii", "image": "lik-abdul-medzid-ii",
   "name": "Abdul Medžid II",
   "native": "II. Abdülmecid",
   "group": "dinastija",
@@ -1454,7 +1454,7 @@
   }
  },
  {
-  "id": "turhan",
+  "id": "turhan", "image": "lik-turhan",
   "name": "Turhan-sultan",
   "native": "Turhan Hatice Sultan",
   "group": "zene",
@@ -1803,7 +1803,7 @@
   }
  },
  {
-  "id": "milutin",
+  "id": "milutin", "image": "lik-milutin",
   "name": "Kralj Milutin",
   "native": "Stefan Uroš II Milutin",
   "group": "srbija",
@@ -1837,7 +1837,7 @@
   ]
  },
  {
-  "id": "simonida",
+  "id": "simonida", "image": "lik-simonida",
   "name": "Simonida",
   "native": "Simonis Paleologina",
   "group": "srbija",
@@ -1868,7 +1868,7 @@
   "mother": "Carica Irina"
  },
  {
-  "id": "stefan-decanski",
+  "id": "stefan-decanski", "image": "lik-decanski",
   "name": "Stefan Dečanski",
   "native": "Stefan Uroš III",
   "group": "srbija",
@@ -1898,7 +1898,7 @@
   "father": "milutin"
  },
  {
-  "id": "olivera",
+  "id": "olivera", "image": "lik-olivera",
   "name": "Olivera Lazarević",
   "native": "Olivera Despina Hatun",
   "group": "srbija",
@@ -1984,7 +1984,7 @@
   "father": "Konstantin Dejanović"
  },
  {
-  "id": "djuradj",
+  "id": "djuradj", "image": "lik-djuradj",
   "name": "Despot Đurađ Branković",
   "native": "Đurađ Branković",
   "group": "srbija",
@@ -2014,7 +2014,7 @@
   "mother": "Mara, ćerka kneza Lazara"
  },
  {
-  "id": "mara",
+  "id": "mara", "image": "lik-mara",
   "name": "Mara Branković",
   "native": "Mara Hatun",
   "group": "srbija",
