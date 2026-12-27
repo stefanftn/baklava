@@ -1,0 +1,107 @@
+#!/usr/bin/env node
+// Runs in GitHub Actions (see .github/workflows/fetch-data.yml). Downloads only what is missing.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const UA = { 'User-Agent': 'baklava-static-site-fetch/1.0 (https://github.com/stefanftn/baklava)' };
+const read = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d);
+const write = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function get(url, opt = {}) {
+  for (let i = 0; ; i++) {
+    try {
+      const r = await fetch(url, { ...opt, headers: { ...UA, ...opt.headers } });
+      if (r.ok) return r;
+      if (r.status === 404 || i >= 5) throw Object.assign(new Error(`${r.status} ${url}`), { final: true });
+      await sleep(Number(r.headers.get('retry-after') || 0) * 1000 || 3000 * (i + 1));
+    } catch (e) { if (e.final || i >= 5) throw e; await sleep(3000 * (i + 1)); }
+  }
+}
+const api = async (host, params) => (await get(`https://${host}/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`)).json();
+const strip = (h = '') => h.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;|&#160;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').toLowerCase();
+const warn = (m) => console.log(`::warning::${m}`);
+
+// 1. Articles as plain text
+for (const a of read('research/articles.json', [])) {
+  const [lang, title] = a.split(/:(.*)/);
+  const f = `research/wiki/${lang}-${slug(title)}.txt`;
+  if (fs.existsSync(f)) continue;
+  try {
+    const j = await api(`${lang}.wikipedia.org`, { action: 'query', prop: 'extracts|info', explaintext: '1', redirects: '1', titles: title });
+    const p = j.query.pages[0];
+    if (p.missing || !p.extract) { warn(`no article ${a}`); continue; }
+    write(f, `${p.title}\nhttps://${lang}.wikipedia.org/?oldid=${p.lastrevid} (CC BY-SA 4.0)\n\n${p.extract}\n`);
+    await sleep(300);
+  } catch (e) { warn(`${a}: ${e.message}`); }
+}
+
+const FREE = /^(cc0|cc[ -]by|public domain|pd|no restrictions|attribution|fal|gfdl)/i;
+const info = (p) => {
+  const i = p.imageinfo?.[0]; const m = i?.extmetadata || {};
+  return i && { file: p.title.replace(/^File:/, ''), w: i.width, h: i.height, license: strip(m.LicenseShortName?.value), author: strip(m.Artist?.value).slice(0, 160), date: strip(m.DateTimeOriginal?.value).slice(0, 60), desc: strip(m.ImageDescription?.value).slice(0, 220), thumb: i.thumburl, mime: i.mime };
+};
+
+// 2. Commons searches, with a numbered contact sheet for each
+for (const s of read('research/searches.json', [])) {
+  const f = `research/commons/${s.id}.json`;
+  if (fs.existsSync(f)) continue;
+  try {
+    const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: `${s.q} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(s.n || 12), prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '330' });
+    const list = (j.query?.pages || []).sort((a, b) => a.index - b.index).map(info).filter((x) => x && FREE.test(x.license) && x.w >= 500);
+    const tiles = [];
+    for (const [n, x] of list.entries()) {
+      const t = `/tmp/${s.id}-${n}.img`;
+      try { fs.writeFileSync(t, Buffer.from(await (await get(x.thumb)).arrayBuffer())); tiles.push('-label', String(n), t); } catch (e) { warn(e.message); }
+      delete x.thumb; await sleep(150);
+    }
+    if (tiles.length) { fs.mkdirSync('research/commons', { recursive: true }); execFileSync('montage', [...tiles, '-tile', '6x', '-geometry', '230x190+4+4', '-pointsize', '16', '-quality', '70', `research/commons/${s.id}.jpg`]); }
+    write(f, JSON.stringify(list, null, 1));
+  } catch (e) { warn(`${s.id}: ${e.message}`); }
+}
+
+// 3. Chosen images -> img/<id>.webp + data/images.json
+const requests = read('data/image-requests.json', []);
+const meta = read('data/images.json', {});
+for (const r of requests) {
+  const out = `img/${r.id}.webp`;
+  if (fs.existsSync(out) && meta[r.id]?.file === r.file) continue;
+  try {
+    const width = r.width || 1280;
+    const j = await api('commons.wikimedia.org', { action: 'query', titles: `File:${r.file}`, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(Math.max(width, 1280)) });
+    const x = info(j.query.pages[0]);
+    if (!x) { warn(`no file ${r.file}`); continue; }
+    if (!FREE.test(x.license)) { warn(`${r.file}: licence "${x.license}" is not free`); continue; }
+    const t = `/tmp/${r.id}.src`;
+    fs.writeFileSync(t, Buffer.from(await (await get(x.thumb)).arrayBuffer()));
+    const png = `/tmp/${r.id}.png`;
+    // crop is [x, y, w, h] in fractions of the picture
+    const c = r.crop ? ['-crop', `${Math.round(r.crop[2] * 1000) / 10}%x${Math.round(r.crop[3] * 1000) / 10}%+${0}+${0}`] : [];
+    const [w, h] = execFileSync('identify', ['-format', '%w %h', `${t}[0]`]).toString().split(' ').map(Number);
+    if (r.crop) c.splice(1, 1, `${Math.round(w * r.crop[2])}x${Math.round(h * r.crop[3])}+${Math.round(w * r.crop[0])}+${Math.round(h * r.crop[1])}`, '+repage');
+    execFileSync('convert', [`${t}[0]`, '-auto-orient', ...c, '-resize', `${width}x${width}>`, '-strip', png]);
+    fs.mkdirSync('img', { recursive: true });
+    execFileSync('cwebp', ['-quiet', '-m', '6', '-q', String(r.q || 68), png, '-o', out]);
+    const [ow, oh] = execFileSync('identify', ['-format', '%w %h', png]).toString().split(' ').map(Number);
+    meta[r.id] = { file: x.file, author: x.author, license: x.license, date: x.date, desc: x.desc, w: ow, h: oh };
+    await sleep(400);
+  } catch (e) { warn(`${r.id}: ${e.message}`); }
+}
+if (requests.length) {
+  const sorted = Object.fromEntries(Object.entries(meta).filter(([id]) => requests.some((r) => r.id === id)).sort(([a], [b]) => (a < b ? -1 : 1)));
+  write('data/images.json', `${JSON.stringify(sorted, null, 1)}\n`);
+}
+
+// 4. OpenStreetMap through Overpass
+for (const q of read('research/osm.json', [])) {
+  const f = `research/osm/${q.id}.json`;
+  if (fs.existsSync(f)) continue;
+  for (const host of ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter']) {
+    try {
+      const j = await (await get(host, { method: 'POST', body: new URLSearchParams({ data: q.query }) })).json();
+      if (!j.elements?.length) throw new Error('empty result');
+      write(f, JSON.stringify(j)); break;
+    } catch (e) { warn(`${q.id} ${host}: ${e.message}`); }
+  }
+}

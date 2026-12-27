@@ -1,0 +1,104 @@
+name: Deploy to GitHub Pages
+
+# main is published at the site root, every other unmerged branch at /preview/<branch>/.
+# Runs after CI finishes on any branch (workflow_run always runs in the context of main).
+# The root is always the newest main commit whose CI passed. A preview that fails to build is skipped.
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+  delete:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+
+# Never cancel a running deployment; a newer waiting run replaces an older waiting one.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Find the newest main commit with green CI
+        id: green
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SHA=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?branch=main&status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')
+          if [ -z "$SHA" ]; then echo "::error::CI has never passed on main, nothing to publish"; exit 1; fi
+          echo "Publishing main at $SHA"
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+      - name: Build main
+        run: |
+          git worktree add -q --detach /tmp/wt-main "${{ steps.green.outputs.sha }}"
+          node /tmp/wt-main/scripts/build.mjs "$PWD/_site"
+      - name: Build branch previews
+        run: |
+          mkdir -p _site/preview
+          LIST=""
+          for ref in $(git for-each-ref --format='%(refname:short)' refs/remotes/origin); do
+            branch="${ref#origin/}"
+            [ "$branch" = "main" ] || [ "$branch" = "HEAD" ] || [ "$branch" = "origin" ] && continue
+            # merged branches are already part of the site
+            git merge-base --is-ancestor "$ref" origin/main && continue
+            slug=$(echo "$branch" | tr '/' '-' | tr -cd 'A-Za-z0-9._-')
+            git worktree add -q --detach "/tmp/wt-$slug" "$ref" || continue
+            if [ -f "/tmp/wt-$slug/scripts/build.mjs" ] && timeout 120 node "/tmp/wt-$slug/scripts/build.mjs" "$PWD/_site/preview/$slug"; then
+              LIST="$LIST<li><a href=\"$slug/\">$branch</a></li>"
+            else
+              rm -rf "_site/preview/$slug"
+              echo "::warning::Preview build failed for $branch"
+            fi
+          done
+          cat > _site/preview/index.html <<HTML
+          <!doctype html><html lang="sr-Latn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>Baklava, probne verzije</title><style>body{font:18px/1.8 system-ui;margin:2rem}</style>
+          <h1>Probne verzije</h1><p><a href="../">Glavni sajt</a></p><ul>$LIST</ul></html>
+          HTML
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  # Opens the published site and every preview in a real browser, on phone and desktop width.
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Open the live site and previews
+        run: node tests/live.mjs "${{ needs.deploy.outputs.page_url }}"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: live-screenshots
+          path: test-results/
+          if-no-files-found: ignore

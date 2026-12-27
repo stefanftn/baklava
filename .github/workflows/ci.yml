@@ -1,0 +1,35 @@
+name: CI
+
+# Runs on every push: validates the content, builds the site and runs the browser test
+# (phone and desktop, console, no external requests, every section offline).
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Validate content
+        run: node scripts/validate.mjs
+      - name: Build site
+        run: node scripts/build.mjs _site
+      - name: Browser test
+        run: node tests/smoke.mjs _site
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots
+          path: test-results/
+          if-no-files-found: ignore

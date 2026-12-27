@@ -1,0 +1,50 @@
+name: Fetch data
+
+# Downloads what the site needs from Wikipedia, Wikimedia Commons and OpenStreetMap and commits it
+# to the branch that asked for it. Runs only when a request file changes, never on main.
+#  - research/articles.json   -> research/wiki/*.txt (plain text for fact checking)
+#  - research/searches.json   -> research/commons/*.json and contact sheets for choosing images
+#  - data/image-requests.json -> img/*.webp and data/images.json (author, licence)
+#  - research/osm.json        -> research/osm/*.json (coastline)
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - research/articles.json
+      - research/searches.json
+      - research/osm.json
+      - data/image-requests.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fetch-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick webp
+      - run: node scripts/fetch-data.mjs
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          for d in research data img; do [ -d "$d" ] && git add "$d"; done
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "data: fetch requested articles, images and coastline" -m "Co-Authored-By: Stefan <stefanilic3001@gmail.com>"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+          # a push made with the workflow token does not start CI by itself
+          gh workflow run ci.yml --ref "$GITHUB_REF_NAME"
