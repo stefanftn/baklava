@@ -30,6 +30,7 @@ const api = async (host, params) => {
 };
 const strip = (h = '') => h.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;|&#160;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').toLowerCase();
+const T0 = Date.now(), late = () => Date.now() - T0 > 18 * 60000; // stop in time so that what we have gets committed
 const warn = (m) => console.log(`::warning::${m}`);
 
 // 1. Articles as plain text
@@ -66,6 +67,7 @@ const info = (p) => {
 for (const s of read('research/searches.json', [])) {
   const f = `research/commons/${s.id}.json`;
   if (fs.existsSync(f)) continue;
+  if (late()) { warn(`out of time before ${s.id}, run again`); break; }
   try {
     const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: `${s.q} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(s.n || 12), prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '330' });
     const list = (j.query?.pages || []).sort((a, b) => a.index - b.index).map(info).filter((x) => x && FREE.test(x.license) && x.w >= 500);
