@@ -32,7 +32,7 @@ export const tile = (emblem, label, kind = 'story') => {
 };
 // Pure ornament that completes the last row of the wall
 export const filler = (i) => {
-  const flower = [tulip(100, 96, 1.5), carnation(100, 100, 1.5), rosette(100, 100, 44, 8, 'k', 't', 'r')][i % 3];
+  const flower = [tulip(100, 104, 1.25), carnation(100, 104, 1.35), rosette(100, 100, 44, 8, 'k', 't', 'r')][i % 3];
   const leaves = i % 3 === 2 ? '' : stem('M100 156V96') + saz(94, 156, 0.85, -48, true) + saz(106, 156, 0.85, 48);
   return `<svg class="tile" viewBox="0 0 200 200" aria-hidden="true">${R(0, 0, 200, 200, 'p')}${leaves}${flower}${corner(0, 0)}${corner(200, 0)}${corner(0, 200)}${corner(200, 200)}</svg>`;
 };
