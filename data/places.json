@@ -71,7 +71,7 @@
     "text": "Muzej"
    }
   ],
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Jezik bez glasa", "text": "Priča se da je u unutrašnjim dvorištima postojao ceo jezik znakova. Učili su ga i prinčevi, jer sultanu ne priliči da viče."}], "sources": [
    "w-topkapi-palace"
   ],
   "label": "Topkapi"
@@ -420,7 +420,7 @@
     "text": "Uskoro postaje džamija"
    }
   ],
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Princ u manastiru", "text": "Priča se da je Stefan Dečanski godine izgnanstva proveo baš u manastiru Pantokrator. Da je bio u Carigradu, zna se. Za sam manastir nismo našli potvrdu."}], "sources": [
    "w-zeyrek-mosque",
    "w-sr-симонида-палеолог"
   ],

@@ -1,7 +1,8 @@
 {
  "id": "iznik", "order": 8, "title": "Iznik i lale: kako nastaje pločica", "short": "Lale", "emblem": "lale", "epoch": "lala",
  "end": "Prvo crtež, pa boja, pa sjaj. Tako se puni i vaš zid.",
- "slides": [
+ "tales": [{"kind": "nepotvrdjeno", "title": "Tajna crvene boje", "text": "Priča se da je tajna izničke crvene izgubljena onog dana kada se ugasila poslednja peć i da je posle toga niko nije pogodio."}],
+"slides": [
   { "kind": "cover", "title": "Iznik i lale: kako nastaje pločica", "text": "Gradić na jezeru, šaka belog peska i cvet zbog kog su ljudi gubili glavu.", "sources": ["w-iznik", "w-iznik-pottery"] },
   { "title": "Hteli su porculan", "art": "iznik-porcelan", "text": "Sultani obožavaju kineski porculan. Majstori u Izniku ne znaju kako se pravi, pa krajem 15. veka smisle nešto svoje: belo kao porculan, ali po domaćem receptu. Već 1489. carska kuhinja kupuje od njih 97 posuda.", "places": ["topkapi"], "sources": ["w-iznik-pottery"] },
   { "kind": "layers", "title": "Šta se krije u jednoj pločici?", "art": "iznik-slojevi", "layers": [

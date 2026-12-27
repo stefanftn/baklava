@@ -13,3 +13,4 @@ Odluke donete bez pitanja, da rad ne stoji. Najnovije su na dnu.
 9. **Delovi po temama.** Svaka priča ima svoje crteže, zahteve za slike i pitanja u svojim fajlovima, a svaka slika svoj zapis o autoru i licenci (`data/images/<id>.json`). Tako se na više tema može raditi istovremeno.
 10. **Celina se pojavljuje tek kad je gotova.** Dok ekran nema `ready = true`, nema ga ni u meniju, ni na zidu, ni u vezama, pa sajt nikad nema praznih strana.
 11. **Rad u paraleli.** Na zahtev korisnika teme piše više agenata, svaki u svojim fajlovima. Zajednički stil, mapa, spajanje i završna provera su na jednom mestu.
+12. **Priče bez potvrde.** Na želju korisnika ne izbacuju se. Stoje u polju `tales`, u isprekidanom crvenom okviru sa oznakom „Legenda“ ili „Nepotvrđeno“, uvek odvojene od proverenog teksta. Ne ulaze u kviz. Jedino one smeju da budu bez izvora.

@@ -14,6 +14,7 @@ Za svakoga ko dodaje priču, mesto, ličnost ili pitanje. Pravila izgleda su u `
 - Svaka tvrdnja mora da stoji u izvoru koji je naveden u `sources`. Izvori su tekstovi na grani `data/research` (`research/wiki/*.txt`). Ne pišemo po sećanju: ako ne nađeš potvrdu, izbaci ili preformuliši.
 - Id izvora je u `data/sources.json` (pravi ga `scripts/make-sources.mjs`).
 - Legenda, predanje ili spor dobija `"tag": "Legenda"`, `"Predanje"` ili `"Istoričari se ne slažu"`, a i tekst to kaže.
+- Priča za koju nema potvrde u izvorima ne ide u glavni tekst, nego u okvir: `"tales": [{ "kind": "legenda" ili "nepotvrdjeno", "title": "...", "text": "..." }]`. Može da je ima ličnost, mesto, stavka u `serbia.json` i cela priča (tada stoji na završnom ekranu). Tekst sam kaže da se to samo priča („Priča se da...“), najviše 60 reči, izvor nije obavezan. Takva tvrdnja ne ulazi u kviz.
 - Pišemo svojim rečima.
 
 ## Priča: `data/presentations/<id>.json`

@@ -102,6 +102,10 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
 .chip { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; padding: .2rem .8rem .2rem .55rem; text-decoration: none; background: var(--pale); font-weight: 700; font-size: var(--small); line-height: 1.15; border-left: 5px solid var(--turq); }
 .chip .ico { width: 1.25em; height: 1.25em; color: var(--cobalt); }
+/* A story without proof: dashed frame, the tag sits on its upper edge */
+.hearsay { position: relative; border: 2px dashed var(--tomato); padding: 1.35rem 1rem 1rem; margin-top: 1.9rem; text-align: left; }
+.hearsay .tag { position: absolute; left: .8rem; top: 0; transform: translateY(-50%); margin: 0; }
+.hearsay h3 { margin: 0 0 .35rem; font-size: 1.25rem; } .hearsay p:not(.tag) { margin: 0; }
 .tag { display: inline-block; background: var(--tomato); color: #fff; font-weight: 700; font-size: var(--small); line-height: 1.2; padding: .25rem .7rem; margin-bottom: .7rem; }
 .btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 52px; padding: .5rem 1.2rem .5rem .9rem; background: var(--cobalt); color: var(--glaze); border: 2px solid var(--cobalt); text-decoration: none; font-weight: 700; line-height: 1.15; text-align: left; }
 .btn.quiet { background: var(--glaze); color: var(--cobalt); }

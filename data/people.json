@@ -758,7 +758,7 @@
   "mother": "gulnus",
   "role": "22. osmanski sultan",
   "text": "Hoće da vrati izgubljene zemlje, pa lično predvodi vojsku. Kod Sente 1697, na Tisi, gubi i bitku i velikog vezira. Dve godine kasnije mir se potpisuje u Sremskim Karlovcima, i carstvo ostaje bez Ugarske.",
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Kuća sa četvora vrata", "text": "Priča se da u Sremskim Karlovcima niko nije hteo da uđe poslednji. Zato je za pregovore napravljena kuća sa četvora vrata, da svi uđu u isto vreme."}], "sources": [
    "w-mustafa-ii"
   ],
   "look": {
@@ -1021,7 +1021,7 @@
   "mother": "Nakšidil-sultan",
   "role": "30. osmanski sultan, reformator",
   "text": "Život mu spasava sluškinja Dževri. Ubicama u oči baca pepeo, a princ beži preko krova. Osamnaest godina čeka, pa 1826. ukida janičare. Vojnicima i činovnicima stavlja fes umesto turbana i pokreće prve novine na turskom.",
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Škola za lekare", "text": "Kaže se da je baš on otvorio i prvu modernu školu za lekare u carstvu. U izvorima koje smo čitali to nismo našli."}], "sources": [
    "w-mahmud-ii"
   ],
   "consorts": [
@@ -1125,7 +1125,7 @@
   "mother": "Ševkefza-sultan",
   "role": "33. osmanski sultan",
   "text": "Sultan samo 93 dana, najkraće od svih. Obrazovan i osetljiv, slomi se pod pritiskom i brat ga zameni na prestolu. Ostatak života, 28 godina, provodi zatvoren u palati Čiragan. Pristalice su tri puta pokušale da ga oslobode.",
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Klavir iza zaključanih vrata", "text": "Priča se da je u Čiraganu godinama svirao klavir i pisao valcere i polke, muziku za balove na koje nije mogao da ode."}], "sources": [
    "w-murad-v"
   ],
   "look": {
@@ -1354,7 +1354,7 @@
   "born": "1522.",
   "died": "1578.",
   "text": "Pre udaje za Rustem-pašu neprijatelji pričaju da je mladoženja gubav. Lekar mu na košulji nađe vaš, a gubavce, veruje se, vaši izbegavaju. Znači, zdrav je, i svadba može! Sinan je za Mihrimah sagradio dve džamije.",
-  "sources": [
+  "tales": [{"kind": "legenda", "title": "Dve džamije za jednu ljubav", "text": "Priča se da je Sinan bio zaljubljen u Mihrimah, a nije smeo da kaže. Zato joj je sagradio dve džamije. Kažu da jednog dana u godini, kada su dan i noć jednaki, iza jedne zalazi sunce, a iza druge izlazi mesec."}], "sources": [
    "w-mihrimah-sultan-daughter-of-suleiman-i"
   ],
   "father": "sulejman",
@@ -1725,7 +1725,7 @@
   "born": "između 1488. i 1490.",
   "died": "1588.",
   "text": "Dete iz hrišćanske porodice, odveden u janičare. Na pohodima gradi mostove, a arhitekta postaje tek sa skoro pedeset. Onda za pola veka podigne preko tri stotine građevina. Sam kaže: Šehzade je delo šegrta, Sulejmanija kalfe, a Selimija majstora.",
-  "sources": [
+  "tales": [{"kind": "legenda", "title": "Dve džamije za jednu ljubav", "text": "Priča se da je Sinan bio zaljubljen u Mihrimah, a nije smeo da kaže. Zato joj je sagradio dve džamije. Kažu da jednog dana u godini, kada su dan i noć jednaki, iza jedne zalazi sunce, a iza druge izlazi mesec."}], "sources": [
    "w-mimar-sinan"
   ],
   "with": [
@@ -1782,7 +1782,7 @@
   "born": "1881.",
   "died": "1938.",
   "text": "Rođen je u Solunu. Posle Prvog svetskog rata predvodi borbu za nezavisnost i 1923. proglašava republiku. Uvodi latinicu i sam putuje po zemlji da ljude nauči nova slova. Umire u palati Dolmabahče, 10. novembra u 9 i 5.",
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Predsednik sa kredom", "text": "Priča se da je nova slova predavao lično: stane pred školsku tablu, uzme kredu i piše pred okupljenim narodom, od grada do grada."}], "sources": [
    "w-mustafa-kemal-ataturk"
   ],
   "with": [
@@ -1876,7 +1876,7 @@
   "born": "oko 1276. ili 1284.",
   "died": "1331.",
   "text": "Pobuni se protiv oca Milutina i izgubi. Otac ga daje oslepiti i šalje u Carigrad, u izgnanstvo koje traje sedam godina. Kad se vrati i Milutin umre, skida zavoj sa očiju i objavi da mu je sveti Nikola vratio vid.",
-  "sources": [
+  "tales": [{"kind": "nepotvrdjeno", "title": "Princ u manastiru", "text": "Priča se da je Stefan Dečanski godine izgnanstva proveo baš u manastiru Pantokrator. Da je bio u Carigradu, zna se. Za sam manastir nismo našli potvrdu."}], "sources": [
    "w-sr-стефан-дечански"
   ],
   "with": [

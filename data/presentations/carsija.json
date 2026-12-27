@@ -1,6 +1,7 @@
 {
  "id": "carsija", "order": 7, "title": "Čaršija, kafa i začini", "short": "Čaršija", "emblem": "carsija", "epoch": "osmansko", "end": "Zaključana čaršija, zabranjena šoljica i kolač po kome se zove ovaj sajt.",
- "slides": [
+ "tales": [{"kind": "nepotvrdjeno", "title": "Igra sa cenom", "text": "Kaže se da cenkanje ima svoja pravila. Prvu cenu niko ne misli ozbiljno, a kad stigne čaj, razgovor tek počinje. Ko odmah plati, trgovcu pokvari zabavu."}],
+"slides": [
   { "kind": "cover", "title": "Čaršija, kafa i začini", "text": "Natkriveni grad, šoljica koju je sultan zabranio i kolač po kome se zove ovaj sajt.", "places": ["kapali-carsija", "misirska-carsija"], "sources": ["w-grand-bazaar-istanbul", "w-turkish-coffee", "w-baklava"] },
   { "title": "Grad pod krovom", "art": "carsija-krov", "text": "Zimi 1455. na 1456. Mehmed Drugi počinje da zida kuću za trgovinu tkaninama i draguljima. Oko nje niče radnja do radnje. Danas je Kapali čaršija 61 natkrivena ulica i više od četiri hiljade radnji.", "places": ["kapali-carsija"], "people": ["mehmed-ii"], "sources": ["w-grand-bazaar-istanbul"] },
   { "kind": "layers", "title": "Ulica za svaki zanat", "art": "carsija-ulica", "places": ["kapali-carsija"], "sources": ["w-grand-bazaar-istanbul"], "layers": [

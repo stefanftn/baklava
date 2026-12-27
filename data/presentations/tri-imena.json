@@ -1,7 +1,8 @@
 {
  "id": "tri-imena", "order": 1, "title": "Tri imena grada", "short": "Tri imena", "emblem": "imena", "epoch": "vizantion",
  "end": "Vizantion, Konstantinopolj, Istanbul. Sva tri su i dalje tu, jedno ispod drugog.",
- "slides": [
+ "tales": [{"kind": "nepotvrdjeno", "title": "Ime na novcu", "text": "Često se kaže da su i sultani na svoj novac stavljali ime Kostantinije, još dugo posle osvajanja. Zvuči verovatno, ali u našim izvorima to ne piše."}],
+"slides": [
   { "kind": "cover", "title": "Tri imena grada", "text": "Vizantion, Konstantinopolj, Istanbul. Isti bregovi i isto more. Tri potpuno različita sveta.", "sources": ["w-names-of-istanbul"] },
   { "tag": "Legenda", "title": "Naspram slepih", "art": "dve-obale", "text": "Grk Vizas pita proročište gde da podigne grad. Odgovor je zagonetka: naspram zemlje slepih. On stiže do moreuza i vidi naseljenu azijsku obalu. Preko puta stoji mnogo bolje mesto, a prazno. Kako to nisu videli? Tu će biti Vizantion.", "places": ["kadikoj"], "sources": ["w-byzas", "w-chalcedon"] },
   { "kind": "layers", "title": "Zašto baš ovde?", "art": "poluostrvo", "layers": [
