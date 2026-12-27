@@ -26,7 +26,7 @@ export function loadImages() {
   const requests = dir('data/image-requests').flatMap((f) => readJson(`data/image-requests/${f}`));
   const meta = Object.fromEntries(dir('data/images').map((f) => [f.replace(/\.json$/, ''), readJson(`data/images/${f}`)]));
   const images = {};
-  for (const r of requests) if (meta[r.id]) images[r.id] = { ...meta[r.id], alt: r.alt, caption: r.caption };
+  for (const r of requests) if (meta[r.id]) images[r.id] = { ...meta[r.id], author: meta[r.id].author || r.author, alt: r.alt, caption: r.caption };
   return { requests, images };
 }
 const readQuiz = () => {
