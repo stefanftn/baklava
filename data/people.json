@@ -23,10 +23,14 @@
   "tag": "Legenda",
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "t",
-   "trim": "w",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "tree"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -56,9 +60,10 @@
   "look": {
    "hat": "bigturban",
    "beard": 2,
-   "robe": "k",
+   "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k"
   }
  },
  {
@@ -90,9 +95,10 @@
   "look": {
    "hat": "bigturban",
    "beard": 2,
-   "robe": "m",
+   "robe": "k",
    "trim": "w",
-   "bg": "l"
+   "bg": "l",
+   "beardc": "w"
   }
  },
  {
@@ -124,10 +130,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "bolt"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -156,7 +166,10 @@
    "beard": 1,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "leaf"
+   ]
   }
  },
  {
@@ -194,8 +207,9 @@
    "hat": "bigturban",
    "beard": 1,
    "robe": "m",
-   "trim": "w",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "beardc": "k"
   }
  },
  {
@@ -232,9 +246,13 @@
   "look": {
    "hat": "bigturban",
    "beard": 1,
-   "robe": "r",
+   "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "with": [
+    "rose"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -263,7 +281,8 @@
    "beard": 2,
    "robe": "t",
    "trim": "k",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w"
   }
  },
  {
@@ -292,10 +311,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
    "trim": "r",
-   "bg": "l"
+   "bg": "l",
+   "moustache": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -332,7 +355,12 @@
    "beard": 2,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w",
+   "with": [
+    "cintamani"
+   ],
+   "cap": "tall"
   }
  },
  {
@@ -365,10 +393,11 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "r",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "p"
   }
  },
  {
@@ -403,7 +432,11 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "l"
+   "bg": "l",
+   "with": [
+    "plume"
+   ],
+   "beardc": "m"
   }
  },
  {
@@ -431,8 +464,12 @@
    "hat": "bigturban",
    "beard": 2,
    "robe": "m",
-   "trim": "k",
-   "bg": "p"
+   "trim": "w",
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -461,10 +498,13 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "dome"
+   ]
   },
   "tag": "Istorija i legenda"
  },
@@ -497,8 +537,11 @@
    "hat": "bigturban",
    "beard": 1,
    "robe": "w",
-   "trim": "t",
-   "bg": "p"
+   "trim": "m",
+   "bg": "p",
+   "with": [
+    "coins"
+   ]
   }
  },
  {
@@ -525,9 +568,12 @@
   "look": {
    "hat": "bigturban",
    "beard": 0,
-   "robe": "r",
+   "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -556,10 +602,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
+   "beard": 1,
    "robe": "k",
    "trim": "r",
-   "bg": "l"
+   "bg": "l",
+   "with": [
+    "mace"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -588,10 +638,11 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 2,
-   "robe": "m",
+   "beard": 1,
+   "robe": "w",
    "trim": "r",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k"
   }
  },
  {
@@ -622,8 +673,11 @@
    "hat": "bigturban",
    "beard": 1,
    "robe": "t",
-   "trim": "k",
-   "bg": "p"
+   "trim": "w",
+   "bg": "p",
+   "with": [
+    "bow"
+   ]
   }
  },
  {
@@ -652,7 +706,8 @@
    "beard": 2,
    "robe": "w",
    "trim": "k",
-   "bg": "p"
+   "bg": "l",
+   "beardc": "w"
   }
  },
  {
@@ -681,7 +736,8 @@
    "beard": 2,
    "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w"
   }
  },
  {
@@ -710,7 +766,11 @@
    "beard": 2,
    "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -737,9 +797,13 @@
   "look": {
    "hat": "bigturban",
    "beard": 1,
-   "robe": "r",
-   "trim": "t",
-   "bg": "l"
+   "robe": "m",
+   "trim": "w",
+   "bg": "l",
+   "with": [
+    "tulip"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -768,7 +832,10 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "book"
+   ]
   }
  },
  {
@@ -797,7 +864,8 @@
    "beard": 2,
    "robe": "m",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w"
   }
  },
  {
@@ -829,7 +897,11 @@
    "beard": 2,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -858,7 +930,11 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "w",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -885,9 +961,13 @@
   "look": {
    "hat": "bigturban",
    "beard": 2,
-   "robe": "r",
+   "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "flute"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -913,10 +993,14 @@
   ],
   "look": {
    "hat": "bigturban",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "moustache": "k",
+   "with": [
+    "plume"
+   ]
   }
  },
  {
@@ -941,14 +1025,20 @@
    "w-mahmud-ii"
   ],
   "consorts": [
-   "bezmialem"
+   "bezmialem",
+   "pertevnijal"
   ],
   "look": {
    "hat": "fez",
-   "beard": 2,
+   "beard": 1,
    "robe": "k",
-   "trim": "r",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "uniform",
+    "sash"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -976,8 +1066,12 @@
    "hat": "fez",
    "beard": 1,
    "robe": "k",
-   "trim": "t",
-   "bg": "l"
+   "trim": "k",
+   "bg": "l",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1004,9 +1098,13 @@
   "look": {
    "hat": "fez",
    "beard": 2,
-   "robe": "m",
-   "trim": "r",
-   "bg": "p"
+   "robe": "k",
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -1032,10 +1130,14 @@
   ],
   "look": {
    "hat": "fez",
-   "beard": 1,
+   "beard": 0,
    "robe": "t",
-   "trim": "k",
-   "bg": "p"
+   "trim": "t",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "moustache": "k"
   }
  },
  {
@@ -1062,9 +1164,13 @@
   "look": {
    "hat": "fez",
    "beard": 2,
-   "robe": "k",
-   "trim": "w",
-   "bg": "p"
+   "robe": "m",
+   "trim": "m",
+   "bg": "l",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1090,10 +1196,14 @@
   ],
   "look": {
    "hat": "fez",
-   "beard": 2,
+   "beard": 1,
    "robe": "t",
-   "trim": "w",
-   "bg": "p"
+   "trim": "t",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -1122,10 +1232,14 @@
   ],
   "look": {
    "hat": "fez",
-   "beard": 1,
+   "beard": 0,
    "robe": "k",
-   "trim": "t",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "with": [
+    "uniform"
+   ],
+   "moustache": "m"
   }
  },
  {
@@ -1149,7 +1263,11 @@
    "beard": 2,
    "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "palette"
+   ],
+   "beardc": "w"
   },
   "mother": "Hajranidil-kadin"
  },
@@ -1171,7 +1289,8 @@
    "beard": 0,
    "robe": "l",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "t"
   }
  },
  {
@@ -1191,7 +1310,8 @@
    "beard": 0,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "w"
   }
  },
  {
@@ -1214,9 +1334,15 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "r",
+   "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "hair": "r",
+   "c": "l",
+   "with": [
+    "letter"
+   ],
+   "cap": "cone"
   }
  },
  {
@@ -1242,7 +1368,11 @@
    "beard": 0,
    "robe": "k",
    "trim": "t",
-   "bg": "l"
+   "bg": "l",
+   "c": "m",
+   "with": [
+    "dome"
+   ]
   }
  },
  {
@@ -1263,9 +1393,10 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "m",
-   "trim": "r",
-   "bg": "p"
+   "robe": "w",
+   "trim": "t",
+   "bg": "p",
+   "c": "m"
   }
  },
  {
@@ -1283,9 +1414,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "t",
-   "trim": "r",
-   "bg": "p"
+   "robe": "m",
+   "trim": "w",
+   "bg": "p",
+   "c": "t",
+   "with": [
+    "pearls"
+   ]
   }
  },
  {
@@ -1307,9 +1442,14 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "r",
+   "robe": "k",
    "trim": "t",
-   "bg": "l"
+   "bg": "l",
+   "c": "k",
+   "with": [
+    "pearls"
+   ],
+   "cap": "diadem"
   }
  },
  {
@@ -1330,9 +1470,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "k",
-   "trim": "r",
-   "bg": "p"
+   "robe": "t",
+   "trim": "w",
+   "bg": "p",
+   "c": "k",
+   "with": [
+    "dome"
+   ]
   }
  },
  {
@@ -1350,9 +1494,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "l",
-   "trim": "r",
-   "bg": "p"
+   "robe": "k",
+   "trim": "w",
+   "bg": "p",
+   "c": "l",
+   "with": [
+    "bud"
+   ]
   }
  },
  {
@@ -1370,9 +1518,10 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "t",
-   "trim": "w",
-   "bg": "p"
+   "robe": "m",
+   "trim": "k",
+   "bg": "p",
+   "c": "w"
   }
  },
  {
@@ -1390,9 +1539,13 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "m",
-   "trim": "w",
-   "bg": "p"
+   "robe": "w",
+   "trim": "m",
+   "bg": "p",
+   "c": "t",
+   "with": [
+    "bridge"
+   ]
   }
  },
  {
@@ -1411,9 +1564,10 @@
   "look": {
    "hat": "veil",
    "beard": 0,
-   "robe": "k",
+   "robe": "l",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "k"
   }
  },
  {
@@ -1435,7 +1589,10 @@
    "robe": "k",
    "trim": "w",
    "bg": "p",
-   "halo": true
+   "halo": true,
+   "with": [
+    "city"
+   ]
   },
   "father": "Konstancije Hlor",
   "mother": "Jelena"
@@ -1458,10 +1615,13 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "r",
+   "robe": "k",
    "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "with": [
+    "dome"
+   ]
   },
   "consorts": [
    "teodora"
@@ -1485,10 +1645,14 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "t",
-   "trim": "r",
+   "robe": "k",
+   "trim": "t",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "with": [
+    "pearls"
+   ],
+   "hair": "m"
   }
  },
  {
@@ -1513,7 +1677,11 @@
    "beard": 1,
    "robe": "k",
    "trim": "r",
-   "bg": "p"
+   "bg": "p",
+   "beardc": "k",
+   "with": [
+    "star"
+   ]
   },
   "father": "Car Manojlo II",
   "mother": "jelena-dragas"
@@ -1538,9 +1706,14 @@
   "look": {
    "hat": "hood",
    "beard": 1,
-   "robe": "m",
+   "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "ball"
+   ],
+   "beardc": "k",
+   "c": "m"
   }
  },
  {
@@ -1565,7 +1738,11 @@
    "beard": 2,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "dividers"
+   ],
+   "beardc": "w"
   }
  },
  {
@@ -1589,7 +1766,11 @@
    "beard": 1,
    "robe": "t",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "wings"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1613,7 +1794,12 @@
    "beard": 0,
    "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "l",
+   "with": [
+    "suit"
+   ],
+   "brows": 1,
+   "cap": "sidepart"
   }
  },
  {
@@ -1635,10 +1821,14 @@
   "look": {
    "hat": "crown",
    "beard": 2,
-   "robe": "r",
+   "robe": "k",
    "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "beardc": "w",
+   "with": [
+    "cross"
+   ]
   },
   "father": "Kralj Uroš I",
   "mother": "Kraljica Jelena",
@@ -1665,10 +1855,14 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "k",
-   "trim": "r",
+   "robe": "t",
+   "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "hair": "k",
+   "with": [
+    "pearls"
+   ]
   },
   "father": "Car Andronik II",
   "mother": "Carica Irina"
@@ -1695,7 +1889,11 @@
    "robe": "t",
    "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "with": [
+    "blindfold"
+   ],
+   "beardc": "m"
   },
   "father": "milutin"
  },
@@ -1719,9 +1917,10 @@
   "look": {
    "hat": "crown",
    "beard": 0,
-   "robe": "t",
+   "robe": "m",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "hair": "m"
   },
   "father": "Knez Lazar",
   "mother": "Kneginja Milica"
@@ -1748,7 +1947,11 @@
    "robe": "k",
    "trim": "r",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "beardc": "k",
+   "with": [
+    "pen"
+   ]
   },
   "father": "Knez Lazar",
   "mother": "Kneginja Milica"
@@ -1772,9 +1975,11 @@
    "hat": "crown",
    "beard": 0,
    "robe": "m",
-   "trim": "r",
+   "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "c": "w",
+   "cap": "diadem"
   },
   "father": "Konstantin Dejanović"
  },
@@ -1798,8 +2003,12 @@
    "hat": "crown",
    "beard": 2,
    "robe": "m",
-   "trim": "r",
-   "bg": "p"
+   "trim": "k",
+   "bg": "p",
+   "beardc": "w",
+   "with": [
+    "city"
+   ]
   },
   "father": "Vuk Branković",
   "mother": "Mara, ćerka kneza Lazara"
@@ -1827,7 +2036,9 @@
    "beard": 0,
    "robe": "k",
    "trim": "w",
-   "bg": "p"
+   "bg": "p",
+   "c": "t",
+   "cap": "diadem"
   },
   "father": "djuradj",
   "mother": "Irina Kantakuzin"
@@ -1853,7 +2064,11 @@
    "beard": 1,
    "robe": "k",
    "trim": "r",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "pen"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1881,7 +2096,11 @@
    "beard": 2,
    "robe": "k",
    "trim": "t",
-   "bg": "p"
+   "bg": "p",
+   "with": [
+    "bridge"
+   ],
+   "beardc": "k"
   }
  },
  {
@@ -1904,9 +2123,14 @@
    "hat": "hood",
    "beard": 2,
    "robe": "k",
-   "trim": "r",
+   "trim": "w",
    "bg": "l",
-   "halo": true
+   "halo": true,
+   "with": [
+    "cross"
+   ],
+   "beardc": "w",
+   "cap": "mitre"
   }
  }
 ]
