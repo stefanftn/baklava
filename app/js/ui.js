@@ -9,8 +9,8 @@ export const figureHtml = (id, { cls = '', eager = false } = {}) => {
 };
 // Commons author fields carry notes that are not part of the name
 const author = (a) => {
-  const n = a.replace(/^Painting: Unknown artist Photograph: /, '').replace(/^Photograph:\s*/, '').replace(/\s*\((photographer|commanditaire)\)/i, '').replace(/^(Agence Rol)\..*/, '$1').replace(/^Workshop of Paolo Veronese.*/, 'radionica Paola Veronezea').replace(/ \(engraver\), after (.*) \(painter\)/, ', prema slici: $1').replace(/ from [^,]+(, [^,]+)*$/, '').replace(/\s*FRCP\(Glasg\)$/, '').replace(/, photographer$/, '');
-  return /^(unknown|anonymous|unidentified)/i.test(n) ? 'nepoznat autor' : n;
+  const n = a.replace(/^Painting: Unknown artist Photograph: /, '').replace(/^Workshop of Titian.*/, 'Ticijanova radionica').replace(/^User:\s*/, '').replace(/^Attribué à /, 'pripisuje se: ').replace(/^Photograph:\s*/, '').replace(/\s*\((photographer|commanditaire)\)/i, '').replace(/^(Agence Rol)\..*/, '$1').replace(/^Workshop of Paolo Veronese.*/, 'radionica Paola Veronezea').replace(/ \(engraver\), after (.*) \(painter\)/, ', prema slici: $1').replace(/ from [^,]+(, [^,]+)*$/, '').replace(/\s*FRCP\(Glasg\)$/, '').replace(/, photographer$/, '');
+  return /^(unknown|anonymous|unidentified|\d)/i.test(n) ? 'nepoznat autor' : n;
 };
 const licence = (l) => ({ 'Public domain': 'javno vlasništvo', 'No restrictions': 'bez ograničenja' }[l] || l);
 export const creditHtml = (id) => { const m = db.images[id]; return m ? `${m.caption ? `${esc(m.caption)} ` : ''}<span class="credit">Slika: ${esc(author(m.author))}, ${esc(licence(m.license))}</span>` : ''; };
