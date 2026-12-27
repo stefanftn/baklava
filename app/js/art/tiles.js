@@ -30,6 +30,12 @@ export const tile = (emblem, label, kind = 'story') => {
   const edge = [[100, 0, 0], [100, 200, 0], [0, 100, 90], [200, 100, 90]].map(([x, y, r]) => G(P('M0-9L22 0 0 9-22 0Z', inv ? 'm o' : 'l o') + C(0, 0, 3, inv ? 'w' : 'k'), x, y, 1, r)).join('');
   return `<svg class="tile ${kind}" viewBox="0 0 200 200" aria-hidden="true">${R(0, 0, 200, 200, inv ? 'k' : 'w')}${P('M34 8H70M130 8H166M34 192H70M130 192H166M8 34V70M8 130V166M192 34V70M192 130V166', inv ? 'ln wl s1' : 'ln s1')}${edge}${corner(0, 0, inv)}${corner(200, 0, inv)}${corner(0, 200, inv)}${corner(200, 200, inv)}<g class="emblem">${(EMBLEMS[emblem] || EMBLEMS.lale)()}</g>${P('M22 162L36 143H164L178 162 164 181H36Z', inv ? 'w o' : 'k o band')}${T(100, 171.5, label, 26, inv ? 'k' : 'w')}</svg>`;
 };
+// Pure ornament that completes the last row of the wall
+export const filler = (i) => {
+  const flower = [tulip(100, 96, 1.5), carnation(100, 100, 1.5), rosette(100, 100, 44, 8, 'k', 't', 'r')][i % 3];
+  const leaves = i % 3 === 2 ? '' : stem('M100 156V96') + saz(94, 156, 0.85, -48, true) + saz(106, 156, 0.85, 48);
+  return `<svg class="tile" viewBox="0 0 200 200" aria-hidden="true">${R(0, 0, 200, 200, 'p')}${leaves}${flower}${corner(0, 0)}${corner(200, 0)}${corner(0, 200)}${corner(200, 200)}</svg>`;
+};
 // Epoch motifs for the time slider and the story covers
 export const EPOCH = {
   vizantion: () => G(waves(0, 52, 3, 11).replace(/d="M(0|-13)/g, 'd="M0'), -26, -8),
