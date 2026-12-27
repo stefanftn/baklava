@@ -1,0 +1,895 @@
+[
+ {
+  "id": "aja-sofija",
+  "name": "Aja Sofija",
+  "native": "Ayasofya",
+  "art": "hagia",
+  "lon": 28.98,
+  "lat": 41.0086,
+  "built": 360,
+  "tier": 1,
+  "sub": "Crkva, džamija, muzej, pa opet džamija",
+  "text": "Car Justinijan je hteo zgradu kakvu svet nije video i dobio je za manje od šest godina. Kupola izgleda kao da visi sa neba. Tu su krunisani carevi, a sultani su dolazili na molitvu petkom.",
+  "phases": [
+   {
+    "year": 360,
+    "text": "Prva crkva, sa drvenim krovom"
+   },
+   {
+    "year": 537,
+    "text": "Justinijanova crkva, koja stoji i danas"
+   },
+   {
+    "year": 1453,
+    "text": "Džamija"
+   },
+   {
+    "year": 1935,
+    "text": "Muzej"
+   },
+   {
+    "year": 2020,
+    "text": "Ponovo džamija"
+   }
+  ],
+  "sources": [
+   "w-hagia-sophia"
+  ]
+ },
+ {
+  "id": "topkapi",
+  "name": "Topkapi palata",
+  "native": "Topkapı Sarayı",
+  "art": "topkapi",
+  "lon": 28.9834,
+  "lat": 41.013,
+  "built": 1459,
+  "tier": 1,
+  "sub": "Dom sultana skoro četiri veka",
+  "text": "Četiri dvorišta, jedno iza drugog, i u svako sledeće sme sve manje ljudi. Skoro četiri veka odavde se vladalo carstvom. Na kraju je bila mala vrata sultan čuvao samo za sebe: pogled na Bosfor.",
+  "phases": [
+   {
+    "year": 1459,
+    "text": "Mehmed Osvajač počinje gradnju"
+   },
+   {
+    "year": 1574,
+    "text": "Sinan obnavlja izgorele kuhinje"
+   },
+   {
+    "year": 1853,
+    "text": "Dvor se seli u Dolmabahče"
+   },
+   {
+    "year": 1924,
+    "text": "Muzej"
+   }
+  ],
+  "sources": [
+   "w-topkapi-palace"
+  ]
+ },
+ {
+  "id": "cisterna",
+  "name": "Bazilika cisterna",
+  "native": "Yerebatan Sarnıcı",
+  "art": "cisterna",
+  "lon": 28.9779,
+  "lat": 41.0084,
+  "built": 532,
+  "tier": 2,
+  "sub": "Grad ispod grada",
+  "text": "Pod gradom leži jezero sa krovom. Drži ga 336 mermernih stubova, visokih devet metara. Voda je stizala akvaduktom i čuvala se za palatu. Pod dva stuba leže glave Meduze, jedna naopako, druga na boku.",
+  "phases": [
+   {
+    "year": 532,
+    "text": "Gradi je Justinijan, posle pobune Nika"
+   },
+   {
+    "year": 1987,
+    "text": "Otvorena kao muzej, pošto je izvađeno 50.000 tona mulja"
+   }
+  ],
+  "sources": [
+   "w-basilica-cistern"
+  ]
+ },
+ {
+  "id": "hipodrom",
+  "name": "Hipodrom",
+  "native": "At Meydanı",
+  "art": "hipodrom",
+  "lon": 28.9757,
+  "lat": 41.0063,
+  "built": 203,
+  "tier": 1,
+  "sub": "Trke, carevi i pobune",
+  "text": "Sto hiljada ljudi viče, osam zaprega juri u krug, a car gleda iz lože. Ovde su se slavile pobede i počinjale pobune. Staza je danas dva metra ispod trga, ali su obelisci i zmijski stub ostali na svojim mestima.",
+  "phases": [
+   {
+    "year": 203,
+    "text": "Gradi ga Septimije Sever"
+   },
+   {
+    "year": 330,
+    "text": "Konstantin ga širi"
+   },
+   {
+    "year": 390,
+    "text": "Stiže obelisk iz Egipta"
+   },
+   {
+    "year": 532,
+    "text": "Pobuna Nika"
+   },
+   {
+    "year": 1204,
+    "text": "Krstaši odnose bronzane konje"
+   }
+  ],
+  "sources": [
+   "w-hippodrome-of-constantinople"
+  ]
+ },
+ {
+  "id": "plava-dzamija",
+  "name": "Plava džamija",
+  "native": "Sultanahmet Camii",
+  "art": "plava",
+  "lon": 28.9768,
+  "lat": 41.0054,
+  "built": 1609,
+  "tier": 1,
+  "sub": "Šest minareta",
+  "text": "Mladi sultan Ahmed je želeo džamiju ravnu Aja Sofiji, tačno preko puta nje. Ime je dobila po plavim izničkim pločicama iznutra. Šest minareta je izazvalo čuđenje, jer ih je toliko imala samo džamija u Meki.",
+  "phases": [
+   {
+    "year": 1609,
+    "text": "Počinje gradnja"
+   },
+   {
+    "year": 1617,
+    "text": "Završena, u godini Ahmedove smrti"
+   }
+  ],
+  "sources": [
+   "w-blue-mosque-istanbul",
+   "w-ahmed-i"
+  ],
+  "dx": 6,
+  "dy": 16
+ },
+ {
+  "id": "aja-irina",
+  "name": "Aja Irina",
+  "native": "Aya İrini",
+  "art": "irina",
+  "lon": 28.9812,
+  "lat": 41.0097,
+  "built": 337,
+  "tier": 3,
+  "sub": "Crkva Božjeg mira",
+  "text": "Starija je od Justinijanove Aja Sofije i jedna od retkih crkava koje nikad nisu postale džamija. Osmanlije su je koristile kao skladište oružja. Danas se u njoj sviraju koncerti.",
+  "phases": [
+   {
+    "year": 337,
+    "text": "Crkva iz 4. veka"
+   },
+   {
+    "year": 532,
+    "text": "Izgorela u pobuni Nika, pa obnovljena"
+   },
+   {
+    "year": 1453,
+    "text": "Skladište oružja"
+   }
+  ],
+  "sources": [
+   "w-hagia-irene"
+  ],
+  "dx": 14,
+  "dy": -14
+ },
+ {
+  "id": "konstantinov-stub",
+  "name": "Konstantinov stub",
+  "native": "Çemberlitaş",
+  "art": "stub",
+  "lon": 28.9712,
+  "lat": 41.0087,
+  "built": 328,
+  "tier": 3,
+  "sub": "Stariji od svega oko sebe",
+  "text": "Na vrhu je stajao kip cara Konstantina, sa zracima oko glave kao bog sunca. Kip je oluja oborila pre devet vekova. Stub je preživeo požare i zemljotrese, opasan gvozdenim obručima. Zato ga i zovu Stub sa obručima.",
+  "phases": [
+   {
+    "year": 328,
+    "text": "Podignut za otvaranje grada"
+   },
+   {
+    "year": 1106,
+    "text": "Oluja obara carev kip"
+   }
+  ],
+  "sources": [
+   "w-column-of-constantine"
+  ]
+ },
+ {
+  "id": "kapali-carsija",
+  "name": "Kapali čaršija",
+  "native": "Kapalıçarşı",
+  "art": "carsija",
+  "lon": 28.968,
+  "lat": 41.0107,
+  "built": 1456,
+  "tier": 1,
+  "sub": "Grad pod krovom",
+  "text": "Šezdeset i jedna natkrivena ulica i preko četiri hiljade radnji. Počela je kao kamena zgrada za tkanine i nakit koju je podigao Mehmed Osvajač. Svaki zanat je imao svoju ulicu, i ulice i danas nose njihova imena.",
+  "phases": [
+   {
+    "year": 1456,
+    "text": "Mehmed gradi prvi bedesten"
+   },
+   {
+    "year": 1894,
+    "text": "Teško oštećena u zemljotresu"
+   }
+  ],
+  "sources": [
+   "w-grand-bazaar-istanbul"
+  ]
+ },
+ {
+  "id": "misirska-carsija",
+  "name": "Misirska čaršija",
+  "native": "Mısır Çarşısı",
+  "art": "misir",
+  "lon": 28.9706,
+  "lat": 41.0166,
+  "built": 1660,
+  "tier": 2,
+  "sub": "Miris začina",
+  "text": "Cimet, šafran, biber. Izgrađena je novcem od poreza iz Egipta, pa se zove Misirska. Reč misir na turskom znači i Egipat i kukuruz, pa je neki stranci greškom zovu Kukuruzna čaršija.",
+  "phases": [
+   {
+    "year": 1660,
+    "text": "Gradi se uz Novu džamiju"
+   }
+  ],
+  "sources": [
+   "w-spice-bazaar-istanbul"
+  ]
+ },
+ {
+  "id": "rustem-pasina",
+  "name": "Rustem-pašina džamija",
+  "native": "Rüstem Paşa Camii",
+  "art": "rustem",
+  "lon": 28.9686,
+  "lat": 41.0175,
+  "built": 1563,
+  "tier": 3,
+  "sub": "Bašta od pločica",
+  "text": "Mala spolja, a unutra bašta. Zidove od poda do plafona pokrivaju izničke pločice sa desetinama različitih cvetova. Podigao ju je Sinan za velikog vezira Rustem-pašu, zeta sultana Sulejmana, i to iznad radnji koje je izdržavaju.",
+  "phases": [
+   {
+    "year": 1563,
+    "text": "Završena posle vezirove smrti"
+   }
+  ],
+  "sources": [
+   "w-rustem-pasha-mosque"
+  ],
+  "dx": -20,
+  "dy": -4
+ },
+ {
+  "id": "sulejmanija",
+  "name": "Sulejmanija",
+  "native": "Süleymaniye Camii",
+  "art": "sulejmanija",
+  "lon": 28.9639,
+  "lat": 41.0162,
+  "built": 1550,
+  "tier": 1,
+  "sub": "Kruna grada",
+  "text": "Džamija sa školama, bolnicom i kuhinjom za siromašne, ceo mali grad na brdu. Sinan je završio za sedam godina. U dvorištu leže Sulejman i Hurem, svako u svom mauzoleju, a sam graditelj iza zida, na uglu.",
+  "phases": [
+   {
+    "year": 1550,
+    "text": "Položen temelj"
+   },
+   {
+    "year": 1557,
+    "text": "Svečano otvorena"
+   }
+  ],
+  "sources": [
+   "w-suleymaniye-mosque",
+   "w-mimar-sinan"
+  ]
+ },
+ {
+  "id": "sehzade",
+  "name": "Šehzade džamija",
+  "native": "Şehzade Camii",
+  "art": "sehzade",
+  "lon": 28.9572,
+  "lat": 41.0137,
+  "built": 1543,
+  "tier": 3,
+  "sub": "Prinčeva džamija",
+  "text": "Sulejman je podiže za sina Mehmeda, koji je umro sa dvadeset i jednom godinom. Ovo je prvi veliki Sinanov posao. On ga je kasnije zvao šegrtskim radom.",
+  "phases": [
+   {
+    "year": 1543,
+    "text": "Umire princ Mehmed, počinje gradnja"
+   },
+   {
+    "year": 1548,
+    "text": "Završena"
+   }
+  ],
+  "sources": [
+   "w-sehzade-mosque"
+  ]
+ },
+ {
+  "id": "valensov-akvadukt",
+  "name": "Valensov akvadukt",
+  "native": "Bozdoğan Kemeri",
+  "art": "valens",
+  "lon": 28.9556,
+  "lat": 41.016,
+  "built": 373,
+  "tier": 2,
+  "sub": "Most za vodu",
+  "text": "Rimljani su vodu dovodili sa brda udaljenih desetinama kilometara. Most za vodu i danas prelazi preko bulevara, dug 921 metar. Koristili su ga i Vizantinci i Osmanlije, preko hiljadu godina.",
+  "phases": [
+   {
+    "year": 373,
+    "text": "Završava ga car Valens"
+   }
+  ],
+  "sources": [
+   "w-valens-aqueduct"
+  ]
+ },
+ {
+  "id": "fatih-dzamija",
+  "name": "Fatihova džamija",
+  "native": "Fatih Camii",
+  "art": "fatih",
+  "lon": 28.9497,
+  "lat": 41.0197,
+  "built": 1463,
+  "tier": 2,
+  "sub": "Džamija Osvajača",
+  "text": "Ovde je stajala crkva Svetih apostola, u kojoj su vizantijski carevi bili sahranjeni. Na tom mestu Mehmed gradi svoju džamiju i prve velike škole. U dvorištu je i njegov grob.",
+  "phases": [
+   {
+    "year": 1463,
+    "text": "Počinje gradnja"
+   },
+   {
+    "year": 1766,
+    "text": "Ruši je zemljotres"
+   },
+   {
+    "year": 1771,
+    "text": "Izgrađena iznova"
+   }
+  ],
+  "sources": [
+   "w-fatih-mosque-istanbul"
+  ]
+ },
+ {
+  "id": "pantokrator",
+  "name": "Manastir Pantokrator",
+  "native": "Zeyrek Camii",
+  "art": "pantokrator",
+  "lon": 28.9572,
+  "lat": 41.0196,
+  "built": 1118,
+  "tier": 3,
+  "sub": "Mesto srpskog izgnanika",
+  "text": "Carski manastir sa tri spojene crkve i čuvenom bolnicom. Po predanju, ovde je u izgnanstvu živeo i slepi srpski kraljević Stefan Dečanski. Posle 1453. postaje džamija Zejrek.",
+  "phases": [
+   {
+    "year": 1118,
+    "text": "Podižu ga car Jovan II i carica Irina"
+   },
+   {
+    "year": 1453,
+    "text": "Uskoro postaje džamija"
+   }
+  ],
+  "sources": [
+   "w-zeyrek-mosque",
+   "w-sr-стефан-дечански"
+  ],
+  "dx": -6,
+  "dy": -12
+ },
+ {
+  "id": "hora",
+  "name": "Crkva Hora",
+  "native": "Kariye Camii",
+  "art": "hora",
+  "lon": 28.939,
+  "lat": 41.0311,
+  "built": 1077,
+  "tier": 2,
+  "sub": "Zlatni mozaici",
+  "text": "Mala crkva kraj bedema, a u njoj najlepši vizantijski mozaici na svetu. Platio ih je učeni ministar Teodor Metohit. Kasnije je pao u nemilost, izgubio sve i umro kao monah baš u ovom manastiru.",
+  "phases": [
+   {
+    "year": 1077,
+    "text": "Nova crkva na starom mestu"
+   },
+   {
+    "year": 1315,
+    "text": "Metohit naručuje mozaike"
+   },
+   {
+    "year": 1511,
+    "text": "Postaje džamija"
+   },
+   {
+    "year": 1945,
+    "text": "Muzej"
+   },
+   {
+    "year": 2020,
+    "text": "Ponovo džamija"
+   }
+  ],
+  "sources": [
+   "w-chora-church"
+  ]
+ },
+ {
+  "id": "bedemi",
+  "name": "Teodosijevi bedemi",
+  "native": "Theodosius Surları",
+  "art": "bedemi",
+  "lon": 28.927,
+  "lat": 41.0195,
+  "built": 413,
+  "tier": 1,
+  "sub": "Hiljadu godina odbrane",
+  "text": "Rov, niski zid, pa visoki, pa još viši. Hiljadu godina niko nije prošao na silu. Posle zemljotresa 447. grad je u strahu od Atile sve popravio za dva meseca, a pomogli su i navijači Plavih i Zelenih.",
+  "phases": [
+   {
+    "year": 413,
+    "text": "Podignuti za cara Teodosija II"
+   },
+   {
+    "year": 447,
+    "text": "Zemljotres, pa brza obnova"
+   },
+   {
+    "year": 1453,
+    "text": "Topovi probijaju zid"
+   }
+  ],
+  "sources": [
+   "w-walls-of-constantinople"
+  ],
+  "dx": 26,
+  "dy": 0
+ },
+ {
+  "id": "beogradska-kapija",
+  "name": "Beogradska kapija",
+  "native": "Belgradkapı",
+  "art": "beogradska",
+  "lon": 28.9205,
+  "lat": 40.9998,
+  "built": 413,
+  "tier": 2,
+  "sub": "Beograd u Istanbulu",
+  "text": "Kad je 1521. pao Beograd, Sulejman je deo stanovnika preselio u Carigrad. Naselili su ih i uz ovu kapiju, pa je po njima dobila ime. Pet vekova kasnije na mapi Istanbula i dalje piše Beograd.",
+  "phases": [
+   {
+    "year": 413,
+    "text": "Kapija u Teodosijevim bedemima"
+   },
+   {
+    "year": 1521,
+    "text": "Tu se naseljavaju Beograđani"
+   }
+  ],
+  "sources": [
+   "w-tr-belgradkapi",
+   "w-sr-београдска-капија-истанбул"
+  ],
+  "dx": 26,
+  "dy": 0
+ },
+ {
+  "id": "jedikule",
+  "name": "Jedikule i Zlatna kapija",
+  "native": "Yedikule Hisarı",
+  "art": "jedikule",
+  "lon": 28.9227,
+  "lat": 40.9933,
+  "built": 390,
+  "tier": 2,
+  "sub": "Sedam kula",
+  "text": "Kroz Zlatnu kapiju su carevi ulazili u trijumfu. Mehmed Osvajač dozida kule, pa nastade tvrđava Sedam kula: riznica, zatvor i gubilište. Ovde je ubijen mladi sultan Osman Drugi.",
+  "phases": [
+   {
+    "year": 390,
+    "text": "Zlatna kapija, ulaz za careve"
+   },
+   {
+    "year": 1458,
+    "text": "Tvrđava sa sedam kula"
+   },
+   {
+    "year": 1622,
+    "text": "Ubijen Osman II"
+   }
+  ],
+  "sources": [
+   "w-yedikule-fortress",
+   "w-osman-ii"
+  ],
+  "dx": 10,
+  "dy": 8
+ },
+ {
+  "id": "sokolovica-dzamija",
+  "name": "Džamija Sokolović-paše",
+  "native": "Sokollu Mehmed Paşa Camii",
+  "art": "sokolu",
+  "lon": 28.9718,
+  "lat": 41.0047,
+  "built": 1571,
+  "tier": 2,
+  "sub": "Dečak sa Drine kao zadužbinar",
+  "text": "Sinan je na strmoj padini iznad mora smestio jedno od svojih najlepših dela. Zid oko mihraba je bašta od izničkih pločica. Nad vratima su uzidani komadići crnog kamena iz Kabe. Naručili su je Mehmed-paša i njegova žena, princeza Ismihan.",
+  "phases": [
+   {
+    "year": 1571,
+    "text": "Završena, delo Sinana"
+   }
+  ],
+  "sources": [
+   "w-sokollu-mehmed-pasha-mosque-kadirga"
+  ]
+ },
+ {
+  "id": "ejup",
+  "name": "Ejup sultan",
+  "native": "Eyüp Sultan Camii",
+  "art": "ejup",
+  "lon": 28.9338,
+  "lat": 41.048,
+  "built": 1458,
+  "tier": 2,
+  "sub": "Gde se opasivala sablja",
+  "text": "Najsvetije mesto u gradu: grob Ejuba, druga proroka Muhameda. Ovde su novi sultani opasivali sablju osnivača dinastije, što im je bilo umesto krunisanja. U blizini je i grob Mehmed-paše Sokolovića.",
+  "phases": [
+   {
+    "year": 1458,
+    "text": "Prva džamija"
+   },
+   {
+    "year": 1800,
+    "text": "Izgrađena iznova za Selima III"
+   }
+  ],
+  "sources": [
+   "w-eyup-sultan-mosque",
+   "w-sokollu-mehmed-pasha"
+  ],
+  "dy": -6
+ },
+ {
+  "id": "patrijarsija",
+  "name": "Vaseljenska patrijaršija",
+  "native": "Ekümenik Patrikhanesi",
+  "art": "patrijarsija",
+  "lon": 28.9519,
+  "lat": 41.0291,
+  "built": 1601,
+  "tier": 3,
+  "sub": "Prvi među jednakima",
+  "text": "Kad su Osmanlije uzele Aju Sofiju, patrijarh se selio iz crkve u crkvu. Od početka 17. veka je ovde, u četvrti Fener. To je i dalje sedište prvog među pravoslavnim patrijarsima.",
+  "phases": [
+   {
+    "year": 1601,
+    "text": "Patrijaršija dolazi u crkvu Svetog Đorđa"
+   }
+  ],
+  "sources": [
+   "w-ecumenical-patriarchate-of-constantinople",
+   "w-st-georges-cathedral-istanbul"
+  ],
+  "dx": -8,
+  "dy": 8
+ },
+ {
+  "id": "most-galata",
+  "name": "Most Galata",
+  "native": "Galata Köprüsü",
+  "art": "most",
+  "lon": 28.9735,
+  "lat": 41.02,
+  "built": 1845,
+  "tier": 2,
+  "sub": "Pecaroši i tramvaj",
+  "text": "Spaja stari grad i Galatu preko Zlatnog roga. Prvi, drveni, dala je da se sagradi majka sultana Abdul Medžida. Danas stoji peti po redu, a na ogradi su uvek pecaroši, rame uz rame.",
+  "phases": [
+   {
+    "year": 1845,
+    "text": "Prvi drveni most"
+   },
+   {
+    "year": 1912,
+    "text": "Čuveni plutajući most"
+   },
+   {
+    "year": 1994,
+    "text": "Današnji most"
+   }
+  ],
+  "sources": [
+   "w-galata-bridge"
+  ],
+  "dx": -14,
+  "dy": 0
+ },
+ {
+  "id": "galata-kula",
+  "name": "Galatska kula",
+  "native": "Galata Kulesi",
+  "art": "galata",
+  "lon": 28.9741,
+  "lat": 41.0256,
+  "built": 1348,
+  "tier": 1,
+  "sub": "Pogled u krug",
+  "text": "Podigli su je Đenovljani, trgovci iz Italije, koji su ovde imali svoj mali grad. Kasnije je bila zatvor i osmatračnica za požare. Sa njenog vrha je, kaže legenda, Hezarfen poleteo na krilima preko Bosfora.",
+  "phases": [
+   {
+    "year": 1348,
+    "text": "Podižu je Đenovljani"
+   },
+   {
+    "year": 1717,
+    "text": "Osmatračnica za požare"
+   },
+   {
+    "year": 2020,
+    "text": "Muzej"
+   }
+  ],
+  "sources": [
+   "w-galata-tower",
+   "w-hezarfen-ahmed-celebi"
+  ],
+  "dx": 4,
+  "dy": -6
+ },
+ {
+  "id": "dolmabahce",
+  "name": "Dolmabahče",
+  "native": "Dolmabahçe Sarayı",
+  "art": "dolmabahce",
+  "lon": 29.0005,
+  "lat": 41.0392,
+  "built": 1843,
+  "tier": 1,
+  "sub": "Poslednji dvor carstva",
+  "text": "Palata za sultana koji želi da živi kao evropski kralj. Koštala je koliko 35 tona zlata i pomogla da država bankrotira. Ovde je 1938. umro Ataturk.",
+  "phases": [
+   {
+    "year": 1843,
+    "text": "Počinje gradnja"
+   },
+   {
+    "year": 1922,
+    "text": "Odlazi poslednji sultan"
+   },
+   {
+    "year": 1938,
+    "text": "Umire Ataturk"
+   }
+  ],
+  "sources": [
+   "w-dolmabahce-palace",
+   "w-mustafa-kemal-ataturk"
+  ]
+ },
+ {
+  "id": "bosforski-most",
+  "name": "Bosforski most",
+  "native": "15 Temmuz Şehitler Köprüsü",
+  "art": "bosforski",
+  "lon": 29.034,
+  "lat": 41.0456,
+  "built": 1973,
+  "tier": 1,
+  "sub": "Evropa i Azija, rukovanje",
+  "text": "Prvi most između Evrope i Azije na ovom mestu, bar prvi koji je ostao. Još persijski kralj Darije je preko moreuza postavio most od brodova. Ovaj je visok 64 metra iznad mora, da pod njim prođu i najveći brodovi.",
+  "phases": [
+   {
+    "year": 1973,
+    "text": "Otvoren uz pedeset godina republike"
+   },
+   {
+    "year": 2016,
+    "text": "Dobija današnje zvanično ime"
+   }
+  ],
+  "sources": [
+   "w-bosphorus-bridge",
+   "w-bosporus"
+  ]
+ },
+ {
+  "id": "rumeli-hisar",
+  "name": "Rumeli hisar",
+  "native": "Rumelihisarı",
+  "art": "rumeli",
+  "lon": 29.0563,
+  "lat": 41.0847,
+  "built": 1452,
+  "tier": 1,
+  "sub": "Nož na grlu Bosfora",
+  "text": "Tvrđava podignuta za samo četiri meseca, na najužem delu Bosfora. Mehmed je njome zatvorio put brodovima ka Carigradu. Zvali su je i Boğazkesen: ona koja seče moreuz, ali i ona koja seče grlo.",
+  "phases": [
+   {
+    "year": 1452,
+    "text": "Završena, godinu dana pre opsade"
+   }
+  ],
+  "sources": [
+   "w-rumelihisari"
+  ],
+  "dx": -14,
+  "dy": 0
+ },
+ {
+  "id": "anadolu-hisar",
+  "name": "Anadolu hisar",
+  "native": "Anadoluhisarı",
+  "art": "anadolu",
+  "lon": 29.0668,
+  "lat": 41.0821,
+  "built": 1394,
+  "tier": 2,
+  "sub": "Mala starija sestra",
+  "text": "Najstarija osmanska građevina u Istanbulu. Podigao ju je sultan Bajazit, muž Olivere Lazarević, kada je i sam hteo da osvoji Carigrad. Pola veka kasnije njegov praunuk je preko puta sagradio veću.",
+  "phases": [
+   {
+    "year": 1394,
+    "text": "Gradi je Bajazit I"
+   }
+  ],
+  "sources": [
+   "w-anadoluhisari"
+  ],
+  "dx": 16,
+  "dy": 0
+ },
+ {
+  "id": "devojacka-kula",
+  "name": "Devojačka kula",
+  "native": "Kız Kulesi",
+  "art": "devojacka",
+  "lon": 29.0041,
+  "lat": 41.0211,
+  "built": 1110,
+  "tier": 1,
+  "sub": "Car, ćerka i zmija",
+  "text": "Kula na steni usred mora. Bila je carinarnica, svetionik i karantin. Legenda kaže da je car ovde sakrio ćerku od zmije, a da je zmija stigla u korpi voća.",
+  "phases": [
+   {
+    "year": 1110,
+    "text": "Drvena kula cara Aleksija Komnina"
+   },
+   {
+    "year": 1725,
+    "text": "Posle požara, kula od kamena"
+   },
+   {
+    "year": 2023,
+    "text": "Otvorena posle velike obnove"
+   }
+  ],
+  "sources": [
+   "w-maidens-tower"
+  ],
+  "dx": -20,
+  "dy": 0
+ },
+ {
+  "id": "uskudar",
+  "name": "Mihrimahina džamija",
+  "native": "Mihrimah Sultan Camii, Üsküdar",
+  "art": "mihrimah",
+  "lon": 29.0161,
+  "lat": 41.0268,
+  "built": 1547,
+  "tier": 2,
+  "sub": "Azijska obala",
+  "text": "Prva džamija koju je Sinan podigao za Mihrimah, ćerku Sulejmana i Hurem. Stoji tik uz obalu, pa su joj putnici prilazili čamcem. Odavde su karavani kretali za Meku.",
+  "phases": [
+   {
+    "year": 1547,
+    "text": "Završena"
+   }
+  ],
+  "sources": [
+   "w-mihrimah-sultan-mosque-uskudar",
+   "w-mihrimah-sultan-daughter-of-suleiman-i"
+  ],
+  "dx": 14,
+  "dy": -6
+ },
+ {
+  "id": "kadikoj",
+  "name": "Kadikej, stari Halkedon",
+  "native": "Kadıköy",
+  "art": "hajdarpasa",
+  "lon": 29.019,
+  "lat": 40.9968,
+  "built": -685,
+  "tier": 2,
+  "sub": "Zemlja slepih",
+  "text": "Najstariji grad na ovoj strani, osnovan pre Vizantiona. Osnivače su nazvali slepima, jer nisu videli bolje mesto preko puta. Danas ovde stoji stanica Hajdarpaša, početak pruge ka Bagdadu, i spomenik jednom debelom mačku.",
+  "phases": [
+   {
+    "year": -685,
+    "text": "Grčka kolonija Halkedon"
+   },
+   {
+    "year": 1909,
+    "text": "Stanica Hajdarpaša"
+   },
+   {
+    "year": 2016,
+    "text": "Spomenik mačku Tombiliju"
+   }
+  ],
+  "sources": [
+   "w-chalcedon",
+   "w-haydarpasa-railway-station",
+   "w-tombili"
+  ],
+  "dx": 16,
+  "dy": 0
+ },
+ {
+  "id": "beogradska-suma",
+  "name": "Beogradska šuma",
+  "native": "Belgrad Ormanı",
+  "art": "suma",
+  "lon": 28.9654,
+  "lat": 41.1725,
+  "built": 1521,
+  "tier": 1,
+  "sub": "Šuma sa našim imenom",
+  "text": "Hrastova šuma na severu grada. Beograđani dovedeni 1521. naselili su ovde selo i čuvali vodovode. Selo je iseljeno u 19. veku, da se ne bi zagadila voda. Ime je ostalo.",
+  "phases": [
+   {
+    "year": 1521,
+    "text": "Naseljavaju se Beograđani"
+   },
+   {
+    "year": 1890,
+    "text": "Selo se raseljava zbog čistoće vode"
+   }
+  ],
+  "sources": [
+   "w-belgrade-forest",
+   "w-sr-београдска-шума"
+  ]
+ }
+]
