@@ -1,0 +1,245 @@
+{{Short description|Mosque and religious complex in Istanbul, Turkey}}
+{{Redirect|Süleymaniye}}
+{{Infobox religious building
+| name                  = Süleymaniye Mosque
+| native_name           = Süleymaniye Camii
+| image                 = SüleymaniyeMosqueIstanbul (cropped).jpg
+| caption               = 
+| image_upright         = 1.2
+| pushpin_map           = Istanbul Fatih
+| pushpin_caption       = Location in the Fatih district of Istanbul
+| location              = [[Istanbul]], [[Turkey]]
+| coordinates           = {{Coord|41|00|58|N|28|57|50|E|region:TR_type:landmark|display=inline,title}}
+| latitude              = 
+| longitude             = 
+| religious_affiliation = [[Islam]]
+| functional_status     = 
+| heritage_designation  = 
+| leadership            = 
+| website               = 
+| architect             = [[Mimar Sinan]]
+| architecture_type     = [[Mosque]]
+| architecture_style    = [[Ottoman architecture]] ([[Classical Ottoman architecture|Classical]])
+| general_contractor    = 
+| facade_direction      = 
+| groundbreaking        = 1550
+| completed             = 1557
+| height_max            = {{convert|53|m|ft|abbr=on}}
+| dome_dia_outer        = 
+| dome_dia_inner        = {{convert|26|m|ft|abbr=on}}
+| minaret_quantity      = 4
+| minaret_height        = {{convert|76|m|ft|abbr=on}}
+{{Infobox UNESCO World Heritage Site
+| part_of  = [[Historic Areas of Istanbul]]
+| criteria = Cultural: i, ii, iii, iv
+| ID       = 356
+| year     = 1985
+| child    = yes
+}}
+| spire_quantity        = 
+| spire_height          = 
+| materials             = 
+}}
+
+The '''Süleymaniye Mosque''' ({{langx|tr|Süleymaniye Camii}}, {{IPA|tr|sylejˈmaːnije|pron}}) is an [[Ottoman imperial mosque]] located on the [[Seven hills of Istanbul|Third Hill]] of [[Istanbul]], [[Turkey]]. The mosque was commissioned by [[Suleiman the Magnificent]] ({{Reign|1520|1566}}) and designed by the imperial architect [[Mimar Sinan]]. An inscription specifies the foundation date as 1550 and the inauguration date as 1557, although work on the complex probably continued for a few years after this.{{sfn|Necipoğlu|2005|p=208}}
+
+The Süleymaniye Mosque is one of the best-known sights of Istanbul, and from its location on the Third Hill, it commands an extensive view of the city around the [[Golden Horn]]. It is considered a masterpiece of [[Ottoman architecture]] and one of Mimar Sinan's greatest works.<ref name=":2433">{{Cite book |last= |first= |chapter-url=https://books.google.com/books?id=un4WcfEASZwC&pg=PA163 |title=The Grove Encyclopedia of Islamic Art and Architecture |publisher=Oxford University Press |year=2009 |isbn=9780195309911 |editor-last=Bloom |editor-first=Jonathan M. |volume=1 |location= |pages=163 |language=en |chapter=Architecture; VI. c. 1250–c. 1500 |editor-last2=Blair |editor-first2=Sheila S.}}</ref>{{Sfn|Kuban|2010|p=277}}{{Sfn|Sumner-Boyd|Freely|2010|p=199}}<ref>{{Cite book |last= |first= |url=https://books.google.com/books?id=r6UxEAAAQBAJ&dq=s%C3%BCleymaniye+masterpiece+architecture&pg=PA246 |title=Calligraphy and Architecture in the Muslim World |publisher=Edinburgh University Press |year=2019 |isbn=978-1-4744-6842-8 |editor-last=Gharipour |editor-first=Mohammad |pages=246 |language=en}}</ref> It is the largest [[Ottoman Empire|Ottoman-era]] mosque in the city.<ref>{{Cite book |last=Petersen |first=Andrew |url=https://books.google.com/books?id=eIaEAgAAQBAJ&dq=s%C3%BCleymaniye+mosque+largest&pg=PA260 |title=Dictionary of Islamic Architecture |publisher=Routledge |year=2002 |isbn=978-1-134-61366-3 |pages=260 |language=en}}</ref>{{sfn|Sumner-Boyd|Freely|2010|p=199}}
+
+Like other Ottoman imperial foundations, the mosque is part of a larger ''[[külliye]]'' (religious and charitable complex) which included [[madrasa]]s, a [[Imaret|public kitchen]], and a [[Bimaristan|hospital]], among others. Behind the ''[[qibla]]'' wall of the mosque is an enclosed cemetery containing the separate octagonal [[mausoleum]]s of Suleiman the Magnificent and his wife [[Hurrem Sultan]] (Roxelana).
+
+The Süleymaniye Mosque and its Associated Conservation Area is one of the four components of the [[UNESCO World Heritage Site]] "[[Historic Areas of Istanbul]]", protected under cultural criteria (i), (ii), (iii), and (iv). Located within the Historic Peninsula, the site falls under multiple conservation designations: it was nationally registered in 1981 as an urban and historic conservation area and again in 1995 as an Archaeological, Urban Archaeological, Historical and Urban Site. The area contains 920 registered properties, including monumental and civil architecture.<ref>Istanbul Tarihi Alanlar Alan Başkanlığı. (2018). Istanbul Historic Peninsula Management Plan. <nowiki>http://www.alanbaskanligi.gov.tr/evrak/engtyp.pdf</nowiki>.</ref>
+
+==History==
+
+=== Context ===
+
+Sultan Suleiman the Magnificent chose the architect Mimar Sinan to create a mosque in memory of his son [[Şehzade Mehmed (son of Suleiman the Magnificent)|Şehzade Mehmed]]. Suleiman was so impressed with the ensuing [[Şehzade Mosque]] that he asked Sinan to design a mosque for himself too. This mosque would represent the pre-eminence of the Ottoman Empire.<ref>{{Cite news|last=Gabr|first=Aly|date=2001|title=Rediscovery: Mimar Sinan, Suleyman the Magnificent & the Suleymaniye|work=Medina Magazine}}</ref>
+
+In the era of the mosque's construction, Suleiman controlled a huge empire that, after his father [[Ottoman–Mamluk War (1516–1517)|Selim's conquest]] of the [[Mamluk Sultanate]] in 1517, covered much of the [[Islamic world]], encouraging him to define his role as an Islamic ruler.{{Sfn|Neci̇poğlu-Kafadar|1985|p=96}} During this time, he was also engaged in confrontation with the [[Safavids]], a [[Shia Islam|Shi'a]] dynasty in Iran, and successfully forced them to make symbolic political concessions in the [[Treaty of Amasya]] in 1555.{{Sfn|Necipoğlu|2005|pp=207–208}} In this context, Suleiman promoted the Ottoman state's reliance on the ''[[Sharia|Shari'a]]'' (Islamic law), the ''[[ulama]]'' (Islamic legal scholars), and orthodox [[Sunni Islam|Sunni]] ideology as a pillar of the sultan's authority and legitimacy. This is reflected in the function and organization of the [[madrasas]] and other educational facilities that were built as part of the new mosque's complex (''[[külliye]]''). The latter were given a much larger staff than previous madrasas and the endowment deed (''[[waqf]]'') for the mosque complex designated various religious officials that were to be closely associated with the Ottoman state.{{Sfn|Neci̇poğlu-Kafadar|1985|p=96}} More generally, the monumental mosque and its extensive facilities formed a political display of the sultan's power. Among other functions, it served as an impressive setting for the sultan's public appearances at [[Friday prayers]].{{Sfn|Neci̇poğlu-Kafadar|1985|p=|pp=98–99}}
+
+Suleiman's intention was to build a mosque that would surpass all others built by his predecessors.{{sfn|Necipoğlu|2005|p=209}} Suleiman appears to have represented himself at times as a "second Solomon" and his construction projects in both [[Jerusalem]] and Constantinople (Istanbul) appear to reflect this.{{Sfn|Neci̇poğlu-Kafadar|1985|p=|pp=100–104}}{{Sfn|Neci̇poğlu|2008|p=61}} Architecturally, Suleiman's mausoleum (built behind the mosque) references the [[Dome of the Rock]], which was built on the site of the [[Temple of Solomon]] in Jerusalem. According to popular tradition, [[Justinian I]] boasted upon the completion of the [[Hagia Sophia]] in Constantinople: "Solomon, I have surpassed thee!" Suleiman's mosque, in turn, references the Hagia Sophia, Justinian's creation, in its design and layout.{{Sfn|Neci̇poğlu-Kafadar|1985|p=|pp=100–103}} The mosque recalls the Hagia Sophia and the [[Bayezid II Mosque, Istanbul|Bayezid II Mosque]] in its basic form, but as Sinan had already moved beyond this design with the Şehzade Mosque and he rarely revisited old designs during his career, it is likely that this design choice was requested by the sultan himself. The Hagia Sophia, which was converted into a mosque during the [[Fall of Constantinople|Ottoman conquest of the city]] in 1453, had remained an idealized symbol of sovereignty in Ottoman culture and this probably motivated Suleiman to emulate or surpass it with his own mosque.{{Sfn|Kuban|2010|pp=278–280}}
+
+=== Construction ===
+[[File:Istanbul sunset (54490714777).jpg|thumb|View of the mosque on the skyline of historic Istanbul]]The mosque was built on the site of the old Ottoman palace (''[[Eski Saray]]'') which was still in use at the time and had to be demolished.<ref name=":0">{{Cite journal|last=Kuban|first=Dogan|date=1987|title=Süleymaniye and Sixteenth-century Istanbul|journal=Journal of the Islamic Environmental Design Research Centre 1-2|pages=4|via=archnet.org}}</ref> The [[Arabic]] inscription above the entrance to the prayer hall gives a foundation date of 1550 and an inauguration date of 1557. In reality, the planning of the mosque began before 1550 and parts of the complex were not completed until after 1557. The final construction expenses were recorded in 1559, relating to some of the madrasas and to the mausoleum of Suleiman's wife, [[Hürrem Sultan]] (d. 1558).{{sfn|Necipoğlu|2005|p=208}} The mausoleum for Suleiman himself was built after his death on the orders of his son and successor, [[Selim II]], between 1566 and 1568.{{sfn|Necipoğlu|2005|p=208}}
+Marble [[spolia]] from various sites in [[Constantinople]] and other parts of the empire were reportedly gathered and shipped to the construction site. [[Petrus Gyllius]], a contemporary observer, wrote about seeing one of the four enormous [[Porphyry (geology)|porphyry]] columns destined for the mosque's interior being cut down to size and about marble columns being taken from the [[Hippodrome of Constantinople|Hippodrome]].{{sfn|Necipoğlu|2005|p=209}}{{sfn|Goodwin|1971|p=230}}
+
+=== Damages and restorations ===
+[[File:Interior of the Suleymaniye Mosque, Nave (3672472413).jpg|left|thumb|Interior of the mosque in a 19th-century photograph]]The Süleymaniye was damaged in the [[Great Fire of 1660|great fire of 1660]] and was restored by Sultan [[Mehmed IV]].{{sfn|Baer|2004}} Part of the dome collapsed during [[1766 Istanbul earthquake|the earthquake of 1766]]. Repairs damaged what was left of Sinan's original decoration (recent cleaning has shown that he experimented with blue, before making red the dominant colour of the dome).{{sfn|Goodwin|1971|p=235}}
+
+In 1858 and 1859, extensive repairs were made in the interior of the mosque, the [[minaret]]s, the outer courtyard, and the tombs. New spaces such as the [[Dar al-Muwaqqit|''muvakkithane'']] in the courtyard of the mosque and the custodian's room in the tomb of Sultan Suleiman were built.<ref>{{Cite journal |last=Yilmaz |first=İbrahim |last2=Yavaş |first2=Doğan |date=2021-11-01 |title=ARŞİV BELGELERİNE GÖRE SÜLEYMANİYE CAMİİ VE KÜLLİYESİ 1858-1859 YILLARI ONARIMI: Süleymaniye Mosque And Complex According To Archive Documents Repair Between 1858-1859 |url=https://osmanlimirasi.net/index.php/omad/article/view/66 |journal=Journal of Ottoman Legacy Studies |language=en |volume=8 |issue=22 |pages=439–467 |doi=10.17822/omad.2021.197 |issn=2148-5704|doi-access=free }}</ref>
+
+During [[World War I]] the courtyard was used as a weapons depot, and when some of the ammunition ignited, the mosque suffered another fire. Not until 1956 was it fully restored. Between 1961 and 1967, a restoration of the mosque's prayer hall took place. 19th-century wall decorations were removed and earlier designs beneath the plaster were revealed. These original decorations were identified, partially uncovered, and revived, restoring some of the mosque's 16th-century character, except for the central dome.<ref>{{Cite journal |last=Gül |first=Zühre Sü |last2=Çalışkan |first2=Mehmet |last3=Tavukçuoğlu |first3=Ayşe |date=2014 |title=Geçmişten Günümüze Süleymaniye Camii Akustiği |trans-title=On The Acoustics of Süleymaniye Mosque: From Past to Present |url=https://www.researchgate.net/publication/271765313_Gecmisten_Gunumuze_Suleymaniye_Camii_Akustigi |journal=Megaron |language=tr |volume=9 |issue=3 |pages=201–216 |doi=10.5505/megaron.2014.96168|hdl=11511/69581 |hdl-access=free }}</ref>
+
+Over time, the mosque has faced various structural and material deteriorations, including erosion of stone surfaces, damage to minarets, [[corrosion]] of metal elements, and biological decay in wooden components. Notable issues included black crusts on facades, cracks in minarets, missing or deformed architectural details, and the use of inappropriate materials like [[cement]]-based [[Mortar (masonry)|mortars]] during earlier restorations.<ref name=":2">{{Cite journal |last=Ersen |first=Ahmet |last2=Olgun |first2=Nilgün |last3=Akbulut |first3=Seden Savaş |last4=Yıldırım |first4=Buşra Şenyurt |date=2011 |title=Süleymaniye Camii 2007-2010 yılları restorasyonu ve restorasyon kararları |trans-title=Restoration of Süleymaniye Mosque and Restoration Decisions Between the Years of 2007-2010 |url=https://cdn.vgm.gov.tr/yayin/dergi/restorasyon/restorasyon03.pdf |journal=Restorasyon |language=tr |volume=3 |pages=6–27}}</ref> The use of cement and gypsum-based mortars as plaster materials in the repairs carried out between 1955 and the 2000s damaged the original structure. In some of these repairs, the original decorations were partially or completely destroyed and sometimes they were left under new layers of plaster and painted over. New decorations imitating the old ones or made in accordance with the taste of the period caused the original atmosphere of the structure to change.<ref name=":2" />[[File:Mezquita de Solimán, Estambul, Turquía, 2024-09-28, DD 147-149 HDR.jpg|thumb|Night view]]The mosque was restored again between 2007 and 2010.<ref>{{Cite web |last= |date=9 November 2010 |title=Süleymaniye Camii restorasyonunda sona doğru |url=https://www.hurriyet.com.tr/gundem/suleymaniye-camii-restorasyonunda-sona-dogru-16253467 |access-date=2022-08-24 |website=Hürriyet |language=tr}}</ref> This was the most comprehensive restoration work that has been undertaken in modern times. Original mortar, plaster and decorations were strengthened and preserved in-situ, regardless of how damaged they were, and only strengthening and cleaning works were carried out in the areas where original decorations were preserved. Intervention with color was avoided as much as possible. Façades and stone elements were cleaned with dry micro-sandblasting and chemical methods. Cement-based additions were removed and replaced with stone and plaster compatible with the original materials. Corroded clamps and iron elements were substituted with [[stainless steel]]. Wooden components were disassembled, [[Fumigation|fumigated]], and repaired, with [[varnish]]es removed to restore breathability. Reconstructed parts followed original designs, informed by archival and on-site remains. Minaret roofs were replaced or restored, and missing marble and stone elements were remade.<ref name=":2" /> During restoration works, widespread cracks were observed across the surface of the main dome, extending from above the window level and continuing along the tension zone. In addition to regular structural monitoring, stratigraphic scraping conducted for the analysis of original painted decorations revealed further details about the cracks. Following this investigation, intervention zones were identified on site. After documenting the ornamental painting in these areas, careful plaster removal was carried out along the cracks. Based on structural calculations, consolidation was performed both on the interior and exterior surfaces of the main dome using injection-based reinforcement.<ref>{{Cite journal |last=Çılı |first=Feridun |last2=Çelik |first2=Oğuz Cem |last3=Sesigür |first3=Haluk |date=2011 |title=Süleymaniye Camii Taşıyıcı Sisteminin Onarımı ve Güçlendirme Çalışmaları |trans-title=Repair and Strengthening Works of the Load Bearing System of the Süleymaniye Mosque |url=https://cdn.vgm.gov.tr/yayin/dergi/restorasyon/restorasyon03.pdf |journal=Restorasyon |language=tr |volume=3 |pages=37–48}}</ref>
+
+==Architecture==
+===Courtyard===
+Like the other imperial mosques in Istanbul, the entrance to the mosque is preceded by a forecourt with a central fountain. The main front gate, on the northwest side of the mosque, projects outward from and above the walls on either side. The entrance portal consists of a recess covered by a triangular vault sculpted with ''[[muqarnas]]'', with slender pilasters on either side.{{sfn|Goodwin|1971|p=228}} Above the ''muqarnas'' canopy is an inscription featuring the [[Sunni Islam|Sunni]] version of the ''[[shahada]]'' (profession of faith).<ref name=":1" /> The windows on either side of the portal mark the presence of interior rooms which housed the ''[[muvakkithane]]'' (chamber of the [[Muwaqqit|timekeeper]]).{{sfn|Goodwin|1971|p=228}}
+
+The courtyard, measuring around {{convert|47 by 57|m|abbr=off}},{{Sfn|Blair|Bloom|1995|p=222}} is of exceptional grandeur with a colonnaded [[peristyle]] supported by tall columns of [[marble]], [[granite]] and [[Porphyry (geology)|porphyry]]. The columns are topped by classic Ottoman "stalactite" [[Capital (architecture)|capitals]] (carved with ''muqarnas'').{{sfn|Goodwin|1971|p=228}} On the southeast side of the courtyard, the portico preceding the prayer hall is higher than those on the other three sides, giving this façade a greater monumentality. The three center arches of the northwest portico, corresponding to the front entrance, are also higher than the other arches around them. According to [[Godfrey Goodwin (scholar)|Godfrey Goodwin]], reconciling these elements of different heights along the peristyle was Sinan's main aesthetic difficulty.{{sfn|Goodwin|1971|p=228}} The facade of the prayer hall is also decorated with rectangular [[Iznik pottery|Iznik tile]] window lunettes.{{sfn|Necipoğlu|2005|p=217}} It was the first building in which the Iznik tiles included the brightly coloured tomato-red clay under the glaze.{{sfn|Denny|2004|p=79}}
+
+The mosque is equipped with water taps outside the courtyard, between the side entrances of the prayer hall, which are used for performing [[Wudu|ablutions]]. As a result, the drinking fountain in the center of the courtyard is purely decorative. It is a rectangular marble enclosure with a ceiling. The fountain was designed so that water sprayed from the ceiling into the basin below, an unusual feature noted by some 16th-century writers.{{sfn|Necipoğlu|2005|pp=213–215}}
+
+Behind the southeast portico, the main entrance to the prayer hall is set within a recess with a complex ''muqarnas'' canopy.{{sfn|Goodwin|1971|p=230}} This is preceded by a dome with a more distinctive design than the other domes of the peristyle. The entrance portal features a foundation inscription carved onto three rectangular panels (two vertical panels on the side and an horizontal one on top). The text was composed by [[Ebussuud Efendi]] and its [[Islamic calligraphy|calligraphy]], in ''[[thuluth]]'' script, was created by [[Hasan Çelebi]], a student of [[Ahmed Karahisari]]. It states the sultan's name and titles, his genealogy, and a prayer for the continuation of the Ottoman dynasty.<ref name=":1">{{Cite journal |last=Necipoğlu |first=Gülru |date=1985 |title=The Süleymaniye Complex in Istanbul: An Interpretation |url=https://www.archnet.org/publications/3041 |journal=Muqarnas |volume=3 |pages=110}}</ref> The wooden doors of the entrance are made of carved wood,<ref name=":24">{{Cite book |last= |first= |chapter-url=https://books.google.com/books?id=un4WcfEASZwC&pg=RA1-PA325 |title=The Grove Encyclopedia of Islamic Art and Architecture |publisher=Oxford University Press |year=2009 |isbn=9780195309911 |editor-last=Bloom |editor-first=Jonathan M. |location= |pages=325 |language=en |chapter=Istanbul |editor-last2=Blair |editor-first2=Sheila S.}}</ref> including [[Walnut (wood)|walnut]], [[ebony]], and [[olive wood]], and they are inlaid with [[ivory]] and [[mother-of-pearl]].{{Sfn|Goodwin|1971|p=230}}<ref>{{Cite book |last1=Migeon |first1=Gaston |url=https://books.google.com/books?id=yuRQQiUHwQMC&pg=PA87 |title=Art of Islam |last2=Saladin |first2=Henri |publisher=Parkstone International |year=2012 |isbn=978-1-78042-993-9 |pages=87 |language=en}}</ref>
+
+The side entrances of the mosque courtyard have inscriptions as well. The western gate to the courtyard has an inscription reading, "Peace be unto thee! Thou art good, so enter ye to dwell therein" ([[Quran]] 39:73). The other entrances of the mosque have similar inscriptions which compare its gates with the gates of paradise.<ref name=":1" />
+
+<gallery widths="180" heights="180">
+File:Süleymaniye Mosque February 2013 03.jpg|The main entrance to the courtyard (northwest side of the mosque)
+File:Courtyard of the Süleymaniye Mosque in Istanbul, Turkey 001.jpg|Courtyard of the mosque with central fountain (''[[şadırvan]]''), looking towards the entrance
+File:Cour mosquee Suleymaniye Istanbul.jpg|Courtyard of the mosque, looking towards the prayer hall
+File:Suleymaniye DSCF3657.jpg|One of the "stalactite" or ''[[muqarnas]]'' capitals in the courtyard
+File:Suleymaniye DSCF3670.jpg|Inside the central fountain of the courtyard, where water originally sprayed down from the ceiling
+File:Suleymaniye DSCF5994.jpg|The entrance portal to the prayer hall from the courtyard
+</gallery>
+
+=== Minarets ===
+[[File:Suleymaniye DSCF3446.jpg|thumb|upright|Detail of the minarets and their sculpted balconies]]
+Four [[minaret]]s occupy the four corners of the courtyard. The two taller ones have three balconies and rise to a height of {{cvt|63.8|m}} without their lead caps and {{cvt|76|m}} including the caps.{{sfn|Goodwin|1971|p=226}} The balconies are supported by [[Corbel|consoles]] carved with ''muqarnas'' and they have balustrades carved and pierced with [[Islamic geometric patterns|geometric patterns]].{{Sfn|Goodwin|1971|p=226}}
+
+The use of four minarets at the corners of a mosque courtyard had been done previously at the [[Üç Şerefeli Mosque]] in [[Edirne]],{{Sfn|Blair|Bloom|1995|pp=222–224}} although Sinan introduced a strict symmetry not present in the earlier example.{{Sfn|Goodwin|1971|p=225}} In the history of [[Ottoman architecture]], this many minarets were only added to some mosques endowed by a sultan (princes and princesses could construct two minarets; others only one). The minarets have a total of ten balconies, which is said to reflect the fact that [[Suleiman the Magnificent|Suleiman I]] was the 10th [[Ottoman sultan]].{{sfn|Neci̇poğlu-Kafadar|1985|pp=105–106}} By making the outer minarets shorter than the inner ones, Sinan also increased the overall visual impression of a structure rising towards the central dome.{{Sfn|Blair|Bloom|1995|pp=222–224}}
+
+===Prayer hall===
+
+==== Overall design ====
+[[File:Suleymaniye Mosque cleaned Gurlitt 1912.jpg|thumb|upright=1.3|Elevation and plan of the mosque published by [[Cornelius Gurlitt (art historian)|Cornelius Gurlitt]] in 1912]]
+The interior of the mosque is almost a square, measuring {{convert|58.5 by 57.5|m|abbr=off}}, forming a single vast space dominated by its central dome.{{sfn|Sumner-Boyd|Freely|2010|p=200}} The dome is {{convert|53|m|abbr=off}} high and has a diameter of {{convert|26.5|m|1|abbr=off}} which is exactly half the height. The square space directly below this dome occupies exactly half the total area of the prayer hall.{{sfn|Goodwin|1971|p=231}} The layout emulates the dome design of the Hagia Sophia and also follows the layout of the earlier [[Bayezid II Mosque, Istanbul|Bayezid II Mosque]]: the central dome is flanked by semi-domes both in front and behind, covering the main central space, while a row of smaller and lower domes covers each of the two lateral aisles on either side. Between these smaller domes and the main dome are large [[Tympanum (architecture)|tympanas]] filled with windows. This repetition of an older building plan is uncharacteristic of Sinan and may have been the result of Suleiman's personal wishes.{{Sfn|Kuban|2010|pp=280–283}}
+
+Sinan refined the design by repeating the innovations he had previously used in the [[Şehzade Mosque]]. The dome and semi-domes are supported by a limited number of load-bearing pillars and buttresses, allowing for more windows in the walls between them and minimizing any obstructive divisions within the prayer space. He dissimulated many of the load-bearing buttresses by incorporating them into the outer walls, where they project partly inwards and partly outwards so as to make them appear less massive from either side. He built colonnaded galleries between them both on the outside and on the inside, thus further obscuring their presence.{{Sfn|Blair|Bloom|1995|pp=222–224}}{{Sfn|Kuban|2010|pp=282–284}} Because the supporting buttresses are dissimulated within the walls of the building, they do not dominate and obscure its profile as they do at the Hagia Sophia. Thus, on the outside, the arrangement of arches, turrets, and semi-domes forms a more harmonious, almost pyramid-like progression to the central dome, emphasizing the latter as the visual culmination of the structure.{{Sfn|Blair|Bloom|1995|pp=222–224}}{{Sfn|Goodwin|1971|p=225}}{{Sfn|Necipoğlu|2005|p=213}} The exception to this is the southeast wall (facing the cemetery), where the buttresses are fully situated on the outside in order to maintain a flat surface for the ''[[qibla]]'' wall on the inside.{{Sfn|Goodwin|1971|p=|pp=225–226}}
+
+Sinan also introduced greater variety and detail to the mosque's design than in previous works. For example, in the domes covering the lateral aisles, he alternated between domes of different sizes, thus introducing a certain visual rhythm. The spaces in front of the side entrances of the prayer hall, between the pairs of massive buttresses at the corners of the building, are also covered by domes of alternating designs: a circular dome in the middle flanked by two smaller elliptical domes on the side.{{sfn|Goodwin|1971|p=|pp=227–228}} Moreover, by adding these four side entrances at the corners – instead of two side entrances at the middle of the lateral walls, as was done in the Şehzade Mosque – Sinan found a better use for these corner areas that were typically neglected or omitted in other centrally-planned buildings.{{sfn|Goodwin|1971|p=|pp=232}} On the outside, the two level-galleries have wide projecting [[eaves]] which shelter water taps used for ablutions, another innovation.{{sfn|Goodwin|1971|p=227}}{{Sfn|Necipoğlu|2005|p=213}}
+<gallery widths="180" heights="180">
+File:Exterior of the Süleymaniye Mosque in Istanbul, Turkey 002.jpg|View of the mosque's exterior (northeast side)
+File:Istanbul Suleymaniye Mosque Interior 2015 1312.jpg|Interior of the prayer hall, looking towards the ''[[mihrab]]''
+File:Suleymaniye Mosque 1319.jpg|View of the semi-domes around the central dome
+File:Istanbul Suleymaniye Mosque Interior Aisle 2015 1302.jpg|One of the side aisles of the mosque
+File:Süleymaniye Mosque exterior 2017 (3).jpg|One of the [[arcaded]] galleries on the mosque's exterior and the water taps for [[Wudu|ablutions]]
+</gallery>
+
+==== Decoration ====
+[[File:Suleymaniye DSCF2256.jpg|left|thumb|View of the ''mihrab'' (niche symbolizing the ''[[qibla]]'') and the ''[[minbar]]'' (pulpit)]]
+The interior decoration is restrained and this seems to have been deliberate on Sinan's part.{{Sfn|Blair|Bloom|1995|p=224}}{{Sfn|Kuban|2010|pp=289–290}} The documents of the mosque's ''[[waqf]]'' (religious endowment) explicitly claim that ostentatious ornamentation of gold or jewels was avoided in order to conform with the traditions of the Islamic prophet Muhammad.{{sfn|Necipoğlu|2005|p=216}} It is possible that Suleiman and Sinan regarded calligraphy as the primary form of decoration, in the spirit of a period when the Ottoman sultan championed a more austere Sunni orthodoxy.{{Sfn|Kuban|2010|p=290}} The calligraphy of the mosque is almost entirely in monumental ''[[thuluth]]'' form and is attributed to Hasan Çelebi, whom Sinan may have favoured.{{sfn|Necipoğlu|2005|p=216}}
+[[File:Suleymaniye DSCF2145.jpg|thumb|[[Islamic calligraphy|Calligraphic decoration]] at the apex of the dome, surrounded by later Baroque painted decoration added by the [[Fossati brothers]]]]
+Most or all of the mosque's original [[Ottoman architectural decoration|painted decoration]] has been destroyed in the course of later damages and repairs.{{Sfn|Goodwin|1971|p=235}} Very little is known directly about the original painted decoration.{{Sfn|Kuban|2010|p=290}} The present-day painting of the central dome dates from a 19th-century restoration by the [[Fossati brothers]], who chose to roughly imitate [[Ottoman Baroque architecture|Ottoman Baroque]] decoration. Traces of the original decoration were found during 20th-century cleaning and suggest that blue colours were used before Sinan replaced them with predominantly red colours. The Fossati-era painting has been maintained in more recent restorations as it is now considered part of the mosque's history.{{Sfn|Goodwin|1971|p=235}} Elsewhere, the [[voussoir]]s of the mosque's stone arches are painted in red and white to imitate marble.{{Sfn|Goodwin|1971|p=|pp=233–235}} Except for the inscriptions carved in stone, most of the other calligraphy found throughout the mosque is painted and was thus likely restored in later periods. The restorations appear to have been careful and probably retain some aspects of the original compositions.{{Sfn|Goodwin|1971|p=235}}
+
+The stonework of the mosque is of high quality. The columns have classic Ottoman "stalactite" or ''muqarnas''-carved capitals.{{Sfn|Goodwin|1971|pp=227, 233}} On both the front and back sides of the four main pillars are tall and sharply-pointed ''muqarnas'' niches. Water faucets are also set into the pillars.{{Sfn|Goodwin|1971|p=233}}
+
+The ''[[mihrab]]'' consists of the traditional niche with a ''muqarnas'' hood. This is framed inside a marble surface in the same shape as the central (northwest) gate of the mosque's courtyard (aligned on the same axis as the ''mihrab''). The edges of this simple marble composition are sculpted into [[Fluting (architecture)|fluted]] columns that terminate at the top with [[Star and crescent|crescent symbols]], while an [[arabesque]] runs along the top edge in between.{{Sfn|Goodwin|1971|p=235}}
+[[File:2020 Suleymaniye mosque, prayer hall, muezzin's gallery.jpg|left|thumb|The ''[[muezzin mahfili]]'' (muezzin's platform)]]
+Next to the ''mihrab'' is the ''[[minbar]]'', which is crafted in traditional Ottoman form: a narrow staircase, with triangular sides, climbing from a portal to a canopy. The decoration is simplified in comparison with more ornate Ottoman examples, limited to the geometric patterning of the balustrades and the gilded stars on a blue ground covering the conical cap of the canopy.{{Sfn|Goodwin|1971|p=235}} Located nearby are a simple platform or balcony for the sultan (''[[Hünkâr Mahfili|hünkar mahfili]]'') and another platform for the muezzin (''[[muezzin mahfili]]''), all made of marble with only a few discrete embellishments.{{Sfn|Goodwin|1971|p=235}}
+
+Iznik tile revetments are only used around the ''mihrab''.{{sfn|Necipoğlu|2005|p=216}} The repeating rectangular tiles have a stencil-like floral pattern on a white ground. The flowers are mainly blue with turquoise, red, and black, but green is not used.{{sfn|Denny|2004|pp=86, 209}} On either side of the ''mihrab'' are large Iznik-tile calligraphic roundels with text from the [[Al-Fatiha]] [[surah]] of the Quran {{qref|1|1-7}}.{{sfn|Necipoğlu|2005|p=219 fig 183}}
+[[File:Suleymaniye Mosque 1291 (cropped for focus on window).jpg|thumb|One of the stained-glass windows on the ''qibla'' wall]]
+The most elaborate stained-glass windows are found on the ''qibla'' wall, near the ''mihrab''. They are generally believed to have been the work of Sarhos Ibrahim, but some of the present-day windows have likely been restored at later periods.{{Sfn|Kuban|2010|p=290}} They are designed to display the names of God ([[Allah]]), the Islamic prophet [[Muhammad]], and the four [[Rashidun]] caliphs.{{Sfn|Neci̇poğlu-Kafadar|1985|p=110}}
+
+The names of God and Muhammad are repeated in inscriptions above the lower windows, emphasizing God as the source of Islamic law ([[Shari'a]]) and Muhammad as the preacher of that law. The names of the four caliphs are also repeated on the mosque's four main pillars, recalling the four pillars of Sunni theology.{{Sfn|Neci̇poğlu-Kafadar|1985|p=110}} The selection of these inscriptions, along with others across the mosque, emphasize the orthodox Sunni character of the mosque, reflecting in part the Ottoman rivalry with the contemporary [[Safavids]], the main [[Shia Islam|Shi'a]] dynasty to the east.{{Sfn|Neci̇poğlu-Kafadar|1985|p=110}}
+
+== Complex ==
+
+===Mausoleums===
+Behind the ''qibla'' wall (southeast wall) of the mosque is an enclosed cemetery which contains the separate [[mausoleum]]s (''[[türbe]]'') of [[Suleiman the Magnificent|Sultan Suleiman I]] and his wife [[Hurrem Sultan|Hürrem Sultan]] (Roxelana).
+
+The large octagonal mausoleum of Suleiman the Magnificent bears the date of 1566, the year of his death, but it was probably not completed until the following year.{{sfn|Goodwin|1971|pp=237–238}} It is one of the largest Ottoman mausoleums and its design has been compared to the Dome of the Rock in Jerusalem, on which it may have been modeled on the latter.{{Sfn|Blair|Bloom|1995|p=224}}{{Sfn|Kuban|2010|p=293}} The mausoleum is surrounded by a [[peristyle]] ([[portico]]) with a projecting roof supported by 24 columns; the entrance faces towards the east rather than the usual north.{{sfn|Goodwin|1971|pp=237–238}} Beneath the portico on either side of the entrance are Iznik tiled panels.{{sfn|Necipoğlu|2005|p=220}} These are the earliest known tiles decorated with the bright emerald green colour that would become a common feature of Iznik ceramics.{{sfn|Atasoy|Raby|1989|p=230}} The dome, 14 meters in diameter, is the first major example of a double-shelled dome in Sinan's architecture.{{Sfn|Kuban|2010|p=293}} The interior has a false dome supported on eight columns within the outer shell. There are 14 windows at ground level and an additional 24 windows with stained glass set in the [[Tympanum (architecture)|tympana]] under the arches. The walls and [[pendentive]]s are covered with polychrome Iznik tiles. Above the windows runs a band of inscriptive tiled panels.{{sfn|Goodwin|1971|p=238}} The text quotes the Throne verse and the following two verses from the Quran {{qref|2|255-258}}.{{sfn|Necipoğlu|2005|p=220}} In addition to the tomb of Suleiman the Magnificent, the mausoleum houses the tomb of his daughter [[Mihrimah Sultan (daughter of Suleiman I)|Mihrimah Sultan]] and those of two later sultans: [[Suleiman II of the Ottoman Empire|Suleiman II]] (ruled 1687–1691) and [[Ahmed II]] (ruled 1691–1695).{{sfn|Goodwin|1971|p=238}}{{sfn|Sumner-Boyd|Freely|2010|p=202}}
+
+Hurrem Sultan's octagonal mausoleum is dated 1558, the year of her death.{{sfn|Goodwin|1971|p=237}} The 16-sided interior is decorated with Iznik tiles. The seven rectangular windows are surmounted by tiled lunettes and epigraphic panels. Between the windows are eight ''mihrab''-like hooded niches.{{sfn|Necipoğlu|2005|p=220}} The ceiling is now whitewashed but was probably once painted in bright colours.{{sfn|Goodwin|1971|p=238}}
+
+<gallery widths="180" heights="180">
+File:İstanbul 5619.jpg|The cemetery behind the mosque
+File:Sultan Süleyman Türbesi 01.jpg|Mausoleum of [[Suleiman the Magnificent]]
+File:Tomb of Suleiman DSCF5648.jpg|Detail of [[Iznik tiles]] under the portico of Suleiman's mausoleum
+File:Suleymaniye Mausoleum Suleyman mausoleum 1230.jpg|Interior of Suleiman's mausoleum
+File:Mausoleum of Roxelana 01.jpg|Mausoleum of Hürrem Sultan (Roxelana)
+File:Istanbul Roxelane Mausoleum in 2017 3631.jpg|Interior of Hürrem Sultan's mausoleum
+</gallery>
+
+===Other buildings===
+As with other imperial mosques in Istanbul, the Süleymaniye Mosque was designed as a ''[[külliye]]'', or complex, with adjacent structures to service both religious and cultural needs. The mosque incorporates the everyday needs for an Islamic community such as prayer, education, health and much more.<ref name=":0" /> Due to the sloping nature of the site around the mosque, many of the structures are built above massive substructures that created a more level ground.{{Sfn|Goodwin|1971|pp=217–219}}{{Sfn|Kuban|2010|pp=290–292}} Vaulted rooms existed in these substructures and were probably put to various uses.{{Sfn|Goodwin|1971|pp=217–219}}
+
+The original complex consisted of the mosque itself, four [[madrasa]]s or religious colleges (''medrese''), a small [[Kuttab|primary school]] (''mekteb''), a medical school (''darüttıb''), a [[Bimaristan|hospital]] (''darüşşifa'' or ''timarhane''), a public kitchen (''[[imaret]]'') that served food to the poor, a [[caravanserai]] or guesthouse (''tabhane''), [[Hammam|public baths]] (''hamam''),  a specialized school (''darülhadis'') for the learning of ''[[hadith]]'', a small domed building for the employees of the cemetery (attached to the latter's southeast wall), and rows of small shops integrated into the outer edges and along the street on the southwest side of the mosque.{{Sfn|Kuban|2010|pp=279, 290–292}} Many of these structures are still in existence. The former imaret has been converted into a restaurant.{{Sfn|Sumner-Boyd|Freely|2010|p=207}} The former hospital is now a printing factory owned by the [[Turkish Army]].{{Citation needed|date=February 2024}} Just outside the complex walls, to the north is the tomb of [[Mimar Sinan|architect Sinan]].{{sfn|Necipoğlu|2005|pp=150, 205 Fig. 167 (13)}} It was completely restored in 1922.{{sfn|Goodwin|1971|p=222}}
+
+Most of the buildings are classical Ottoman courtyard structures consisting of a rectangular courtyard surrounded by a domed peristyle portico giving access to domed rooms.{{Sfn|Kuban|2010|pp=279, 290–292}} In the madrasas, Sinan modified some details of the typical layout for functional reasons. The Salis Medrese and Rabı Medrese, located on the northeast side of the mosque where the ground slopes down towards the Golden Horn, have a "stepped" design in which the courtyard descends in three terraces connected by stairs while the domed rooms are built at progressively lower levels alongside it.{{Sfn|Kuban|2010|p=291}} The current remains of the ''hadith'' school (''darülhadis'') have been crudely restored. It consists of a long line of small vaulted rooms on the eastern edge of the complex.{{Sfn|Goodwin|1971|pp=223–224}} According to [[Doğan Kuban]], the original school must have had a different appearance.{{Sfn|Kuban|2010|p=292}} The triangular plaza between this structure and the courtyard was once used for weekly wrestling matches.{{Sfn|Goodwin|1971|p=223}}
+
+The two other madrasas, on the southwest side, are known as the Sani Medrese and Evvel Medrese and have regular floor plans on flatter ground.{{Sfn|Kuban|2010|pp=279, 290–291}} Of the medical school (''darüttıb'' or Tıp Medrese{{Sfn|Goodwin|1971|pp=217–219}}) next to these, not much has survived except for the rooms on the northeast side.{{Sfn|Kuban|2010|p=292}} All three of these madrasas are fronted by shops on their northeast sides (the sides facing the mosque), which contributed revenues to the complex. This created a market street known as the ''Tiryaki Çarșısı'', the "Antidote Market", due to the former presence of coffee houses and shops devoted to the smoking of [[hashish]].{{Sfn|Goodwin|1971|p=218}}{{Sfn|Kuban|2010|p=292}} A small primary school (''sibyan mekteb''), consisting of two domed rooms, is attached to the eastern corner of the Evvel Medrese, though separated from the main building by a narrow garden.{{Sfn|Goodwin|1971|pp=218–219}}
+<gallery widths="180" heights="180">
+File:Suleymaniye Hamam DSCF5503.jpg|Exterior of the [[Süleymaniye Hamam]] (bathhouse)
+File:Suleymaniye kulliyesi medrese i salis 11 05 30 810000.jpeg|The sloped courtyard of the Salis Medrese, one of the four [[madrasa]]s of the complex
+File:Mimar Sinan tomb February 2013.jpg|Tomb of [[Mimar Sinan]]
+File:Istanbul Süleymaniye complex Tabhane - guesthouse 3778.jpg|Interior of the ''tabhane'' or [[caravanserai]] (guesthouse)
+File:Istanbul Süleymaniye complex Imaret in 2009 7056.jpg|Interior of the ''[[imaret]]'' (public kitchen)
+File:Suleymaniye complex DSCF3770.jpg|Back side of the ''[[darüşşifa]]'' (hospital), with the substructure visible below
+File:Süleymaniye5.jpg|The Evvel Medrese, as seen from the market street on its east side. The domed chamber on the left corner is part of the ''[[mekteb]]'' (primary school).
+</gallery>
+
+==Burials==
+* [[Suleiman the Magnificent|Suleiman I]] (1494–1566)
+* [[Hürrem Sultan]] (1505–1558), Suleiman's wife
+* [[Mihrimah Sultan (daughter of Suleiman I)|Mihrimah Sultan]] (1522–1578), Suleiman and Hürrem's daughter
+* [[Ahmed II]] (1642/43–1695)
+* [[Rabia Sultan]] (d. 1712), Ahmed's consort
+* Asiye Sultan (1694–1695), Ahmed II and Rabia's daughter{{Citation needed|date=February 2024}}
+* [[Suleiman II of the Ottoman Empire|Suleiman II]], (1642–1691)
+* [[Aşub Sultan]] (d. 1690), Suleiman II's mother
+
+==See also==
+{{Portal|Architecture|Islam|Turkey}}
+*[[List of Friday mosques designed by Mimar Sinan]]
+* [[List of mosques in Istanbul]]
+* [[List of tallest structures built before the 20th century]]
+* [[Symbolism of domes]]
+
+==References==
+{{reflist}}
+
+==Sources==
+{{refbegin}}
+*{{cite book |last1=Atasoy |first1=Nurhan |author1-link=Nurhan Atasoy |last2=Raby |first2=Julian |editor-last=Petsopoulos |editor-first=Yanni |year=1989 |title=Iznik: The Pottery of Ottoman Turkey |publisher=Alexandria Press |place=London |isbn=978-1-85669-054-6}}
+*{{cite journal |last=Baer |first=Marc David |year=2004 |title=The great fire of 1660 and the Islamization of Christian and Jewish space in Istanbul |journal=International Journal of Middle East Studies |volume=36 |issue=2 |pages=159–181 |doi=10.1017/S002074380436201X |jstor=3880030 |s2cid=161640738}}
+*{{Cite book |last1=Blair |first1=Sheila S. |url=https://books.google.com/books?id=-mhIgewDtNkC |title=The Art and Architecture of Islam 1250-1800 |last2=Bloom |first2=Jonathan M. |publisher=Yale University Press |year=1995 |isbn=9780300064650 |location= |pages= |language=en}}
+*{{cite book |last=Denny |first=Walter B. |year=2004 |title=Iznik: the Artistry of Ottoman Ceramics |publisher=Thames & Hudson |place=London |isbn=978-0-500-51192-3}}
+*{{Cite book |last=Goodwin |first=Godfrey |author-link=Godfrey Goodwin (scholar) |year=1971 |url=https://archive.org/details/historyofottoman0000good/page/214/ |title=A History of Ottoman Architecture |publisher=Thames & Hudson |location=London |isbn=978-0-500-51192-3}}
+*{{cite journal |last=Neci̇poğlu-Kafadar |first=Gülru |year=1985 |title=The Süleymaniye Complex in Istanbul: an interpretation |journal=Muqarnas |volume=3 |pages=92–117 |doi=10.2307/1523086 |jstor=1523086 |url=https://archnet.org/publications/3041}}
+* {{Cite book |last=Kuban |first=Doğan |title=Ottoman Architecture |publisher=Antique Collectors' Club |year=2010 |isbn=9781851496044 |location= |pages= |translator-last=Mill |translator-first=Adair}}
+* {{cite book |last=Necipoğlu |first=Gülru |year=2005 |title=The Age of Sinan: Architectural Culture in the Ottoman Empire |publisher=Reaktion Books |place=London |isbn=978-1-86189-253-9}}
+*{{Cite journal |last=Neci̇poğlu |first=Gülru |date=2008 |title=The Dome of the Rock as Palimpsest: 'Abd al-Malik's Grand Narrative and Sultan Süleyman's Glosses |url=https://www.archnet.org/publications/6779 |journal=Muqarnas |volume=25 |pages=17–105 |doi=10.1163/22118993_02501004|doi-access=free }}
+*{{cite book |last1=Sumner-Boyd |first1=Hilary |last2=Freely |first2=John |year=2010 |title=Strolling through Istanbul |publisher=Tauris Parke |location=London |isbn=978-1-84885-154-2 |pages=199–208}}
+{{refend}}
+
+==Further reading==
+{{refbegin}}
+*{{cite book |last=Barkan |first=Ömer Lûtfi |year=1972–1979 |title=Süleymaniye Cami ve İmareti İnşaatı (1550-1557) |volume=(2 Volumes) |language=tr |location=Ankara |publisher=Türk Tarih Kurumu Basımevi |oclc=614354340 |ref=none}}
+*{{cite book |last=Faroqhi |first=Suraiyah |year=2005 |title=Subjects of the Sultan: Culture and Daily Life in the Ottoman Empire |publisher=I.B. Tauris |location=London |isbn=1-85043-760-2 |ref=none}}
+*{{cite journal |last1=Kolay |first1=İlknur Aktuğ |last2=Çeli̇k |first2=Serpi̇l |year=2006 |title=Ottoman stone acquisition in the mid-sixteenth century: the Süleymani̇ye Complex in Istanbul |journal=Muqarnas |volume=23 |pages=251–272 |jstor=25482444 |url=https://archnet.org/sites/2024/publications/6752 |ref=none}}
+*{{cite journal |last=Morkoç |first=Selen B. |year=2008 |title=Reading architecture from the text: the Ottoman story of the four marble columns |journal=Journal of Near Eastern Studies |volume=67 |pages=31–47 |doi=10.1086/586669 |s2cid=161434861 |ref=none}}
+*{{cite book |last=Rogers |first=J.M. |year=2007 |title=Sinan: Makers of Islamic Civilization |publisher=I.B. Tauris |location=London |isbn=978-1-84511-096-3 |url-access=registration |url=https://archive.org/details/sinan0000roge |ref=none}}
+{{refend}}
+
+==External links==
+{{Commons and category|Süleymaniye Mosque|Süleymaniye Mosque}}
+* [http://archnet.org/sites/2024 Süleymaniye Külliyesi], Archnet
+* [http://www.mimarsinan.gen.tr/suleymaniye-camii/ Süleymaniye Mosque] ve Mimar Sinan {{in lang|tr}}
+* [https://web.archive.org/web/20080515074726/http://www.saudiaramcoworld.com/issue/200605/  Suleymaniye Mosque Virtual Walking Tour], Saudi Aramco World.
+* [http://www.pbase.com/dosseman/suleymaniye Photographs by Dick Osseman]
+
+{{Mosques in Turkey}}
+{{Istanbul}}
+{{Proximate landmarks of Istanbul}}
+{{Ottoman architecture}}
+{{Authority control}}
+
+<!--please leave the empty space as standard-->
+
+{{DEFAULTSORT:Suleymaniye Mosque}}
+[[Category:Mimar Sinan buildings]]
+[[Category:Ottoman mosques in Istanbul]]
+[[Category:Landmarks in Turkey]]
+[[Category:Fatih]]
+[[Category:Suleiman the Magnificent]]
+[[Category:Madrasas in Turkey]]
+[[Category:1558 establishments in the Ottoman Empire]]
+[[Category:Mosques completed in the 1550s]]
+[[Category:Mosque buildings with domes in Turkey]]
+[[Category:Constantinople]]
+[[Category:Historic preservation in Turkey]]
+[[Category:Religious buildings and structures completed in 1558]]
+[[Category:Madrasas completed in the 16th century]]
+[[Category:Mosque buildings with minarets in Turkey]]

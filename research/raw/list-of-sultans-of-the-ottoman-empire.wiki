@@ -1,0 +1,833 @@
+{{Short description|none}}
+{{Featured list}}
+{{Infobox former monarchy
+| border            = imperial
+| royal_title       = Sultan
+| realm             = the Ottoman Empire
+| native_name       = {{native name|ota|عثمانلو پادشاهی}}<br>{{native name|tr|Osmanlı padişahı}}
+| coat_of_arms      = Osmanli-nisani.svg
+| coat_of_arms_size = 
+| coat_of_arms_caption = '''[[Coat of arms of the Ottoman Empire|Imperial coat of arms]]''' (from 1882)
+| image             = Sultan Mehmed VI of the Ottoman Empire.jpg
+| caption           = '''Last to reign'''<br />'''[[Mehmed VI]]'''<br />4 July 1918 – 1 November 1922
+| first_monarch     = [[Osman I]] ({{circa}} 1299–1323/4)
+| last_monarch      = [[Mehmed VI]] (1918–1922)
+| style             = [[His Imperial Majesty]]
+| residence         = [[List of Ottoman palaces in Istanbul|Palaces in Istanbul]]:
+*[[Eski Saray]]
+*[[Topkapı Palace|Topkapı]] (1460s–1853)
+*[[Dolmabahçe Palace|Dolmabahçe]] (1853–1889; 1909–1922)
+*[[Yıldız Palace|Yıldız]] (1889–1909)
+| appointer         = [[Line of succession to the Ottoman throne|Hereditary]]
+| formed            = {{circa}} 1299
+| abolished         = [[Abolition of the Ottoman Sultanate|1 November 1922]]
+}}
+
+[[File:Imperial standard of the Ottoman Sultan.svg|thumb|240px|Ottoman Imperial Standard]]
+[[File:Ottoman sultans family tree (EN) by shakko.jpg|thumb|left|80px|Family tree]]
+[[File:OttomanEmpire1683.png|thumb|240px|[[Ottoman Empire]] in 1683, at the height of its territorial expansion in Europe.]]
+The [[sultan]]s of the [[Ottoman Empire]] ({{langx|ota|عثمانلو پادشاهی}}; {{langx|tr|Osmanlı padişahları}}), who were all members of the [[Ottoman dynasty]] (House of Osman), ruled over the [[Boundaries between the continents|transcontinental]] empire from its perceived inception in 1299 to [[Dissolution of the Ottoman Empire|its dissolution]] in 1922. At its height, the Ottoman Empire spanned an area from [[Budin Eyalet|Hungary]] in the north to [[Yemen Eyalet|Yemen]] in the south and from [[Ottoman Algeria|Algeria]] in the west to [[Ottoman Iraq|Iraq]] in the east. Administered at first from the city of [[Söğüt]] from before 1280 and then from the city of [[Bursa]] from 1323 or 1324, the empire's capital was moved to Adrianople (now known as [[Edirne]] in English) in 1363 following [[Ottoman conquest of Adrianople|its conquest]] by [[Murad I]] and then to [[Constantinople]] (present-day [[Istanbul]]) in 1453 following [[Fall of Constantinople|its conquest]] by [[Mehmed the Conqueror|Mehmed II]].<ref>[[#Sta01|Stavrides 2001]], p. 21</ref>
+
+The [[Rise of the Ottoman Empire|Ottoman Empire's early years]] have been the subject of varying narratives, due to the difficulty of discerning fact from legend. The empire came into existence at the end of the 13th century, and its first ruler (and the namesake of the Empire) was [[Osman I]]. According to later, often unreliable Ottoman tradition, Osman was a descendant of the [[Kayı tribe]] of the [[Oghuz Turks]].<ref>[[#Kaf95|Kafadar 1995]], p. 122. "That they hailed from the Kayı branch of the Oğuz confederacy seems to be a creative "rediscovery" in the genealogical concoction of the fifteenth century. It is missing not only in Ahmedi but also, and more importantly, in the Yahşi Fakih-Aşıkpaşazade narrative, which gives its own version of an elaborate genealogical family tree going back to Noah. If there was a particularly significant claim to Kayı lineage, it is hard to imagine that Yahşi Fakih would not have heard of it."<br/> 
+[[#Low03|Lowry 2003]], p. 78. "Based on these charters, all of which were drawn up between 1324 and 1360 (almost one hundred fifty years prior to the emergence of the Ottoman dynastic myth identifying them as members of the Kayı branch of the Oguz federation of Turkish tribes), we may posit that..."<br/>
+[[#Lin83|Lindner 1983]], p. 10. "In fact, no matter how one were to try, the sources simply do not allow the recovery of a family tree linking the antecedents of Osman to the Kayı of the Oğuz tribe. Without a proven genealogy, or even without evidence of sufficient care to produce a single genealogy to be presented to all the court chroniclers, there obviously could be no tribe; thus, the tribe was not a factor in early Ottoman history."</ref> The eponymous Ottoman dynasty he founded endured for six centuries through the reigns of 36 sultans. The Ottoman Empire disappeared as a result of the defeat of the [[Central Powers]], with whom it had allied itself during [[World War I]]. The [[Partition of the Ottoman Empire|partitioning of the Empire]] by the victorious [[Allies of World War I|Allies]] and the ensuing [[Turkish War of Independence]] led to the [[Abolition of the Ottoman sultanate|abolition of the sultanate]] in 1922 and the [[Proclamation of the Republic of Turkey|proclamation]] of the modern [[Turkey|Republic of Turkey]] in 1922.<ref>[[#Gla96|Glazer 1996]], "War of Independence"</ref>
+
+==Names==
+The sultan was also referred to as the [[padishah]]<!--From English translation of 1876 constitution--> ({{langx|ota|پادشاه|pâdişâh}}, {{langx|fr|Padichah}}<!--French is important in the late Ottoman, Tanzimat and post Tanzimat history, see [[Languages of the Ottoman Empire]]-->). In Ottoman usage the word "Padishah" was usually used except "sultan" was used when he was directly named.<ref name=Straussp4344>[[#Str10|Strauss 2010]], pp. 21–51.</ref> In several European languages, he was referred to as the ''Grand Turk'', as the ruler of the Turks,<ref>{{Latins in the Levant}}</ref> or simply the "Great Lord" ({{lang|it|il Gran Signore}}, {{lang|fr|le grand seigneur}}) especially in the 16th century.
+
+[[Languages of the Ottoman Empire|Names of the sultan in languages used by ethnic minorities]]:<ref name="Straussp4344" />
+* [[Arabic]]: In some documents ''padishah'' was replaced by {{lang|ar-Latn|[[malik]]}} ({{lang|ar|ملك}}, 'king')<ref name=Straussp4344/>
+* [[Bulgarian language|Bulgarian]]:  In earlier periods Bulgarian people called him the {{lang|bg-Latn|[[tsar]]}} ({{lang|bg|цар}}). The translation of the [[Ottoman Constitution of 1876]] instead used direct translations of ''sultan'' ({{lang|bg|Султан}} {{Lang|bg-Latn|Sultan}}) and ''padishah'' ({{lang|bg|Падишах}} {{Lang|bg-Latn|Padišax}})<ref name=Straussp4344/>
+* [[Greek language|Greek]]: In earlier periods the Greeks used the Byzantine Empire-style name {{lang|grc-Latn|[[basileus]]}} ({{lang|grc|Βασιλεύς}}). The translation of the Ottoman Constitution of 1876 instead used a direct transliterations of ''sultan'' ({{lang|el|Σουλτάνος}} {{lang|el-Latn|Soultanos}}) and ''padishah'' ({{lang|el|Παδισαχ}} {{lang|el|padisach}}).<ref name=Straussp4344/>
+* [[Judaeo-Spanish]]: Especially in older documents, {{lang|lad-Latn|El Rey}} ('the king') was used. In addition some Ladino documents used ''sultan'' (in Hebrew characters: {{lang|lad|שולטן}} and {{lang|lad|סולטן}}).<ref name=Straussp4344/>
+
+== State organisation of the Ottoman Empire ==
+
+{{main article|State organisation of the Ottoman Empire}}
+
+The Ottoman Empire was an [[absolute monarchy]] during much of its existence. By the second half of the fifteenth century, the sultan sat at the apex of a hierarchical system and acted in political, military, judicial, social, and religious capacities under a variety of titles.{{ref label|Titles|a|}} He was theoretically responsible only to [[God in Islam|God]] and [[divine law]] (the Islamic {{lang|ota-Arab|شریعت}} ''şeriat'', known in Arabic as {{lang|ar|شريعة}} ''[[sharia]]''), of which he was the chief executor. His heavenly mandate ([[Kut (mythology)|Kut]]) was reflected in Islamic titles such as "shadow of God on Earth" ({{lang|ota-Arab|ظل الله في العالم}} ''ẓıll Allāh fī'l-ʿalem'') and "caliph of the face of the earth" ({{lang|ota-Arab|خلیفه روی زمین}} ''Ḫalife-i rū-yi zemīn'').<ref name="Findley">[[#Fin05|Findley 2005]], p. 115</ref> All offices were filled by his authority, and every law was issued by him in the form of a decree called ''[[Firman (decree)|firman]]'' ({{lang|ota-Arab|فرمان}}). He was the [[commander-in-chief|supreme military commander]] and had the official title to all land.<ref name="Ottoman Institutions"/> [[Osman I|Osman]] (died 1323/4) son of [[Ertuğrul]] was the first ruler of the Ottoman state, which during his reign constituted a small principality (''beylik'') in the region of [[Bithynia]] on the frontier of the [[Byzantine Empire]].
+
+After the [[conquest of Constantinople]] in 1453 by [[Mehmed II]], Ottoman sultans came to regard themselves as the successors of the Roman Empire, hence their occasional use of the titles [[Caesar (title)|caesar]] ({{lang|ota-Arab|قیصر}} ''qayser'') of [[Rûm]], and [[emperor]],<ref name="Findley"/><ref>[[#Toy74|Toynbee 1974]], pp. 22–23</ref><ref>[[#Sta01|Stavrides 2001]], p. 20</ref> as well as the [[caliph]] of Islam.{{ref label|Caliphate|b|1}} Newly enthroned Ottoman rulers were girded with the [[Sword of Osman]], an important ceremony that served as the equivalent of European monarchs' coronation.<ref>[[#Qua05|Quataert 2005]], p. 93</ref> A non-girded sultan was not eligible to have his children included in the line of succession.<ref>[[#Osm01|d'Osman Han 2001]], "Ottoman Padishah Succession"</ref>
+
+Although absolute in theory and in principle, the sultan's powers were limited in practice. Political decisions had to take into account the opinions and attitudes of important members of the dynasty, the bureaucratic and military establishments, as well as religious leaders.<ref name="Ottoman Institutions">[[#Gla96|Glazer 1996]], "Ottoman Institutions"</ref> Beginning in the last decades of the sixteenth century, the role of the Ottoman sultans in the government of the empire began to decrease, in a period known as the [[Transformation of the Ottoman Empire]]. Despite being barred from inheriting the throne,<ref>[[#Qua05|Quataert 2005]], p. 90</ref> women of the [[Ottoman Imperial Harem|imperial harem]]—especially the reigning sultan's mother, known as the [[valide sultan]]—also played an important behind-the-scenes political role, effectively ruling the empire during the period known as the [[Sultanate of Women]].<ref>{{cite web | first = Leslie | last = Peirce | author-link = Leslie P. Peirce | title = The sultanate of women | url = http://www.channel4.com/history/microsites/H/history/e-h/harem.html | archive-url  = https://web.archive.org/web/20071203045546/http://www.channel4.com/history/microsites/H/history/e-h/harem.html | publisher = [[Channel 4]] | archive-date = 2007-12-03 | access-date = 2009-04-18}}</ref>
+
+[[Constitutional monarchy|Constitutionalism]] was [[First Constitutional Era|established]] during the reign [[Abdul Hamid II]], who thus became the empire's last absolute ruler and its reluctant first constitutional monarch.<ref>[[#Gla96|Glazer 1996]], "External Threats and Internal Transformations"</ref> Although Abdul Hamid II abolished the [[General Assembly of the Ottoman Empire|parliament]] and the [[Constitution of the Ottoman Empire|constitution]] to return to personal rule in 1878, he was again forced in 1908 to [[Second Constitutional Era|reinstall constitutionalism]] and was [[31 March incident|deposed]]. Since 2021, the head of the [[Osmanoğlu family]] has been [[Harun Osman]], a great-grandson of Abdul Hamid II.<ref>{{cite web |url=https://www.dailysabah.com/turkey/last-heir-to-ottoman-throne-passes-away-at-90/news |title=Last heir to Ottoman throne passes away at 90 |website=Daily Sabah |date=19 January 2021 }}</ref>
+
+==List of sultans==
+[[File:Sultans of the Ottoman Dynasty.jpg|thumb|Poster showing sultans of the Ottoman dynasty, from Osman I (upper left corner) to Mehmed V (large portrait in the center)]]
+{{see also|Ottoman family tree|List of burial places of Ottoman sultans}}
+The table below lists Ottoman sultans, as well as the last Ottoman caliph, in chronological order. The [[tughra]]s were the calligraphic seals or signatures used by Ottoman sultans. They were displayed on all official documents as well as on coins, and were far more important in identifying a sultan than his portrait. The "Notes" column contains information on each sultan's parentage and fate. Early Ottomans practiced what historian Quataert has described as "[[survival of the fittest]], not eldest, son": when a sultan died, his sons had to fight each other for the throne until a victor emerged. Because of the infighting and numerous [[fratricide]]s that occurred, there was often a time gap between a sultan's death date and the accession date of his successor.<ref>[[#Qua05|Quataert 2005]], p. 91</ref> In 1617, the [[Line of succession to the Ottoman throne|law of succession]] changed from survival of the fittest to a system based on [[agnatic seniority]] ({{lang|ota-Arab|اکبریت}} ''ekberiyet''), whereby the throne went to the oldest male of the family. This in turn explains why from the 17th century onwards a deceased sultan was rarely succeeded by his own son, but usually by an uncle or brother.<ref>[[#Qua05|Quataert 2005]], p. 92</ref> Agnatic seniority was retained until the [[Abolition of the Ottoman Sultanate|abolition of the sultanate]], despite unsuccessful attempts in the 19th century to replace it with [[primogeniture]].<ref>[[#Kar05|Karateke 2005]], pp. 37–54</ref> Note that pretenders and co-claimants during the [[Ottoman Interregnum]] are also listed here, but they are not included in the formal numbering of sultans.
+
+{| class="wikitable" style="width:100%; text-align:center;"
+|-
+! width="5%" | No.
+! width="12%" | Sultan
+! width="80px" | Portrait
+! width="28%" | Reign
+! width="80px" | [[Tughra]]
+! width="30%" | Notes
+! width="100px" | Coinage
+|-
+| colspan="7" style="background:#B9B9B9" | [[Rise of the Ottoman Empire]]<br />{{small|(1299–1453)}}
+|-
+| 1
+| '''[[Osman I]]'''
+| [[File:I Osman.jpg|100px]]
+| {{Circa}} 1299 – c. 1324<ref name="Basic Books">[[#Fin07|Finkel 2007]], p. 33.</ref><br/>{{small|(25 years~)}}
+| {{n/a}}{{ref label|Tughra|c|1}}
+| align="left" |
+*Son of [[Ertuğrul|Ertuğrul Bey]]<ref name=coin>[[#Kaf95|Kafadar 1995]], pp. 60, 122.</ref> and an unknown woman.<ref name=lm>[[#Low03|Lowry 2003]], p. 153.</ref>
+*Reigned until his death.
+| [[File:Osman Gazi Coin.jpg|180px]]
+|-
+| 2
+| '''[[Orhan]]'''
+| [[File:Metehanzade orhangazi.jpg|100px]]
+| c. 1324 – March 1362<br/>{{small|(38 years~)}}
+| [[File:Tughra of Orhan.svg|100px|class=skin-invert-image|Tughra of Orhan]]
+| align="left" |
+*Son of Osman I and [[Malhun Hatun]] (unclear).<ref name=lm/>
+*Reigned until his death.
+| [[File:Orhan Gazi Akçe.jpg|180px]]
+|-
+| 3
+| '''[[Murad I]]'''{{ref label|Caliphate|b|2}}
+| [[File:Paolo Veronese (Nachfolger) - Bildnis des Sultans Murad I. (1359-1389) - 2245 - Bavarian State Painting Collections.jpg|100px]]
+| March 1362 – [[Battle of Kosovo|15 June 1389]]<br/>{{small|({{age in years and months|1362|3|1|1389|6|15}})}}
+| [[File:Tughra of Murad I.svg|100px|class=skin-invert-image|Tughra of Murad I]]
+| align="left" |
+*Son of Orhan and [[Nilüfer Hatun]].<ref name=lm/>
+*Reigned until his death.
+*Killed on the battlefield at the [[Battle of Kosovo|Battle of Kosovo on June 15, 1389]].
+| [[File:1555 osmanli 1 murat nm nd.jpg|180px]]
+|-
+| —
+| ''[[Savcı Bey]]''
+| [[File:Rycaut1694bd1 0192 (cropped to show Savci).jpg|100px]]
+| 1373
+| {{n/a}}
+|
+*Son of [[Murad I]].
+*Rebelled against his father alongside [[Andronikos IV Palaiologos]].
+*[[Blinding (punishment)|Blinded]] and possibly executed by his father.
+| [[File:Ottoman rebel, Savci d. Murad (d. 1374), AR akce, NM (Bursa?), ND.png|180px]]
+|-
+| 4
+| '''[[Bayezid I]]'''
+| [[File:Baiazeth. P. IIII.jpg|100px]]
+| [[Battle of Kosovo|15 June 1389]]  – [[Battle of Ankara|20 July 1402]]<br/>{{small|({{ayd|1389|6|15|1402|7|20}})}}
+| [[File:Tughra of Bayezid I.svg|100px|class=skin-invert-image|Tughra of Bayezid I]]
+| align="left" |
+*Son of Murad I and [[Gülçiçek Hatun]].<ref name=lm/>
+*Captured on the battlefield at the [[Battle of Ankara]] against [[Timur]].
+*Died in captivity in [[Akşehir]] on 8 March 1403.
+| [[File:Bayezid I AR akce.png|180px]]
+|-
+| colspan="7" style="background:#B9B9B9" | [[Ottoman Interregnum]]{{ref label|Interregnum|d|}}<br />{{small|([[Battle of Ankara|20 July 1402]] – [[Battle of Çamurlu|5 July 1413]])}}
+|-
+| —
+| ''[[İsa Çelebi]]''
+| [[File:İsa Çelebi.jpg|100px]]
+| January – March/May 1403<br/>{{small|(3–5 months)}}
+| {{n/a}}
+| align="left" |
+*Co-sultan of Anatolia
+*After the [[Battle of Ankara]], [[İsa Çelebi]] defeated [[Musa Çelebi]] and took the western Anatolian territories for approximately two years.
+*Defeated by [[Mehmed Çelebi]] in the [[Battle of Ulubad]] in March or May 1403.
+*Strangled in September 1403.
+| {{n/a}}
+|-
+| —
+| ''[[Süleyman Çelebi]]''{{efn|Contemporary sources mention him as a legitimate sultan, but this view is not accepted today.}}
+| [[File:Suleyman Celebi (166345075).jpg|100px]]
+| [[Battle of Ankara|20 July 1402]] –<br/>17 February 1411<ref name="Jor09">[[#Jor09|Jorga 2009]], p. 314.</ref><br/>{{small|({{ayd|1402|7|20|1411|2|17}})}}
+| [[File:Tughra of Süleyman Çelebi.png|100px|class=skin-invert-image]]
+| align="left" |
+*Acquired the title of ''The Sultan of [[Rumelia]]'' for the European portion of the empire, a short period after the Ottoman defeat at Ankara.
+*Murdered on 17 February 1411.<ref name=Jor09/>
+| [[File:Süleyman Çelebi coin 1404.png|180px]]
+|-
+| —
+| ''[[Musa Çelebi]]''
+| [[File:Paolo Veronese (Nachfolger) - Bildnis des Sultans Moise - 2238 - Bavarian State Painting Collections.jpg|100px]]	
+| 18 February 1411 –<br/>5 July 1413<ref name="vonH">[[#vonH|von Hammer]], pp. 58–60.</ref><br/>{{small|({{ayd|1411|2|18|1413|7|5}})}}
+| {{n/a}}
+| align="left" |
+*Acquired the title of ''The Sultan of [[Rumelia]]'' for the European portion of the empire<ref>Prof. Yaşar Yüce-Prof. Ali Sevim: ''Türkiye tarihi Cilt II'', AKDTYKTTK Yayınları, İstanbul, 1991 pp 74–75</ref> on 18 February 1411, just after the death of [[Süleyman Çelebi]].
+*Killed on 5 July 1413 by [[Mehmed Çelebi]]'s forces in the battle of ''Çamurlu Derbent'' near [[Samokov]] in [[Bulgaria]].<ref name="vonH"/>
+| [[File:Akçe - Musa Çelebi.png|180px]]
+|-
+| —
+| [[Mehmed I|''Mehmed Çelebi'']]
+| [[File:Mehmed I miniature.jpg|100px]]
+| 1403 – [[Battle of Çamurlu|5 July 1413]]<br/>{{small|(10 years)}}
+| {{n/a}}
+| align="left" |
+*Acquired the control of Eastern [[Anatolia]] as co-Sultan after the [[Battle of Ankara]].
+*Defeated [[İsa Çelebi]] in the battle of [[Ulubat]] in 1405.
+*Became the sole ruler of Anatolia upon İsa's death in 1406.
+*Acquired the title of [[Mehmed I|Ottoman Sultan Mehmed I Khan]] upon [[Musa Çelebi|Musa]]'s death.
+| [[File:Akçe - Mehmed Çelebi in the name of Timur.png|180px]]
+|-
+| colspan="7" style="background:#B9B9B9" | Sultanate resumed
+|- 
+| 5
+| '''[[Mehmed I]]'''
+| [[File:Mehmed I miniature.jpg|100px]]
+| [[Battle of Çamurlu|5 July 1413]] – 26 May 1421<br/>{{small|({{ayd|1413|7|5|1421|5|26}})}}
+| [[File:Tughra of Mehmed I.svg|100px|class=skin-invert-image|Tughra of Mehmed I]]
+| align="left" |
+*Son of Bayezid I and [[Devlet Hatun]].<ref name=lm/>
+*Reigned until his death.
+| {{n/a}}
+|-
+| —
+| ''[[Mustafa Çelebi]]''
+| {{n/a}}
+| January 1419 – May 1422<br/>{{small|({{age in years and months|1419|1|1|1422|5|1}})}}
+| {{n/a}}
+| align="left" |
+*Sultan of Rumelia
+*Son of [[Bayezid I]]
+*Executed by [[Murad II]]
+| [[File:Akçe - Mustafa Çelebi.png|180px]]
+|-
+| 6
+| '''[[Murad II]]'''
+| [[File:Paolo Veronese (Nachfolger) - Sultan Murad II. - 2237 - Bavarian State Painting Collections.jpg|100px]]
+| 25 June 1421 –<br/>August 1444<br/>{{small|({{age in years and months|1421|6|25|1444|8|1}})}}
+| [[File:Tughra of Murad II.svg|100px|class=skin-invert-image|Tughra of Murad II]]
+| align="left" |
+*Son of Mehmed I and [[Emine Hatun]].<ref name=lm/>
+*Abdicated of his own free will in favour of his son [[Mehmed II]].
+| [[File:Akçe of Murad II Obverse.JPG|80px]][[File:Akçe of Murad II Reverse.JPG|80px]]
+|-
+| 7
+| '''[[Mehmed II]]'''
+| [[File:Bellini, Gentile - Sultan Mehmet II.jpg|100px]]
+| August 1444 –<br/>September 1446<br/>{{small|({{age in years and months|1444|8|1|1446|9|1}})}}
+| [[File:Tughra of Mehmed II.svg|100px|class=skin-invert-image|Tughra of Mehmed II]] 
+| align="left" |
+*First reign
+*Son of Murad II and [[Hüma Hatun]].<ref name=lm/>
+*Surrendered the throne to his father after having asked him to return to power, along with rising threats from Janissaries.
+| [[File:Akce - Mehmed II First reign.png|180px]]
+|-
+| (6)
+| '''Murad II'''
+| [[File:Paolo Veronese (Nachfolger) - Sultan Murad II. - 2237 - Bavarian State Painting Collections.jpg|100px]]
+| September 1446 –<br/>3 February 1451<br/>{{small|({{age in years and months|1446|9|1|1451|2|3}})}}
+| [[File:Tughra of Murad II.svg|100px|class=skin-invert-image|Tughra of Murad II]]
+| align="left" |
+*Second reign
+*Forced to return to the throne following a [[Janissary]] insurgence.<ref>[[#Kaf95|Kafadar 1995]], p. xix</ref>
+*Reigned until his death.
+| {{n/a}}
+|-
+| colspan="7" style="background:#B9B9B9" | [[Growth of the Ottoman Empire]]<br />{{small|(1453–1550)}}
+|- 
+| (7)
+| '''Mehmed II'''
+| [[File:Bellini, Gentile - Sultan Mehmet II.jpg|100px]]
+| 3 February 1451 –<br/>3 May 1481<br/>{{small|({{ayd|1451|2|3|1481|5|3}})}}
+| [[File:Tughra of Mehmed II.svg|100px|class=skin-invert-image|Tughra of Mehmed II]]
+| align="left" |
+*Second reign
+*[[Fall of Constantinople|Conquered Constantinople]] in 1453.
+*Reigned until his death.
+| [[File:Coin of Mehmed II 1451, second reign.png|180px]]
+|-
+| 8
+| '''[[Bayezid II]]'''
+| [[File:Beyazid II.jpg|100px]]
+| 19 May 1481 –<br/>25 April 1512<br/>{{small|({{ayd|1481|5|19|1512|4|25}})}}
+| [[File:Tughra of Bayezid II.svg|100px|class=skin-invert-image|Tughra of Bayezid II]]
+| align="left" |
+*Son of Mehmed II and [[Gülbahar Hatun (mother of Bayezid II)|Gülbahar Hatun]].<ref name=lm/>
+*Abdicated.
+*Died near [[Didymoteicho]] on 26 May 1512.
+| [[File:1692 osmanli 2 beyazid ankara 886.jpg|180px]] 
+|-
+| —
+| ''[[Cem Sultan]]''
+| [[File:Cem-in-italy.jpg|100px]]
+| 28 May – 20 June 1481<br/>{{small|({{ayd|1481|5|28|1481|6|20}})}}
+| [[File:Cem Sultan Tughra.png|100px|class=skin-invert-image|Tughra of Cem]]
+| align="left" |
+*Son of Mehmed II
+*Acquired the title Cem bin Mehmed Han.<ref>[[Turkish Language Association]], (1960), ''Belleten'', p. 467 (in Turkish)</ref>
+*Died in exile
+| [[File:Akçe - Cem Sultan.png|180px]]
+|-
+| 9
+| '''[[Selim I]]'''
+| [[File:Nakkaş Selim.jpg|100px]]
+| 25 April 1512 –<br/>21 September 1520<br/>{{small|({{ayd|1512|4|25|1520|9|21}})}}
+| [[File:Tughra of Padishah Yavuz Sultan Selim.png|100px|class=skin-invert-image|Tughra of Selim I]]
+| align="left" |
+* [[Ottoman–Mamluk War (1516–17)|Conquered Mamluks]] in 1516–1517.
+* First [[Ottoman Caliph]].
+*Son of Bayezid II and [[Gülbahar Hatun (mother of Selim I)|Gülbahar Hatun]].
+*Reigned until his death.
+| [[File:Akçe of Selim I Constantinople mint 1512.jpg|180px]]
+|-
+| 10
+| '''[[Suleiman the Magnificent|Suleiman I]]'''
+| [[File:EmperorSuleiman.jpg|100px]]
+| 30 September 1520 –<br/>6 September 1566<br/>{{small|({{ayd|1520|9|30|1566|9|6}})}}
+| [[File:Tughra of Suleiman I the Magnificent.svg|100px|class=skin-invert-image|Tughra of Suleiman I]]
+| align="left" |
+*Son of Selim I and [[Hafsa Sultan]].
+*Died of natural causes in his tent during the [[Siege of Szigetvár]] in 1566.<ref name= AG-BM-encyc>{{Cite book |last=Ágoston |first=Gábor |editor-last=Ágoston |editor-first=Gábor |editor-first2= Bruce |editor-last2= Masters |title=Encyclopedia of the Ottoman Empire |chapter=Süleyman I |date=2009}}</ref>
+| [[File:Sultani of Suleiman I, 1520.jpg|180px]]
+|-
+| colspan="7" style="background:#B9B9B9" | [[Transformation of the Ottoman Empire]]<br />{{small|(1550–1700)}}
+|-
+| 11
+| '''[[Selim II]]'''
+| [[File:Portrait Of Sultan Selim II.jpg|100px]]
+| 29 September 1566 –<br/>15 December 1574<br/>{{small|({{ayd|1566|9|29|1574|12|15}})}}
+| [[File:Tughra of Selim II.svg|100px|class=skin-invert-image|Tughra of Selim II]]
+| align="left" |
+*Son of Suleiman I and [[Hürrem Sultan]].
+*Reigned until his death.
+| [[File:Sultani LACMA M.2006.143.1 (2 of 2).jpg|80px]][[File:Sultani LACMA M.2006.143.1 (1 of 2).jpg|80px]]
+|-
+| 12
+| '''[[Murad III]]'''
+| [[File:Murad III portrait. “Zubdat al Tawarikh” (Ms. 1973, fol. 59b) by Seyyd Lokman Ashuri, 1583, Istanbul, Turkish-Islamic Art Museum.jpg|100px]]
+| 27 December 1574 –<br/>16 January 1595<br/>{{small|({{ayd|1574|12|27|1595|1|16}})}}
+| [[File:Tughra of Murad III.svg|100px|class=skin-invert-image|Tughra of Murad III]]
+| align="left" |
+*Son of Selim II and [[Nurbanu Sultan]].
+*Reigned until his death.
+| [[File:Sequin Murad III 1576.jpg|180px]]
+|-
+| 13
+| '''[[Mehmed III]]'''
+| [[File:Sultan Mehmet III of the Ottoman Empire.jpg|100px]]
+| 16 January 1595 –<br/>22 December 1603<br/>{{small|({{ayd|1595|1|16|1603|12|22}})}}
+| [[File:Tughra of Mehmed III.svg|100px|class=skin-invert-image|Tughra of Mehmed III]]
+| align="left" |
+*Son of Murad III and [[Safiye Sultan (mother of Mehmed III)|Safiye Sultan]].
+*Reigned until his death
+| [[File:Coin of Mehmed III.png|180px]]
+|-
+| 14
+| '''[[Ahmed I]]'''
+| [[File:صورة للشاهزاده أحمد 2013-12-19 09-18.jpg|100px]]
+| 22 December 1603 –<br/>22 November 1617<br/>{{small|({{ayd|1603|12|22|1617|11|22}})}}
+| [[File:Tughra of Ahmed I.JPG|100px|class=skin-invert-image|Tughra of Ahmed I]]
+| align="left" |
+*Son of Mehmed III and [[Handan Sultan]].
+*Reigned until his death.
+| [[File:Post-medieval coin, Uncertain denomination of Ahmed I (FindID 489958).jpg|180px]]
+|-
+| 15
+| '''[[Mustafa I]]'''
+| [[File:Mustafa I portrait.jpg|100px]]
+| 22 November 1617 –<br/>26 February 1618<br/>{{small|({{ayd|1617|11|22|1618|2|26}})}}
+| [[File:Tughra of Mustafa I.JPG|100px|class=skin-invert-image|Tughra of Mustafa I]]
+| align="left" |
+*Son of [[Mehmed III]] and [[Halime Sultan]].
+*Deposed due to his mental instability in favour of his young nephew [[Osman II]].
+| [[File:Akçe - Mustafa I First Reign.png|180px]]
+
+|-
+| 16
+| '''[[Osman II]]'''
+| [[File:Osman 2.jpg|100px]]
+| 26 February 1618 –<br/>19 May 1622<br/>{{small|({{ayd|1618|2|26|1622|05|19}})}}
+| [[File:Tughra of Osman II.JPG|100px|class=skin-invert-image|Tughra of Osman II]]
+| align="left" |
+*Son of Ahmed I and [[Mahfiruz Hatun]].
+*Deposed in a [[Ottoman Disaster|Janissary revolt]] on 19 May 1622.
+*Murdered on 20 May 1622 by the [[Grand Vizier]] [[Kara Davud Pasha]].
+| [[File:Sultani - Osman II.jpg|180px]]
+|-
+| (15)
+| '''Mustafa I'''
+| [[File:Mustafa I portrait.jpg|100px]]
+| 20 May 1622 –<br/>10 September 1623<br/>{{small|({{ayd|1622|05|20|1623|9|10}})}}
+| [[File:Tughra of Mustafa I.JPG|100px|class=skin-invert-image|Tughra of Mustafa I]]
+| align="left" |
+*Second reign.
+*Returned to the throne after the assassination of his nephew [[Osman II]].
+*Deposed due to his poor mental health and confined until his death in [[Istanbul]] on 20 January 1639.
+| [[File:Sultani - Mustafa I 2nd Reign; Aleppo.png|180px]]
+|-
+| 17
+| '''[[Murad IV]]'''
+| [[File:Murad IV.jpg|100px]]
+| 10 September 1623 –<br/>8 February 1640<br/>{{small|({{ayd|1623|9|10|1640|2|8}})}}
+| [[File:Tughra of Murad IV.svg|100px|class=skin-invert-image|Tughra of Murad IV]]
+| align="left" |
+*Son of Ahmed I and [[Kösem Sultan]].
+*Ruled under the regency of his mother [[Kösem Sultan]] until 1632.
+*Reigned until his death.
+| [[File:Sultani - Murad IV Damascus.png|180px]]
+|-
+| 18
+| '''[[Ibrahim (Ottoman sultan)|Ibrahim]]'''
+| [[File:Ibrahim Deli.jpg|100px]]
+| 9 February 1640 –<br/>8 August 1648<br/>{{small|({{ayd|1640|2|9|1648|8|8}})}}
+| [[File:Tughra of Ibrahim.JPG|100px|class=skin-invert-image|Tughra of Ibrahim]]
+| align="left" |
+*Son of Ahmed I and [[Kösem Sultan]].
+*Deposed on 8 August 1648 in a coup led by the [[List of Sheikh-ul-Islams of the Ottoman Empire|Sheikh ul-Islam]].
+*Strangled in [[Istanbul]] on 18 August 1648 at the behest of the [[Grand Vizier]] [[Mawlawi Order|Mevlevî]] Mehmed Paşa ''(Sofu Mehmed Pasha)''.
+| [[File:Sultani - Ibrahim.png|180px]]
+|-
+| 19
+| '''[[Mehmed IV]]'''
+| [[File:Sultan Mehmed IV (2).jpg|100px]]
+| 8 August 1648 –<br/>8 November 1687<br/>{{small|({{ayd|1648|8|8|1687|11|8}})}}
+| [[File:Tughra of Mehmed IV.png|100px|class=skin-invert-image|Tughra of Mehmed IV]]
+| align="left" |
+*Son of Ibrahim and [[Turhan Sultan]].
+*Ruled under the regency of his grandmother [[Kösem Sultan]] until 1651.
+*Ruled under the regency of his mother [[Turhan Sultan]] from 1651 until 1656.
+*Deposed on 8 November 1687 following the Ottoman defeat at the [[Battle of Mohács (1687)|Second Battle of Mohács]].
+*Died in [[Edirne]] on 6 January 1693.
+| [[File:Osmanen- Mehmed IV. - Münzkabinett, Berlin - 5556643.jpg|180px]]
+|-
+| 20
+| '''[[Suleiman II of the Ottoman Empire|Suleiman II]]'''
+| [[File:II Suleyman.jpg|100px]]
+| 8 November 1687 –<br/>22 June 1691<br/>{{small|({{ayd|1687|11|8|1691|6|22}})}}
+| [[File:Tughra of Suleiman II.svg|100px|class=skin-invert-image|Tughra of Suleiman II]]
+| align="left" |
+*Son of Ibrahim and [[Aşub Sultan|Dilaşub Sultan]].
+*Reigned until his death.
+| [[File:Kupfer Not-Akce 1099 H., Qustantiniya (Konstantinopel-Istanbul)-210-00912q00.jpg|180px]]
+|-
+| 21
+| '''[[Ahmed II]]'''
+| [[File:Ahmed II Sahand Ace.jpg|100px]]
+| 22 June 1691 –<br/>6 February 1695<br/>{{small|({{ayd|1691|6|22|1695|2|6}})}}
+| [[File:Tughra of Ahmed II.JPG|100px|class=skin-invert-image|Tughra of Ahmed II]]
+| align="left" |
+*Son of Ibrahim and [[Muazzez Sultan]].
+*Reigned until his death.
+| [[File:½ Kuruş 20 Para) - Ahmed II 1102 (1691.png|180px]]
+|-
+| 22
+| '''[[Mustafa II]]'''
+| [[File:Mustafa II dressed in full armour.JPG|100px]]
+| 6 February 1695 –<br/>[[Edirne Incident|22 August 1703]]<br/>{{small|({{ayd|1695|2|6|1703|8|22}})}}
+| [[File:Tughra of Mustafa II.JPG|100px|class=skin-invert-image|Tughra of Mustafa II]]
+| align="left" |
+*Son of Mehmed IV and [[Gülnuş Sultan]].
+*Deposed on 22 August 1703 by a [[Janissary]] uprising known as the [[Edirne event|Edirne Event]].
+*Died in Istanbul on 8 January 1704.
+| [[File:1 Kuruș Mustafa II of Ottoman 1695-1704.png|180px]]
+|-
+| colspan="7" style="background:#B9B9B9" | [[Stagnation and reform of the Ottoman Empire]]<br />{{small|(1700–1827)}}
+|-
+| 23
+| '''[[Ahmed III]]'''
+| [[File:Portrait of Sultan Ahmed III (1673–1736), three-quarter-length, standing, with a view onto the Bosphorus and the Hagia Sophia by Jean-Baptiste Vanmour.jpg|100px]]
+| 22 August 1703 –<br/>[[Patrona Halil rebellion|1 October 1730]]<br/>{{small|({{ayd|1703|8|22|1730|10|1}})}}
+| [[File:Tughra of Ahmed III.JPG|100px|class=skin-invert-image|Tughra of Ahmed III]]
+| align="left" |
+*Son of Mehmed IV and [[Gülnuş Sultan]].
+*Deposed in consequence of the [[Janissary]] rebellion led by [[Patrona Halil]].
+*Died on 1 July 1736.
+| [[File:Sultani of Ahmed III, 1703.jpg|180px]]
+|-
+| 24
+| '''[[Mahmud I]]'''
+| [[File:Sultan Mahmud I – Jean Baptiste Vanmour.jpg (cropped).jpg|100px]]
+| 2 October 1730 –<br/>13 December 1754<br/>{{small|({{ayd|1730|10|2|1754|12|13}})}}
+| [[File:Tughra of Mahmud I.JPG|100px|class=skin-invert-image|Tughra of Mahmud I]]
+| align="left" |
+*Son of Mustafa II and [[Saliha Sultan (mother of Mahmud I)|Saliha Sultan]].
+*Reigned until his death.
+| [[File:Sequin of Mahmud I.jpg|180px]]
+|-
+| 25
+| '''[[Osman III]]'''
+| [[File:III.Osman.webp|100px]]
+| 13 December 1754 –<br/>30 October 1757<br/>{{small|({{ayd|1754|12|13|1757|10|30}})}}
+| [[File:Tughra of Osman III.JPG|100px|class=skin-invert-image|Tughra of Osman III]]
+| align="left" |
+*Son of Mustafa II and [[Şehsuvar Sultan]].
+*Reigned until his death.
+| [[File:Turchia, osman III, moneta d'oro, 1754-1757.JPG|180px]]
+|-
+| 26
+| '''[[Mustafa III]]'''
+| [[File:Sultan Mustafa III.jpg|100px]]
+| 30 October 1757 –<br/>21 January 1774<br/>{{small|({{ayd|1757|10|30|1774|1|21}})}}
+| [[File:Tughra of Mustafa III.svg|100px|class=skin-invert-image|Tughra of Mustafa III]]
+| align="left" |
+*Son of Ahmed III and [[Mihrişah Kadın (mother of Mustafa III)|Mihrişah Kadın]].
+*Reigned until his death.
+| [[File:1 Piastre 1183 Mustafa III (obv)-8477.jpg|80px]][[File:1 Piastre 1183 Mustafa III (rev)-8478.jpg|80px]]
+|-
+| 27
+| '''[[Abdul Hamid I]]'''
+| [[File:Portrait of Abdülhamid I of the Ottoman Empire.jpg|100px]]
+| 21 January 1774 –<br/>7 April 1789<br/>{{small|({{ayd|1774|1|21|1789|4|7}})}}
+| [[File:Tughra of Abdülhamid I.svg|100px|class=skin-invert-image|Tughra of Abdul Hamid I]]
+| align="left" |
+*Son of Ahmed III and [[Rabia Şermi Kadın]].
+*Reigned until his death.
+| [[File:M64 10para Constantinople KM383 1ar85 (8645875592).jpg|180px]]
+|-
+| 28
+| '''[[Selim III]]'''
+| [[File:Joseph Warnia-Zarzecki - Sultan Selim III - Google Art Project.jpg|100px]]
+| 7 April 1789 –<br/>[[Ottoman coups of 1807–1808|29 May 1807]]<br/>{{small|({{ayd|1789|4|7|1807|5|29}})}}
+| [[File:Tughra of Selim III.JPG|100px|class=skin-invert-image|Tughra of Selim III]]
+| align="left" |
+*Son of Mustafa III and [[Mihrişah Sultan (mother of Selim III)|Mihrişah Sultan]].
+*Deposed as a result of the [[Ottoman coups of 1807–08|Janissary revolt]] led by [[Kabakçı Mustafa]] against his reforms.
+*Assassinated in Istanbul on 28 July 1808 at the behest of Mustafa IV.
+| [[File:Rial Tunisien - Selim III - 1215 AH - 1800 AD.jpg|180px]]
+|-
+| 29
+| '''[[Mustafa IV]]'''
+| [[File:IV. Mustafa.jpg|100px]]
+| 29 May 1807 –<br/>[[Ottoman coups of 1807–1808|28 July 1808]]<br/>{{small|({{ayd|1807|5|29|1808|7|28}})}}
+| [[File:Tughra of Mustafa IV.JPG|100px|class=skin-invert-image|Tughra of Mustafa IV]]
+| align="left" |
+*Son of Abdul Hamid I and [[Sineperver Sultan]].
+*Deposed in an [[Ottoman coups of 1807–08|insurrection]] led by [[Alemdar Mustafa Pasha]].
+*Executed in Istanbul on 17 November 1808 by order of Mahmud II.
+| [[File:Altmislik - Mustafa IV, Kostantiniyye.png|180px]]
+|-
+| colspan="7" style="background:#B9B9B9" | [[Decline and modernization of the Ottoman Empire|Modernization of the Ottoman Empire]]<br />{{small|(1827–1908)}}
+|-
+| 30
+| '''[[Mahmud II]]'''
+| [[File:Mahmud II.jpg|100px]]
+| 28 July 1808 –<br/>1 July 1839<br/>{{small|({{ayd|1808|7|28|1839|7|1}})}}
+| [[File:Tughra Mahmud II bw.svg|100px|class=skin-invert-image|Tughra of Mahmud II]]
+| align="left" |
+*Son of Abdul Hamid I and [[Nakşidil Sultan]].
+*Disbanded the [[Janissaries]] in consequence of the [[Auspicious Incident]] in 1826.
+*Reigned until his death.
+| [[File:2 Budju of Ottoman Algeria - Mahmud II 1823.png|180px]]
+|- 
+| 31 
+| '''[[Abdülmecid I|Abdul Mejid I]]'''
+| [[File:Sultan Abdülmecid'in şehzadelik zamanları.jpg|100px]]
+| 1 July 1839 –<br/>25 June 1861<br/>{{small|({{ayd|1839|7|1|1861|6|25}})}}
+| [[File:Tughra of Abdülmecid I.svg|100px|class=skin-invert-image|Tughra of Abdulmejid I]]
+| align="left" |
+*Son of Mahmud II and [[Bezmiâlem Sultan]].
+*Proclaimed the [[Hatt-i Sharif|Imperial Edict of Gülhane ''(Tanzimât Fermânı)'']] that launched the [[Tanzimat]] period of reforms and reorganization on 3 November 1839 at the behest of reformist [[Grand vizier]] [[Mustafa Reşid Pasha]].
+*Accepted the [[Hatt-ı Hümayun|Islâhat Hatt-ı Hümayun (Imperial Reform Edict) ''(Islâhat Fermânı)'']] on 18 February 1856.
+*Reigned until his death.
+| [[File:20 Piastres 1270 Abdülmecid I (obv)-8467.jpg|85px]][[File:20 Piastres 1270 Abdülmecid I (rev)-8468.jpg|85px]]
+|-
+| 32
+| '''[[Abdulaziz|Abdul Aziz]]'''
+| [[File:Sultan Abdulaziz.jpg|100px]]
+| 25 June 1861 –<br/>[[1876 Turkish coup d'état|30 May 1876]]<br/>{{small|({{ayd|1861|6|25|1876|5|30}})}}
+| [[File:Tughra of Abdülaziz.svg|100px|class=skin-invert-image|Tughra of Abdulaziz]]
+| align="left" |
+*Son of Mahmud II and [[Pertevniyal Sultan]].
+*Deposed by his ministers.
+*Found dead (suicide or murder) five days later.
+| [[File:20 kurus Abdulaziz 1862.png|180px]]
+|-
+| 33
+| '''[[Murad V]]'''
+| [[File:Sultan Murad V., 1876.jpg|100px]]<!--This is the only drawing/picture of him (so far?) while he was a sultan, thus please do not remove this with other pictures, where he still was a prince-->
+| 30 May – [[1876 Ottoman coup d'état|31 August 1876]]<br/>{{small|({{ayd|1876|5|30|1876|8|31}})}}
+| [[File:Tughra of Murad V.svg|100px|class=skin-invert-image|Tughra of Murad V]]
+| align="left" |
+*Son of Abdul Mejid I and [[Şevkefza Sultan]].
+*Deposed due to his ill mental health.
+*Ordered to reside in [[Çırağan Palace]] where he died on 29 August 1904.
+| [[File:5 Kuruş - Murad V.png|180px]]
+|-
+| 34
+| '''[[Abdul Hamid II]]'''
+| [[File:Sultan Gazi Abdül Hamid II - السلطان الغازي عبد الحميد الثاني.png|100px]]
+| 31 August 1876 –<br/>[[31 March Incident|27 April 1909]]<br/>{{small|({{ayd|1876|8|31|1909|4|27}})}}
+| [[File:Tughra of Abdülhamid II.svg|100px|class=skin-invert-image|Tughra of Abdul Hamid II]]
+| align="left" |
+*Son of Abdul Mejid I and [[Tirimüjgan Kadın]] (later became the adoptive son of [[Perestu Kadın|Rahime Perestu Sultan]]).
+*Reluctantly allowed the [[First Constitutional Era]] on 23 November 1876 and then suspended it on 13 February 1878.
+*Forced to [[Second Constitutional Era|restore the Constitution]] on 3 July 1908.
+*Deposed after the [[31 March incident]].
+*Confined to [[Beylerbeyi Palace]] where he died on 10 February 1918.
+| [[File:20 kurus Abdul Hamid II - 1877.png|180px]]
+|-
+| 35
+| '''[[Mehmed V]]'''
+| [[File:Sultan Muhammed Chan V., Kaiser der Osmanen 1915 C. Pietzner.jpg|100px]]
+| 27 April 1909 –<br/>3 July 1918<br/>{{small|({{ayd|1909|4|27|1918|7|3}})}}
+| [[File:Tughra of Mehmed V.svg|80px|class=skin-invert-image|Tughra of Mehmed V]]
+| align="left" |
+*Son of Abdul Mejid I and [[Gülcemal Kadın]] (later became the adoptive son of [[Servetseza Kadın]]).
+*Reigned as a [[figurehead]] of [[Mehmed Talat]], [[İsmail Enver]], and [[Ahmed Djemal|Ahmed Cemal]] [[Three Pashas|Pashas]].
+*Reigned until his death.
+| [[File:Lira of Mehmed V, 1911.jpg|180px]]
+|- 
+| 36
+| '''[[Mehmed VI]]'''
+| [[File:Sultan Mehmed VI of the Ottoman Empire.jpg|100px]]
+| 4 July 1918 –<br/>[[Abolition of the Ottoman sultanate|1 November 1922]]<br/>{{small|({{ayd|1918|7|4|1922|11|1}})}}
+| [[File:Tughra of Mehmed VI.svg|100px|class=skin-invert-image|Tughra of Mehmed VI]]
+| align="left" |
+*Son of Abdul Mejid I and [[Gülistu Kadın]] (later became the adoptive son of [[Şayeste Hanım]])
+*[[Abolition of the Ottoman Sultanate|Sultanate abolished]].
+*Left [[Istanbul]] on 17 November 1922.
+*Died in [[exile]] in [[Sanremo]], [[Kingdom of Italy|Italy]] on 16 May 1926.
+| [[File:36-1336-01-500K-kost-au.jpg|180px]]
+|-
+| colspan="7" style="background:#B9B9B9" | [[Ottoman Caliphate#Abolition|Caliph]] under the [[Grand National Assembly of Turkey]]<br />{{small|(1 November 1922 – 3 March 1924)}}
+|-
+| —
+| '''[[Abdulmejid II|Abdul Mejid II]]'''
+| [[File:Portrait Caliph Abdulmecid II.jpg|100px]]
+| 19 November 1922 –<br/>[[Abolition of the Caliphate|3 March 1924]]<br/>{{small|({{ayd|1922|11|18|1924|3|3}})}}
+| —<br />{{ref label|Tughra|c|2}}
+| align="left" |
+*Son of Abdul Aziz and [[Hayranidil Kadın]];<ref>[[#Asi92|Aşiroğlu 1992]], p. 13</ref>
+*[[Exile]]d after the [[abolition of the Caliphate]];<ref>[[#Asi92|Aşiroğlu 1992]], p. 17</ref>
+*Died in [[Paris]], [[France]] on 23 August 1944.<ref>[[#Asi92|Aşiroğlu 1992]], p. 14</ref>
+| —
+|}
+
+'''Notes'''
+{{notelist}}
+
+==See also==
+*[[Line of succession to the Ottoman throne]]
+*[[Ottoman family tree (simplified)|Ottoman sultan family tree]]
+*[[Ottoman family tree]] (more detailed)
+*[[Valide sultan]]
+*[[List of Ottoman grand viziers]]
+
+==Notes==
+{{refbegin}}
+:'''a'''{{note|Titles}}: The [[Ottoman titles|full style]] of the Ottoman ruler was complex, as it was composed of several titles and evolved over the centuries. The title of [[sultan]] was used continuously by all rulers almost from the beginning. However, because it was widespread in the Muslim world, the Ottomans quickly adopted variations of it to dissociate themselves from other Muslim rulers of lesser status. [[Murad I]], the third Ottoman monarch, styled himself ''sultân-ı âzam'' ({{lang|ota|سلطان اعظم}}, the most exalted sultan) and ''hüdavendigar'' ({{lang|ota|خداوندگار}}, emperor), titles used by the Anatolian [[Seljuq dynasty|Seljuqs]] and the Mongol [[Ilkhanate|Ilkhanids]] respectively. His son [[Bayezid I]] adopted the style ''Sultan of Rûm'', [[Rûm]] being an old Islamic name for the Roman Empire. The combining of the Islamic and Central Asian heritages of the Ottomans led to the adoption of the title that became the standard designation of the Ottoman ruler: ''Sultan [Name] Khan''.<ref>[[#Pei93|Peirce 1993]], pp. 158–159</ref> Ironically, although the title of sultan is most often associated in the [[Western world]] with the Ottomans, people within Turkey generally use the title of ''[[padishah]]'' far more frequently when referring to rulers of the Ottoman Dynasty.<ref>{{cite magazine | last = M'Gregor | first = J. |date=July 1854 | title = The Race, Religions, and Government of the Ottoman Empire |magazine=The Eclectic Magazine of Foreign Literature, Science, and Art | volume = 32 |page=376 | publisher = Leavitt, Trow, & Co. | location = New York | oclc = 6298914 | url = https://books.google.com/books?id=1MYRAAAAYAAJ | access-date = 2009-04-25}}</ref>
+:'''b'''{{note label|Caliphate||1}}{{note label|Caliphate||2}}{{note label|Caliphate||3}}: The [[Ottoman Caliphate]] symbolized their spiritual power, whereas the sultanate represented their temporal power. According to Ottoman [[historiography]], [[Murad I]] adopted the title of caliph during his reign (1362 to 1389), and [[Selim I]] later strengthened the caliphal authority during his [[Ottoman–Mamluk War (1516–17)|conquest of Egypt]] in 1516-1517. However, the general consensus among modern scholars is that Ottoman rulers had used the title of caliph before the conquest of Egypt, as early as during the reign of [[Murad I]] (1362–1389), who brought most of the Balkans under Ottoman rule and established the title of sultan in 1383. It is currently agreed that the caliphate "disappeared" for two-and-a-half centuries, before being revived with the [[Treaty of Küçük Kaynarca]], signed between the Ottoman Empire and [[Catherine II of Russia]] in 1774. The treaty was highly symbolic, since it marked the first international recognition of the Ottomans' claim to the caliphate. Although the treaty made official the Ottoman Empire's loss of the [[Crimean Khanate]], it acknowledged the Ottoman caliph's continuing religious authority over [[Islam in Russia|Muslims in Russia]].<ref>[[#Gla03|Glassé 2003]], pp. 349–351.</ref> From the 18th century onwards, Ottoman sultans increasingly emphasized their status as caliphs in order to stir [[Pan-Islamism|Pan-Islamist]] sentiments among the empire's Muslims in the face of encroaching European imperialism. When [[World War I]] broke out, Caliph [[Mehmed V]] issued a [[1914 Ottoman jihad proclamation|proclamation]] for ''[[jihad]]'' in 1914 against the Ottoman Empire's [[Allies of World War I|Allied enemies]], unsuccessfully attempting to incite the subjects of the [[French colonial empire|French]], [[British Empire|British]] and [[Russian Empire|Russian]] empires to revolt. [[Abdul Hamid II]] was by far the Ottoman sultan who made the most use of his caliphal position, and was recognized as caliph by many Muslim heads of state, even as far away as the [[Abdul Hamid II#America and the Philippines|Philippines]]<ref>{{cite book |author=Kemal H. Karpat |title=The Politicization of Islam: Reconstructing Identity, State, Faith, and Community in the Late Ottoman State |url=https://books.google.com/books?id=PvVlS3ljx20C&q=Straus+Sulu+Ottoman&pg=PA235 |year=2001 |publisher=Oxford University Press |isbn=978-0-19-513618-0 |pages=235– }}</ref><ref>{{cite book|author=J. Robert Moskin|title=American Statecraft: The Story of the U.S. Foreign Service|url=https://books.google.com/books?id=pc5FAQAAQBAJ&q=Straus+Sulu+Ottoman&pg=PA204|date=2013|publisher=St. Martin's Press|isbn=978-1-250-03745-9|pages=204–}}</ref> and [[Sumatra]].<ref>[[#Qua05|Quataert 2005]], pp. 83–85</ref> He had his claim to the title inserted into the [[Kanûn-ı Esâsî|1876 Constitution]] (Article 4).<ref name="Toprak">[[#Top81|Toprak 1981]], pp. 44–45</ref>
+:'''c'''{{note label|Tughra||1}}{{note label|Tughra||2}}: [[Tughra]]s were used by 35 out of 36 Ottoman sultans, starting with [[Orhan]] in the 14th century, whose tughra has been found on two different documents. No tughra bearing the name of [[Osman I]], the founder of the empire, has ever been discovered,<ref>{{cite web | url = http://www.tugra.org/en/hakkinda.asp | title = About Tugra | access-date = 2009-02-06 | last = Mensiz | first = Ercan | publisher = Tugra.org | archive-url = https://web.archive.org/web/20071025010127/http://www.tugra.org/en/hakkinda.asp | archive-date = 2007-10-25}}</ref> although a coin with the inscription "Osman bin Ertuğrul" has been identified.<ref name=coin/> [[Abdulmejid II]], the last Ottoman Caliph, also lacked a tughra of his own, since he did not serve as [[head of state]] (that position being held by [[Mustafa Kemal Atatürk|Mustafa Kemal]], President of the newly founded Republic of Turkey) but as a religious and royal [[figurehead]].
+:'''d'''{{note|Interregnum}}: The [[Ottoman Interregnum]], also known as the Ottoman Triumvirate ({{Langx|tr|Fetret Devri}}), was a period of chaos in the Ottoman Empire which lasted from 1402 to 1413. It started following the defeat and capture of [[Bayezid I]] by the [[Turkic peoples|Turco-]][[Mongols|Mongol]] warlord [[Timur|Tamerlane]] at the [[Battle of Ankara]], which was fought on 20 July 1402. Bayezid's sons fought each other for over a decade, until [[Mehmed I]] emerged as the undisputed victor in 1413.<ref>[[#Sug93|Sugar 1993]], pp. 23–27</ref>
+:'''e'''{{note|Dissolution}}: The [[dissolution of the Ottoman Empire]] was a gradual process which started with the abolition of the sultanate and ended with that of the caliphate 16 months later. The sultanate was formally abolished on 1 November 1922. Sultan [[Mehmed VI]] fled to [[Malta]] on 17 November aboard the British warship ''[[HMS Malaya|Malaya]]''. This event marked the end of the Ottoman ''Dynasty'', not of the Ottoman ''State'' nor of the [[Ottoman Caliphate]]. On 19 November, the [[Grand National Assembly of Turkey|Grand National Assembly]] (TBMM) elected Mehmed VI's cousin [[Abdulmejid II]], the then crown prince, as caliph.<ref>[[#Asi92|Aşiroğlu 1992]], p. 54</ref> The official end of the Ottoman State was declared through the [[Treaty of Lausanne]] (24 July 1923), which recognized the new "[[Ankara]] government," and not the old Istanbul-based Ottoman government, as representing the rightful owner and successor state. The [[Turkey|Republic of Turkey]] was proclaimed by the TBMM on 29 October 1923, with [[Mustafa Kemal Atatürk|Mustafa Kemal]] as its first [[President of Turkey|President]].<ref>[[#Gla96|Glazer 1996]], "Table A. Chronology of Major Kemalist Reforms"</ref> Although Abdulmejid II was a [[figurehead]] lacking any political power, he remained in his position of Caliph until the office of the Caliphate was abolished by the TBMM on 3 March 1924.<ref name="Toprak"/> Mehmed VI later tried unsuccessfully to reinstall himself as caliph in the [[Hejaz]].<ref>{{cite encyclopedia | last = Steffen | first = Dirk | editor = Tucker, Spencer | encyclopedia = World War I: Encyclopedia | title = Mehmed VI, Sultan | url = https://books.google.com/books?id=B1cMtKQP3P8C | access-date = 2009-05-02 | year = 2005 | series = Volume | publisher = ABC-CLIO | volume = III: M–R | location = Santa Barbara, CA | isbn = 978-1-85109-420-2 | oclc = 162287003 | page = 779}}</ref>
+{{refend}}
+
+==References==
+{{reflist|30em}}
+
+==Bibliography==
+{{Commons category|Sultans of the Ottoman Empire}}
+{{refbegin}}
+*{{cite book
+|last=Aşiroğlu
+|first=Orhan Gâzi
+|title=Son halife, Abdülmecid
+|series=Tarihin şahitleri dizisi
+|year=1992
+|publisher=Burak Yayınevi
+|location=Istanbul
+|language=tr
+|isbn=978-9757645177
+|oclc=32085609
+|ref=Asi92}}
+<!-- *{{cite book
+|last=Duran
+|first=Tülay
+|title=Padişah Portreleri (Portraits of the Ottoman Empire's Sultans)
+|year=1999
+|publisher=Association of Historical Research and Istanbul Research Centre
+|location=Sirkeci
+|language=tr
+|isbn=978-9756926079
+|oclc=248496159}} -->
+*{{cite book
+|last=Findley
+|first=Carter V.
+|title=The Turks in World History
+|url=https://books.google.com/books?id=2_41FJ-pgRAC
+|access-date=2009-04-29
+|year=2005
+|publisher=[[Oxford University Press]] US
+|location=New York
+|isbn=978-0-19-517726-8
+|oclc=54529318
+|ref=Fin05}}
+*{{cite book |last1=Finkel |first1=Caroline |title=Osman's Dream: The History of the Ottoman Empire. |date=2007 |publisher=Basic Books |isbn=978-0465008506 |ref=Fin07}}
+*{{cite encyclopedia | editor = Glassé, Cyril | encyclopedia = The New Encyclopedia of Islam | title = Ottomans | url = https://books.google.com/books?id=focLrox-frUC | access-date = 2009-05-02 | year = 2003 | publisher = AltaMira Press | location = Walnut Creek, CA | isbn = 978-0-7591-0190-6 | oclc = 52611080 |ref=Gla03}}
+*{{cite book
+|last=Glazer
+|first=Steven A.
+|editor-last=Metz
+|editor-first=Helen Chapin
+|editor-link=Helen Chapin Metz
+|title=A Country Study: Turkey
+|url=https://archive.org/details/turkeycountrystu00metz
+|access-date=2009-04-22
+|edition=5th
+|series=[[Library of Congress Country Studies|Country Studies]]
+|orig-date=Research completed January 1995
+|year=1996
+|publisher=Federal Research Division of the Library of Congress
+|location=Washington, D.C.
+|isbn=978-0-8444-0864-4
+|oclc=33898522
+|chapter=Chapter 1: Historical Setting
+|ref=Gla96
+}}
+*{{cite book |last=Jorga |first=Nicholae |author-link=Nicolae Iorga |title=Geschishte des Osmanichen |others=Translated by Nilüfer Epçeli |volume=1 |publisher=Yeditepe yayınları |location=Istanbul |year=2009 |isbn=978-975-6480-17-5 |ref=Jor09}}
+*{{cite book
+|last=Kafadar
+|first=Cemal
+|title=Between Two Worlds: The Construction of the Ottoman State
+|url=https://books.google.com/books?id=LsP-2y7kuJkC
+|access-date=2009-04-18
+|year=1995
+|publisher=[[University of California Press]]
+|location=Berkeley, CA
+|isbn=978-0-520-20600-7
+|oclc=55849447
+|ref=Kaf95}}
+*{{cite book
+|last=Karateke
+|first=Hakan T.
+|editor1-last=Weismann
+|editor1-first=Itzchak
+|editor2-last=Zachs
+|editor2-first=Fruma
+|title=Ottoman Reform and Muslim Regeneration: Studies in Honour of Butrus Abu-Manneb
+|url=https://books.google.com/books?id=U7loMhnI5S8C
+|access-date=2009-05-02
+|year=2005
+|publisher=I.B. Tauris
+|location=London
+|isbn=978-1-85043-757-4
+|oclc=60416792
+|chapter=Who is the Next Ottoman Sultan? Attempts to Change the Rule of Succession during the Nineteenth Century
+|ref=Kar05}}
+*{{Cite book |last=Lindner |first=Rudi Paul |title=Nomads and Ottomans in Medieval Anatolia |publisher=Indiana University Press |date=1983 |ref=Lin83}}
+*{{Cite book |last=Lowry |first=Heath |title=The Nature of the Early Ottoman State |publisher=SUNY Press |date=2003 |isbn=0-7914-5636-6 |ref=Low03}} 
+*{{cite book
+ |last=d'Osman Han 
+ |first=Nadine Sultana 
+ |others=Foreword by Manoutchehr M. Eskandari-Qajar 
+ |title=The Legacy of Sultan Abdulhamid II: Memoirs and Biography of Sultan Selim bin Hamid Han 
+ |url=http://nadinevalidesultan.org/history.html 
+ |access-date=2009-05-02 
+ |year=2001 
+ |publisher=Sultana Pub 
+ |location=Santa Fe, NM 
+ |oclc=70659193 
+ |ref=Osm01 
+ |url-status=live
+ |archive-url=https://web.archive.org/web/20090105170518/http://nadinevalidesultan.org/history.html
+ |archive-date=2009-01-05
+}}
+*{{cite book
+|last=Peirce
+|first=Leslie P.
+|author-link=Leslie P. Peirce
+|title=The Imperial Harem: Women and Sovereignty in the Ottoman Empire
+|url=https://books.google.com/books?id=L6-VRgVzRcUC
+|access-date=2009-04-19
+|year=1993
+|publisher=Oxford University Press US
+|location=New York
+|isbn=978-0-19-508677-5
+|oclc=243767445
+|ref=Pei93}}
+*{{cite book
+|last=Quataert
+|first=Donald
+|title=The Ottoman Empire, 1700–1922
+|url=https://books.google.com/books?id=OX3lsOrXJGcC
+|access-date=2009-04-18
+|edition=2nd
+|year=2005
+|publisher=[[Cambridge University Press]]
+|isbn=978-0-521-83910-5
+|oclc=59280221
+|ref=Qua05}}
+*{{cite book
+|last=Stavrides
+|first=Theoharis
+|title=The Sultan of Vezirs: The Life and Times of the Ottoman Grand Vezir Mahmud Pasha Angelović (1453–1474)
+|url=https://books.google.com/books?id=ptXG0uA70lAC
+|access-date=2009-04-18
+|year=2001
+|publisher=[[Brill Publishers]]
+|location=Leiden
+|isbn=978-90-04-12106-5
+|oclc=46640850
+|ref=Sta01}}
+*{{cite book |last=Strauss |first=Johann|url=https://menadoc.bibliothek.uni-halle.de/menalib/download/pdf/2734659?originalFilename=true |year=2010 |chapter=A Constitution for a Multilingual Empire: Translations of the ''Kanun-ı Esasi'' and Other Official Texts into Minority Languages | editor=Herzog, Christoph|editor2=Malek Sharif|title= The First Ottoman Experiment in Democracy|publisher=[[Orient-Institut Istanbul]] |publication-place= [[Würzburg]] |ref=Str10}} ([http://menadoc.bibliothek.uni-halle.de/urn/urn:nbn:de:gbv:3:5-91645 info page on book] at [[Martin Luther University]]) // CITED: pp. 43–44 (PDF pp. 45–46/338).
+*{{cite book
+|last=Sugar
+|first=Peter F.
+|author-link=Peter Sugar
+|title=Southeastern Europe under Ottoman Rule, 1354–1804
+|url=https://books.google.com/books?id=LOln4TGdDHYC
+|access-date=2009-04-18
+|edition=3rd
+|year=1993
+|publisher=[[University of Washington Press]]
+|location=Seattle
+|isbn=978-0-295-96033-3
+|oclc=34219399
+|ref=Sug93}}
+*{{cite book
+|last=Toprak
+|first=Binnaz
+|title=Islam and Political Development in Turkey
+|url=https://books.google.com/books?id=xIoeAAAAIAAJ
+|access-date=2009-04-19
+|year=1981
+|publisher=Brill Publishers
+|location=Leiden
+|isbn=978-90-04-06471-3
+|oclc=8258992
+|ref=Top81}}
+*{{cite book
+|last=Toynbee
+|first=Arnold J.
+|author-link=Arnold J. Toynbee
+|editor-last=Karpat
+|editor-first=Kemal H.
+|editor-link=Kemal Karpat
+|title=The Ottoman State and Its Place in World History
+|url=https://books.google.com/books?id=orEfAAAAIAAJ
+|access-date=2009-05-02
+|series=Social, Economic and Political Studies of the Middle East
+|volume=11
+|year=1974
+|publisher=Brill Publishers
+|location=Leiden
+|isbn=978-90-04-03945-2
+|oclc=1318483
+|chapter=The Ottoman Empire's Place in World History
+|ref=Toy74}}
+*{{cite book
+|last=Uğur
+|first=Ali
+|title=Mavi Emperyalizm
+|trans-title=Blue Imperialism
+|url=http://www.kitapyurdu.com/kitap/default.asp?id=120251
+|access-date=2009-04-19
+|year=2007
+|publisher=Çatı Publishing
+|location=Istanbul
+|isbn=978-975-8845-87-3
+|oclc=221203375
+|language=tr
+|ref=Top81}}
+*{{cite book |last=von Hammer |first=Joseph |author-link=Joseph von Hammer-Purgstall |title=Osmanlı Tarihi cilt I |publisher=Milliyet yayınları |location=Istanbul |others=condensed by Abdülkadir Karahan |ref=vonH}}
+{{refend}}
+
+{{Sultans of the Ottoman Empire|state=expanded}}
+{{Turkey topics}}
+
+[[Category:Sultans of the Ottoman Empire| ]]
+[[Category:Lists of monarchs in Asia|Ottoman Sultans]]
+[[Category:Ottoman Empire-related lists|Ottoman Sultans]]
+[[Category:Heads of state of Turkey]]
+[[Category:Lists of monarchs in Europe|Ottoman]]
