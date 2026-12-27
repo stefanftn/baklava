@@ -49,7 +49,7 @@ const wives = (p) => {
   return w.length ? `<span class="wives">${w.map((x) => `<button type="button" class="wife" data-id="${x.id}" aria-pressed="false" aria-label="${esc(x.name)}, ${esc(x.role)}">${bustArt(x.look)}<span>${esc(shortName(x))}</span></button>`).join('')}</span>` : '';
 };
 const node = (p, single) => `<div class="unit${single ? ' single' : ''}" data-unit="${p.id}">
-  <button type="button" class="node" data-id="${p.id}" aria-pressed="false" aria-label="${esc(label(p))}"><span class="pic">${bustArt(p.look)}${p.no ? `<b class="no">${p.no}</b>` : ''}</span><span class="who"><span class="nm">${tied(esc(p.name)).replace('Vahidedin', 'Vahi\u00addedin')}</span><span class="yr">${p.reign ? reignText(p).replaceAll(', ', ',<br>') : 'kalif do 1924.'}</span></span></button>${wives(p)}</div>`;
+  <button type="button" class="node" data-id="${p.id}" aria-pressed="false" aria-label="${esc(label(p))}"><span class="pic">${bustArt(p.look)}${p.no ? `<b class="no">${p.no}</b>` : ''}</span><span class="tree-who"><span class="nm">${tied(esc(p.name)).replace('Vahidedin', 'Vahi\u00addedin')}</span><span class="yr">${p.reign ? reignText(p).replaceAll(', ', ',<br>') : 'kalif do 1924.'}</span></span></button>${wives(p)}</div>`;
 
 const card = (p) => `<a class="face" href="#/osoba/${p.id}">${bustArt(p.look)}<span><strong>${esc(p.name)}</strong><span>${esc(p.role)}</span></span></a>`;
 const GROUPS = [
