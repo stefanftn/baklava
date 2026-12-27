@@ -1,1 +1,25 @@
-/* about screen */
+/* About */
+.ab { padding: 1.5rem var(--pad) 3rem; display: grid; gap: 2.4rem; max-width: 60rem; }
+.ab > * { min-width: 0; }
+.ab h2 { margin-bottom: .7rem; }
+.ab section > p + p, .ab section > dl { margin-top: .8rem; }
+.ab-offline { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .6rem; min-height: 48px; font-weight: 700; }
+.ab-offline .ico { color: var(--cobalt); }
+.ab dl { margin: 1.2rem 0 0; display: grid; gap: .3rem; } .ab dd { margin: 0 0 1rem; max-width: 62ch; }
+.ab dt .tag { margin: 0; }
+.ab details { border-top: 2px solid var(--pale); } .ab section > p + details { margin-top: 1rem; } .ab details:last-child { border-bottom: 2px solid var(--pale); }
+.ab summary { display: flex; align-items: center; gap: .7rem; min-height: 56px; padding: .4rem 0; cursor: pointer; font-weight: 700; line-height: 1.2; list-style: none; }
+.ab summary::-webkit-details-marker { display: none; }
+.ab summary .ico { color: var(--cobalt); width: 1.2em; height: 1.2em; } .ab details[open] > summary .ico { transform: rotate(45deg); }
+.ab summary small { margin-left: auto; font-size: var(--small); font-weight: 400; }
+.ab ul { list-style: none; margin: 0; padding: .2rem 0 1.2rem; }
+.ab-list { display: grid; gap: .7rem; padding-left: 1.9em !important; line-height: 1.25; }
+.ab-list b, .ab-list span { display: block; overflow-wrap: anywhere; } .ab-list span, .ab .credit { font-size: var(--small); color: var(--muted); }
+.ab-images { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }
+.ab-images li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: .9rem; align-items: start; }
+.ab-images img { width: 96px; height: 96px; object-fit: cover; display: block; background: var(--pale); }
+.ab-images p { line-height: 1.25; } .ab-images .credit { display: block; overflow-wrap: anywhere; line-height: 1.25; }
+.ab-wall .btn, .ab-sure { margin-top: 1rem; } .ab-sure .btn { margin-right: .6rem; }
+.ab-wall p:focus { outline: none; }
+@media (min-width: 900px) { .ab-images { grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr)); } }
+@media (min-width: 1700px) { .ab { max-width: 84rem; } .ab-images li { grid-template-columns: 150px minmax(0, 1fr); } .ab-images img { width: 150px; height: 150px; } }
