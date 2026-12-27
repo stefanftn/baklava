@@ -43,18 +43,21 @@ app/js, app/css, app/fonts, app/icons     aplikacija
 data/places.json, people.json, links.json mesta, ličnosti, veze (person, place, type)
 data/presentations/<id>.json              prezentacije (slajdovi)
 data/routes/<id>.json                     rute; build ih sam pronalazi
-data/serbia.json, rulers.json, quiz.json  Srbija i Carigrad, vladari za klizač, kviz
-data/sources.json                         izvori
-data/image-requests.json                  koje slike se traže sa Commons-a
-data/images.json, img/                    GENERISANO u Actions (autor, licenca, webp)
+data/serbia.json, rulers.json             Srbija i Carigrad, vladari za klizač
+data/quiz/<tema>.json                     pitanja za kviz
+data/sources.json                         izvori (scripts/make-sources.mjs)
+data/image-requests/<tema>.json           koje slike se traže sa Commons-a, opis i potpis
+data/images/<id>.json, img/               GENERISANO u Actions (autor, licenca, webp)
+app/js/sections.js                        spisak celina; celina se vidi kad njen ekran ima ready = true
+app/js/art/scenes/<tema>.js               crteži za slajdove
 data/map.json                             GENERISANO: uprošćene obale iz OSM-a
 scripts/                                  build, validate, add-route, fetch-data, static-server
 tests/smoke.mjs                           Playwright test; tests/live.mjs proverava objavljen sajt
-docs/DESIGN.md                            dizajn sistem
+docs/DESIGN.md, docs/AUTHORING.md         dizajn sistem; kako se piše i crta sadržaj
 ```
 
 ## Podaci sa interneta
-Okruženje za rad možda nema pristup Vikipediji, Commons-u i OSM-u. Izmeni fajl sa zahtevima (`data/image-requests.json`, `research/*.json`), push na granu, i workflow `Fetch data` upisuje rezultat na istu granu. Sirovi tekstovi za proveru činjenica stoje na grani `data/research`, koja se ne spaja u `main`.
+Okruženje za rad možda nema pristup Vikipediji, Commons-u i OSM-u. Izmeni fajl sa zahtevima (`data/image-requests/*.json`, `research/*.json`), push na granu, i workflow `Fetch data` upisuje rezultat na istu granu. Sirovi tekstovi za proveru činjenica stoje na grani `data/research`, koja se ne spaja u `main`.
 
 ## Provera
 ```bash

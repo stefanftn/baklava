@@ -1,0 +1,53 @@
+{
+  "id": "stari-grad",
+  "order": 1,
+  "title": "Stari grad",
+  "intro": "Od careva do sultana, sve na dva brda.",
+  "stops": [
+    {
+      "place": "topkapi",
+      "why": "Počinjemo tamo gde je sultan imao najlepši pogled u carstvu.",
+      "presentation": "topkapi"
+    },
+    {
+      "place": "aja-sofija",
+      "why": "Dva carstva su je htela za sebe. Obe strane su ostavile potpis.",
+      "note_before": "Kroz spoljno dvorište, pored Aja Irine.",
+      "via": [
+        [
+          28.9815,
+          41.0102
+        ]
+      ],
+      "presentation": "aja-sofija"
+    },
+    {
+      "place": "cisterna",
+      "why": "Grad ispod grada. Potražite glavu koja stoji naopako.",
+      "note_before": "Samo preko ulice, pa niz stepenice.",
+      "presentation": "legende"
+    },
+    {
+      "place": "hipodrom",
+      "why": "Gde je danas trg, nekada je vikalo sto hiljada ljudi.",
+      "note_before": "Nekoliko koraka do dugačkog trga.",
+      "presentation": "hipodrom-nika"
+    },
+    {
+      "place": "sulejmanija",
+      "why": "Za kraj najlepše brdo i čovek koji ga je uredio.",
+      "note_before": "Pored Konstantinovog stuba i Kapali čaršije.",
+      "via": [
+        [
+          28.9712,
+          41.0087
+        ],
+        [
+          28.968,
+          41.0107
+        ]
+      ],
+      "presentation": "sinan"
+    }
+  ]
+}

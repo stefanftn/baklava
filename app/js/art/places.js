@@ -17,6 +17,11 @@ export const PLACE_ART = {
     halfDome(-18, -38, 20, -1) + halfDome(18, -38, 20, 1) + dome(0, -44, 26, { drum: 8, flat: 0.72, ribs: 5, ts: 0.9 }) +
     P('M-32 0V-34L-24-44H24L32-34V0Z', 'w o') + P('M-20-14A20 20 0 0 1 20-14Z', 'p o') + windows(-14, -18, 3, 6, 9, 5) + P('M-32-14H32', 'ln') +
     P('M-32 0L-44 0-40-28-32-34ZM32 0L44 0 40-28 32-34Z', 'r o') + arch(-6, 0, 12, 13, 'k') + windows(-27, -3, 2, 5, 8, 4, 'm') + windows(13, -3, 2, 5, 8, 4, 'm') + base(60),
+  // before 1453: no minarets, a cross on the dome
+  hagiaCrkva: () => cypress(-52, 0, 36) + cypress(52, 0, 36) + halfDome(-18, -38, 20, -1) + halfDome(18, -38, 20, 1) + dome(0, -44, 26, { drum: 8, flat: 0.72, ribs: 5, ts: 0.9, top: 'cross' }) +
+    P('M-32 0V-34L-24-44H24L32-34V0Z', 'w o') + P('M-20-14A20 20 0 0 1 20-14Z', 'p o') + windows(-14, -18, 3, 6, 9, 5) + P('M-32-14H32', 'ln') +
+    P('M-32 0L-44 0-40-28-32-34ZM32 0L44 0 40-28 32-34Z', 'w o') + arch(-6, 0, 12, 13, 'k') + windows(-27, -3, 2, 5, 8, 4, 'm') + windows(13, -3, 2, 5, 8, 4, 'm') + base(60),
+  gradic: () => house(-34, 0, 22, 22) + house(-8, 0, 26, 30, 'w', 't') + house(22, 0, 24, 24, 'w', 'k') + cypress(46, 0, 40) + base(56),
   topkapi: () => cypress(-54, 0, 40) + cypress(54, 0, 40) + coneTower(-27, 20, 54) + coneTower(27, 20, 54) + R(-18, -40, 36, 40, 'w o') + crenels(-18, -40, 36, 6, 5) + arch(-9, 0, 18, 26, 'k') + R(-13, -36, 26, 6, 't o') + base(60),
   cisterna: () => P('M-58-70H58V-62H-58Z', 't o') + rep(4, (i) => { const x = -45 + i * 30; return P(`M${x - 15}-62C${x - 13}-54 ${x - 7}-50 ${x - 5}-46H${x + 5}C${x + 7}-50 ${x + 13}-54 ${x + 15}-62`, 'w o') + P(`M${x - 6}-46H${x + 6}L${x + 4}-40H${x - 4}Z`, 't o') + R(x - 3.5, -40, 7, 32, 'w o') + R(x - 5.5, -8, 11, 5, 'k'); }) + R(-58, -4, 116, 14, 'p') + waves(0, 116, 1).replace('d="M0', 'd="M-58') + base(0),
   hipodrom: () => P('M-10 0L-6-84 0-94 6-84 10 0Z', 'w o') + rep(5, (i) => P(`M${-3}${-74 + i * 14}h6M-2 ${-69 + i * 14}l4 5M2 ${-69 + i * 14}l-4 5`, 'ln s1')) + R(-16, -10, 32, 10, 't o') + R(-21, -3, 42, 6, 'k') +
