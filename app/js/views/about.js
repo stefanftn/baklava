@@ -1,5 +1,5 @@
 // About: what this is, whether it works offline, and where everything comes from. All of it is read from the content.
-import { db, byId, progress, esc, plural } from '../store.js';
+import { db, byId, progress, esc } from '../store.js';
 import { icon } from '../icons.js';
 import { onOffline, offlineHtml, download } from '../offline.js';
 
@@ -37,7 +37,7 @@ function imagesHtml() {
 
 function wall() {
   const n = progress.count(), box = root.querySelector('.ab-wall');
-  box.innerHTML = n ? `<p>${n} ${plural(n, 'pločica je obojena', 'pločice su obojene', 'pločica je obojeno')}, od ukupno ${db.presentations.length}. Možete da obrišete boju i krenete iz početka, na primer kada zid otkriva neko novi.</p>
+  box.innerHTML = n ? `<p>Možete da obrišete boju i krenete iz početka, na primer kada zid otkriva neko novi.</p>
       <button type="button" class="btn quiet" data-ask>${icon('again')}<span>Vrati zid na početak</span></button>
       <div class="ab-sure" hidden><p><b>Sve pločice će opet biti samo crtež. Priče ostaju.</b></p><button type="button" class="btn" data-reset>Vrati na početak</button><button type="button" class="btn quiet" data-keep>Ostavi kako jeste</button></div>`
     : '<p>Nijedna pločica još nije obojena. Oboji je priča koju otvorite.</p>';

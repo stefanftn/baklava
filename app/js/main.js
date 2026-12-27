@@ -15,7 +15,7 @@ for (const s of SECTIONS) {
 }
 
 const app = document.getElementById('app');
-app.innerHTML = `<nav id="nav" aria-label="Glavni meni">${NAV.map(([id, href, ico, label]) => `<a href="${href}" data-nav="${id}" aria-label="${label}" title="${label}">${icon(ico)}<span>${label}</span></a>`).join('')}</nav><main id="view" tabindex="-1"></main>`;
+app.innerHTML = `<nav id="nav" aria-label="Glavni meni"><b class="brand" aria-hidden="true">Istanbul</b>${NAV.map(([id, href, ico, label]) => `<a href="${href}" data-nav="${id}" aria-label="${label}" title="${label}">${icon(ico)}<span>${label}</span></a>`).join('')}</nav><main id="view" tabindex="-1"></main>`;
 const root = document.getElementById('view');
 let current = null;
 

@@ -71,7 +71,7 @@
   .qz-topics { grid-row: 2 / span 2; grid-column: 2; }
   .qz-go { position: static; margin: 0; padding: 0; border: 0; }
   .qz-go .btn { width: auto; }
-  .qz-play { min-height: 100dvh; display: grid; grid-template: auto 1fr / minmax(0, 1fr) auto; }
+  .qz-play { min-height: calc(100dvh - var(--bar) - var(--nav)); display: grid; grid-template: auto 1fr / minmax(0, 1fr) auto; }
   .qz-turn { grid-column: 1 / -1; min-height: 72px; }
   .qz-main { padding-block: 1.8rem; }
   .qz-side, .two .qz-side { grid-template-columns: auto; align-content: start; gap: 1.4rem; padding: 1.8rem var(--pad); border-left: 6px solid var(--cobalt); max-width: calc(var(--slot) * 5 + var(--pad) * 2 + 6px); }
