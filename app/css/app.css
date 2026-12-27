@@ -91,7 +91,7 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 @media (hover: hover) { .cell:hover .band { fill: var(--tomato); } .sketch.cell:hover .band { fill: var(--pale); } }
 .offline-line { display: flex; align-items: center; gap: .6rem; padding: 1.1rem var(--pad); min-height: 64px; }
 .link { background: none; border: 0; padding: .6rem .2rem; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; font-weight: 700; }
-@media (min-width: 640px) {
+@media (min-width: 900px), (min-width: 640px) and (max-height: 520px) {
   .wall { grid-template-columns: repeat(6, 1fr); } .wide-only { display: block; } .narrow-only { display: none; }
 }
 
