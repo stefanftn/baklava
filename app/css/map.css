@@ -1,7 +1,7 @@
 /* map screen, shared by the walks */
 body:is([data-view=mapa], [data-view=mesto], [data-view=mapa-osoba], [data-view=ruta]) #view { min-height: 0; }
 .map-screen { position: fixed; inset: 0 0 calc(var(--nav) + var(--safe-b)) 0; background: var(--pale); overflow: hidden; }
-@media (min-width: 900px), (min-width: 640px) and (max-height: 520px) { .map-screen { inset: 0 0 0 var(--nav); } }
+@media (min-width: 900px), (min-width: 640px) and (max-height: 520px) { .map-screen { inset: var(--bar) 0 0 0; } }
 .map-stage { position: absolute; inset: 0; }
 .map-svg { width: 100%; height: 100%; display: block; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
 .map-svg:active { cursor: grabbing; }
@@ -70,8 +70,8 @@ body:is([data-view=mapa], [data-view=mesto], [data-view=mapa-osoba], [data-view=
 @media (min-width: 640px) and (max-height: 520px) { .pc-head h2 { font-size: 1.5rem; } .pc-pic { width: 84px; } .pc-text { font-size: 1.125rem; } .time input { height: 44px; } }
 
 /* walks */
-.walks { max-width: 1500px; } .walks > header { padding: 1.5rem var(--pad) 1.25rem; } .walks header p { margin-top: .5rem; }
-.walk-list { list-style: none; margin: 0; padding: 0; border-top: 6px solid var(--cobalt); }
+.walks > header { padding: 1.5rem var(--pad) 1.25rem; } .walks header p { margin-top: .5rem; }
+.walk-list { list-style: none; max-width: none; margin: 0; padding: 0; border-top: 6px solid var(--cobalt); }
 .walk-list a { display: grid; grid-template-columns: 38% 1fr; text-decoration: none; border-bottom: 6px solid var(--cobalt); min-height: 180px; }
 .walk-list .mini { width: 100%; height: 100%; display: block; background: var(--pale); border-right: 2px solid var(--cobalt); }
 .walk-list div { padding: 1rem var(--pad); } .walk-list ol { margin: .6rem 0 0; padding: 0; list-style: none; font-size: 1.0625rem; line-height: 1.3; }

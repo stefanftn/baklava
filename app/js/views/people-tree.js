@@ -116,7 +116,8 @@ const button = (id) => tree.el.querySelector(`[data-id="${id}"]`);
 // Brings the chosen person into the part of the screen that the sheet does not cover.
 function reveal(center) {
   const b = button(tree.chosen), r = (b.querySelector('.pic') || b).getBoundingClientRect(), sheet = getComputedStyle(tree.panel).position === 'fixed' ? tree.panel.getBoundingClientRect().top : innerHeight;
-  if (center || r.top < 0 || r.bottom > sheet) scrollBy({ top: (r.top + r.bottom - sheet) / 2, behavior: center || reducedMotion() ? 'auto' : 'smooth' });
+  const nav = document.getElementById('nav').getBoundingClientRect(), top = nav.top <= 0 ? nav.bottom : 0; // the bar is on top on lying screens
+  if (center || r.top < top || r.bottom > sheet) scrollBy({ top: (r.top + r.bottom - sheet - top) / 2, behavior: center || reducedMotion() ? 'auto' : 'smooth' });
 }
 function choose(id, write = true) {
   const t = tree;

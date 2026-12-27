@@ -697,7 +697,8 @@
   "father": "ibrahim",
   "mother": "Dilašub-sultan",
   "role": "20. osmanski sultan",
-  "text": "Skoro četrdeset godina proveo je zatvoren u palati. Kad su došli da mu kažu da je sultan, mislio je da je došao dželat. Tražio je samo da se pomoli pre smrti. Vladao je četiri godine, skroman i bolestan, ali je vratio Beograd.",
+  "text": "Kao dečak je zatvoren u kavez, odaje za prinčeve u palati, i tu provede 36 godina. Sultan postaje usred rata koji carstvo gubi. Vlada samo četiri godine, ali pronalazi pravog velikog vezira, i 1690. vraća Beograd.",
+  "tales": [{"kind": "nepotvrdjeno", "title": "Kucanje na vratima", "text": "Priča se da je, kad su došli da mu jave da je sultan, mislio da je stigao dželat. Tražio je samo da se pomoli pre smrti."}],
   "sources": [
    "w-suleiman-ii-of-the-ottoman-empire"
   ],
@@ -1532,7 +1533,7 @@
   "role": "majka Abdul Medžida I",
   "born": "oko 1807.",
   "died": "1853.",
-  "text": "Otvara školu i bolnicu za siromašne, a obe postoje i danas. Zbog toga je pamte više nego mnoge sultane. Njena džamija stoji tik uz palatu Dolmabahče.",
+  "text": "Otvara školu, bolnicu za siromašne i česme širom grada. U zgradi njene škole i danas uče đaci. Njena džamija stoji tik uz palatu Dolmabahče.",
   "sources": [
    "w-bezmialem-sultan"
   ],
@@ -1696,7 +1697,6 @@
   "died": "1453.",
   "text": "Majstor iz Ugarske prvo nudi topove vizantijskom caru. Car nema para. Orban zato ode kod Mehmeda i kaže da može da izlije top koji bi srušio i zidine Vavilona. Vukla su ga desetine volova.",
   "sources": [
-   "w-orban",
    "w-fall-of-constantinople"
   ],
   "with": [

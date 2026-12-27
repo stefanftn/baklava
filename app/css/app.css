@@ -12,12 +12,12 @@
   --glaze: #fbfdfc; --cobalt: #17479e; --turq: #1b9aa0; --tomato: #c8321f; --ink: #12356f; --pale: #dbe8f5;
   --mid: #7fb0d8; --lturq: #9ad4d2; --muted: #4a6390;
   --text: 1.1875rem; --h1: 2.75rem; --h2: 1.875rem; --h3: 1.375rem; --small: 1rem;
-  --nav: 60px; --pad: 1.125rem; --safe-b: env(safe-area-inset-bottom, 0px);
+  --nav: 60px; --bar: 0px; --pad: 1.125rem; --safe-b: env(safe-area-inset-bottom, 0px);
 }
-@media (min-width: 900px) { :root { --text: 1.5rem; --h1: 4rem; --h2: 2.75rem; --h3: 1.625rem; --small: 1.125rem; --nav: 104px; --pad: 2rem; } }
-@media (min-width: 1700px) and (min-height: 900px) { :root { --text: 2.125rem; --h1: 5.5rem; --h2: 4rem; --h3: 2.125rem; --small: 1.5rem; --nav: 148px; --pad: 3rem; } }
+@media (min-width: 900px) { :root { --text: 1.5rem; --h1: 4rem; --h2: 2.75rem; --h3: 1.625rem; --small: 1.125rem; --nav: 0px; --bar: 92px; --pad: 2rem; } }
+@media (min-width: 1700px) and (min-height: 900px) { :root { --text: 2.125rem; --h1: 5.5rem; --h2: 4rem; --h3: 2.125rem; --small: 1.5rem; --bar: 132px; --pad: 3rem; } }
 /* a phone turned sideways */
-@media (min-width: 640px) and (max-height: 520px) { :root { --text: 1.125rem; --h1: 2.25rem; --h2: 1.625rem; --nav: 72px; --pad: 1rem; } }
+@media (min-width: 640px) and (max-height: 520px) { :root { --text: 1.125rem; --h1: 2.25rem; --h2: 1.625rem; --nav: 0px; --bar: 56px; --pad: 1rem; } }
 
 * { box-sizing: border-box; }
 html { background: var(--glaze); -webkit-text-size-adjust: 100%; }
@@ -58,6 +58,8 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 @keyframes glaze { from { opacity: 0; } to { opacity: 1; } }
 
 /* ---------- Frame ---------- */
+.home-head { padding: 1.5rem var(--pad) 1.25rem; }
+#nav .brand { display: none; }
 #nav { position: fixed; z-index: 20; inset: auto 0 0 0; height: calc(var(--nav) + var(--safe-b)); padding-bottom: var(--safe-b); display: flex; background: var(--cobalt); color: var(--glaze); }
 #nav a { flex: 1 1 0; min-width: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; text-decoration: none; font-size: 1rem; line-height: 1; }
 #nav a .ico { width: 28px; height: 28px; }
@@ -67,17 +69,20 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 #nav a:focus-visible { outline-offset: -5px; }
 #view { min-height: 100dvh; padding-bottom: calc(var(--nav) + var(--safe-b)); }
 @media (min-width: 900px), (min-width: 640px) and (max-height: 520px) {
-  #nav { inset: 0 auto 0 0; width: var(--nav); height: auto; flex-direction: column; padding: 0; }
-  #nav a, #nav a[aria-current] { flex: 1 1 0; gap: 6px; font-size: var(--small); }
+  /* lying screens: one bar on top, the name on the left, the sections on the right, the whole width below */
+  #nav { inset: 0 0 auto 0; height: var(--bar); padding: 0 0 0 var(--pad); align-items: stretch; background: var(--glaze); color: var(--cobalt); border-bottom: 6px solid var(--cobalt); }
+  #nav .brand { display: block; margin: auto auto auto 0; font: 400 calc(var(--bar) * .5)/1 'Yeseva One', serif; }
+  #nav a, #nav a[aria-current] { flex: 0 0 auto; min-width: calc(var(--bar) * 1.15); padding: 0 .6rem; gap: 6px; font-size: var(--small); }
+  #nav a[aria-current] { background: var(--cobalt); color: var(--glaze); }
   #nav a span { display: block; }
   #nav a .ico { width: 1.9em; height: 1.9em; }
-  #view { padding: 0 0 0 var(--nav); }
+  #view { padding: var(--bar) 0 0; }
+  .home-head { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .home .wall { border-top: 0; }
 }
 @media (min-width: 640px) and (max-height: 520px) { #nav a span, #nav a[aria-current] span { display: none; } }
 
 /* ---------- Home: the wall ---------- */
-.home-head { padding: 1.5rem var(--pad) 1.25rem; }
-.home-head p { margin-top: .5rem; }
 .wall { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 6px solid var(--cobalt); }
 .cell { display: block; position: relative; }
 .wide-only { display: none; }
@@ -86,11 +91,18 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 @media (hover: hover) { .cell:hover .band { fill: var(--tomato); } .sketch.cell:hover .band { fill: var(--pale); } }
 .offline-line { display: flex; align-items: center; gap: .6rem; padding: 1.1rem var(--pad); min-height: 64px; }
 .link { background: none; border: 0; padding: .6rem .2rem; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; font-weight: 700; }
-@media (min-width: 640px) {
-  .home { display: flex; flex-direction: column; min-height: 100dvh; }
-  .home-head { display: flex; align-items: end; justify-content: space-between; gap: 2rem; padding-block: 1.5rem 1.1rem; }
-  .home-head p { margin: 0 0 .5rem; max-width: 34ch; }
+@media (min-width: 900px), (min-width: 640px) and (max-height: 520px) {
   .wall { grid-template-columns: repeat(6, 1fr); } .wide-only { display: block; } .narrow-only { display: none; }
+}
+
+/* lying screens with room: the whole wall fits below the bar, and ornament runs on to both edges */
+.wall-side { display: none; }
+@media (min-width: 900px) and (min-height: 521px) {
+  .wall-row { --cell: min(100vw / 6, (100dvh - var(--bar) - 70px) / 3); display: flex; justify-content: center; overflow: hidden; border-bottom: 6px solid var(--cobalt); }
+  .wall-row .wall { flex: none; width: calc(var(--cell) * 6); border: 0; }
+  .wall-side { flex: 1 1 0; min-width: 0; display: grid; grid-template-columns: repeat(3, var(--cell)); overflow: hidden; align-content: start; }
+  .wall-side:first-child { justify-content: end; }
+  .offline-line { min-height: 0; height: 64px; padding-block: 0; }
 }
 
 /* ---------- Pieces ---------- */
