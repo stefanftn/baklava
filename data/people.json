@@ -1781,8 +1781,8 @@
   "role": "osnivač i prvi predsednik Republike Turske",
   "born": "1881.",
   "died": "1938.",
-  "text": "Rođen je u Solunu. Posle Prvog svetskog rata predvodi borbu za nezavisnost i 1923. proglašava republiku. Uvodi latinicu i sam putuje po zemlji da ljude nauči nova slova. Umire u palati Dolmabahče, 10. novembra u 9 i 5.",
-  "tales": [{"kind": "nepotvrdjeno", "title": "Predsednik sa kredom", "text": "Priča se da je nova slova predavao lično: stane pred školsku tablu, uzme kredu i piše pred okupljenim narodom, od grada do grada."}], "sources": [
+  "text": "Rođen je u Solunu. Posle Prvog svetskog rata predvodi borbu za nezavisnost i 1923. proglašava republiku. Uvodi latinicu i lično, uz školsku tablu, ide od grada do grada da pokaže nova slova. Umire u palati Dolmabahče, 10. novembra u 9 i 5.",
+  "sources": ["w-turkish-alphabet-reform", 
    "w-mustafa-kemal-ataturk"
   ],
   "with": [
