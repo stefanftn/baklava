@@ -6,7 +6,7 @@ import { placeArt } from '../art/places.js';
 import { personArt } from '../art/tiles.js';
 import { icon } from '../icons.js';
 import { canShow } from '../sections.js';
-import { chip, figureHtml, tagHtml } from '../ui.js';
+import { chip, figureHtml, tagHtml, talesHtml } from '../ui.js';
 import { wordsHtml, startWords } from './serbia-words.js';
 
 export const ready = true;
@@ -35,7 +35,7 @@ const storyHtml = (e) => {
   const i = list().indexOf(e), prev = list()[i - 1], next = list()[i + 1];
   const step = (o, ico, word) => (o ? `<a class="srb-step ${ico}" href="#/srbija/${o.id}" aria-label="${word}: ${esc(o.title)}">${icon(ico)}<span><b>${esc(when(o))}</b> ${esc(o.short)}</span></a>` : '<span class="srb-step"></span>');
   return `<div class="srb-pic">${scene(e.art)}</div>
-    <div class="srb-text"><p class="srb-year">${esc(when(e))}</p><h2 tabindex="-1">${esc(e.title)}</h2>${tagHtml(e.tag)}<p>${esc(e.text)}</p>${links(e)}${e.image ? figureHtml(e.image) : ''}</div>
+    <div class="srb-text"><p class="srb-year">${esc(when(e))}</p><h2 tabindex="-1">${esc(e.title)}</h2>${tagHtml(e.tag)}<p>${esc(e.text)}</p>${talesHtml(e.tales)}${links(e)}${e.image ? figureHtml(e.image) : ''}</div>
     <div class="srb-steps">${step(prev, 'prev', 'Prethodno')}<a class="ib srb-close" href="#/srbija" aria-label="Sve godine" title="Sve godine">${icon('close')}</a>${step(next, 'next', 'Sledeće')}</div>`;
 };
 

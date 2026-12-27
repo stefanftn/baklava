@@ -85,6 +85,12 @@ for (const r of c.routes) {
   if ((r.stops?.length || 0) < 2) err(w, 'fewer than two stops');
   for (const s of r.stops || []) { known(w, [s.place], places, 'place'); if (s.presentation) known(w, [s.presentation], stories, 'presentation'); if (!s.why) err(w, `stop ${s.place} has no "why"`); }
 }
+// Unproven stories need no source, but they must say what they are
+for (const [t, list] of [['person', c.people], ['place', c.places], ['story', c.presentations], ['serbia', c.serbia.timeline]]) for (const o of list) for (const x of o.tales || []) {
+  const w = `${t} ${o.id}, tale "${x.title}"`;
+  if (!['legenda', 'nepotvrdjeno'].includes(x.kind)) err(w, 'kind must be "legenda" or "nepotvrdjeno"');
+  if (!x.title || !x.text) err(w, 'no title or text'); else if (words(x.text) > 60) err(w, 'more than 60 words');
+}
 for (const e of c.serbia.timeline) { const w = `serbia ${e.id || e.year}`; year(w, e.year); sourced(w, e); known(w, e.people, people, 'person'); known(w, e.places, places, 'place'); if (e.story) known(w, [e.story], stories, 'presentation'); if (e.image || e.art) picture(w, e); if (words(e.text) > 80) err(w, `text has ${words(e.text)} words`); }
 for (const x of c.serbia.words) sourced(`word ${x.word}`, x);
 for (const r of c.rulers.rulers) { year(`ruler ${r.name}`, r.from); year(`ruler ${r.name}`, r.to); if (r.person) known(`ruler ${r.name}`, [r.person], people, 'person'); }

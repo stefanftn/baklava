@@ -66,6 +66,7 @@ export function render(el) {
       <p>Sve činjenice su proverene u člancima navedenim niže, a napisane su našim rečima. Ono što nije sigurno ima crvenu oznaku:</p>
       <dl><dt><span class="tag">Legenda</span></dt><dd>Priča koja se prepričava vekovima. Lepa je, ali se verovatno nije desila tako.</dd>
         <dt><span class="tag">Predanje</span></dt><dd>Tako kažu stari izvori ili ljudi iz kraja. Potvrde nema.</dd>
+        <dt><span class="tag">Nepotvrđeno</span></dt><dd>Lepa priča za koju u našim izvorima nismo našli potvrdu. Uvek stoji u svom okviru, odvojena od proverenog teksta.</dd>
         <dt><span class="tag">Istoričari se ne slažu</span></dt><dd>Naučnici imaju više odgovora i nijedan još nije pobedio.</dd></dl></section>
     <section class="ab-sources"><h2>Izvori</h2><p>Naslov članka, jezik, tačna verzija koju smo čitali i licenca.</p>${sourceGroups()}</section>
     ${imagesHtml()}

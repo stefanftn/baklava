@@ -1,7 +1,8 @@
 {
  "id": "sinan", "order": 5, "title": "Mimar Sinan i trka sa kupolama", "short": "Sinan", "emblem": "sinan", "epoch": "osmansko",
  "end": "Kamenorezac, vojnik, pa graditelj. Pola Istanbula i danas stoji pod njegovim kupolama.",
- "slides": [
+ "tales": [{"kind": "legenda", "title": "Dve džamije za jednu ljubav", "text": "Priča se da je Sinan bio zaljubljen u Mihrimah, a nije smeo da kaže. Zato joj je sagradio dve džamije. Kažu da jednog dana u godini, kada su dan i noć jednaki, iza jedne zalazi sunce, a iza druge izlazi mesec."}],
+"slides": [
   { "kind": "cover", "title": "Mimar Sinan i trka sa kupolama", "text": "Priča o čoveku koji je skoro pedeset godina gradio carstvo i jurio jednu hiljadu godina stariju kupolu.", "people": ["sinan"], "places": ["sulejmanija"], "sources": ["w-mimar-sinan"] },
   { "title": "Zauvek od kuće", "art": "sinan-odlazak", "text": "Selo Agirnas, 1512. godine. Hrišćanski mladić pomaže ocu kamenorescu. Onda dolaze sultanovi ljudi po danak u krvi i odvode ga u Carigrad. Dobija novu veru i novo ime: Sinan. Za dvorsku školu je već prestar. Biće vojnik.", "people": ["sinan"], "sources": ["w-mimar-sinan", "w-devshirme"] },
   { "title": "Uči od porušenog", "art": "sinan-van", "text": "Sinan ratuje kod Beograda, Mohača i Bagdada. Dok topovi gađaju zidove, on gleda gde prvo pucaju. Gradi puteve, mostove i utvrđenja. Na jezeru Van 1535. pravi brodove da prebaci vojsku i topove. Još nije sagradio nijednu veliku džamiju.", "people": ["sinan", "sulejman"], "sources": ["w-mimar-sinan"] },

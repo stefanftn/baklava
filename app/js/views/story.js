@@ -4,7 +4,7 @@ import { scene } from '../art/scenes.js';
 import { coverArt, tile } from '../art/tiles.js';
 import { canShow } from '../sections.js';
 import { icon } from '../icons.js';
-import { figureHtml, creditHtml, chip, tagHtml, iconButton, reducedMotion } from '../ui.js';
+import { figureHtml, creditHtml, chip, tagHtml, talesHtml, iconButton, reducedMotion } from '../ui.js';
 
 let story, at = 0, root, onKey;
 const count = () => story.slides.length + 1; // one closing screen
@@ -36,7 +36,7 @@ const body = (s) => {
 const closing = () => {
   const i = db.presentations.indexOf(story), next = db.presentations[(i + 1) % db.presentations.length];
   return `<section class="slide end"><div class="media"><div class="cell glazed fresh">${tile(story.emblem, esc(story.short))}</div></div>
-    <div class="words"><h2 tabindex="-1">Pločica je na zidu.</h2><p>${esc(story.end || 'Ova priča je sada deo vašeg zida.')}</p>
+    <div class="words"><h2 tabindex="-1">Pločica je na zidu.</h2><p>${esc(story.end || 'Ova priča je sada deo vašeg zida.')}</p>${talesHtml(story.tales)}
     <div class="actions">${next && next !== story ? `<a class="btn" href="#/prica/${next.id}">${icon('next')}<span>${esc(next.title)}</span></a>` : ''}<a class="btn quiet" href="#/">${icon('home')}<span>Zid pločica</span></a></div></div></section>`;
 };
 

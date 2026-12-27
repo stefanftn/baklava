@@ -12,6 +12,9 @@ const author = (a) => (/^(unknown|anonymous)/i.test(a) ? 'nepoznat autor' : a).r
 const licence = (l) => ({ 'Public domain': 'javno vlasništvo', 'No restrictions': 'bez ograničenja' }[l] || l);
 export const creditHtml = (id) => { const m = db.images[id]; return m ? `${m.caption ? `${esc(m.caption)} ` : ''}<span class="credit">Slika: ${esc(author(m.author))}, ${esc(licence(m.license))}</span>` : ''; };
 export const chip = (href, ico, label, cls = '') => `<a class="chip ${cls}" href="${href}">${icon(ico)}<span>${esc(label)}</span></a>`;
+// Stories told without proof: always in their own frame, never mixed with the checked text
+export const TALE_KIND = { legenda: 'Legenda', nepotvrdjeno: 'Nepotvrđeno' };
+export const talesHtml = (tales) => (tales || []).map((t) => `<aside class="hearsay"><p class="tag">${TALE_KIND[t.kind]}</p><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p></aside>`).join('');
 export const tagHtml = (t) => (t ? `<p class="tag">${esc(t)}</p>` : '');
 export const iconButton = (name, label, cls = '', attrs = '') => `<button type="button" class="ib ${cls}" aria-label="${esc(label)}" title="${esc(label)}" ${attrs}>${icon(name)}</button>`;
 export const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
