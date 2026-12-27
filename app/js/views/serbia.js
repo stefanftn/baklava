@@ -43,7 +43,7 @@ const linked = (ok, href, cls, inner) => (ok ? `<a class="${cls}" href="${href}"
 const peopleHtml = () => `<section class="srb-people" aria-labelledby="srb-p"><h2 id="srb-p">Između dva dvora</h2><div class="arcade">${db.people.filter((p) => p.group === 'srbija').map((p) => linked(canShow.person(), `#/osoba/${p.id}`, 'niche', `${personArt(p.look)}<span>${esc(p.name)}</span>`)).join('')}</div></section>`;
 const placesHtml = () => {
   const ids = [...new Set(list().flatMap((e) => e.places || []))];
-  return `<section class="srb-places" aria-labelledby="srb-m"><h2 id="srb-m">Naši tragovi u gradu</h2><div class="skyline">${ids.map((id) => byId.places.get(id)).filter(Boolean).map((p) => linked(canShow.place(), `#/mesto/${p.id}`, 'mark', `${svg(placeArt(p.art), 0, 0).replace('viewBox="0 0 0 0"', 'viewBox="-64 -114 128 118"')}<span>${esc(p.name)}</span>`)).join('')}</div></section>`;
+  return `<section class="srb-places" aria-labelledby="srb-m"><h2 id="srb-m">Naši tragovi u gradu</h2><div class="skyline">${ids.map((id) => byId.places.get(id)).filter(Boolean).map((p) => linked(canShow.place(), `#/mesto/${p.id}`, 'trace', `${svg(placeArt(p.art), 0, 0).replace('viewBox="0 0 0 0"', 'viewBox="-64 -114 128 118"')}<span>${esc(p.name)}</span>`)).join('')}</div></section>`;
 };
 
 function show(id, focus) {
