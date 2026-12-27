@@ -1,3 +1,5 @@
 [
- { "id": "macke-kabatas", "file": "Cat near Kabataş in Istanbul, 20260605 1734 1298.jpg", "alt": "Riđa mačka leži na zidiću i gleda u kameru, a iza nje su džamija i obala", "caption": "Mačka blizu pristaništa Kabataš.", "width": 1280, "q": 70 }
+ {"id": "macke-kabatas", "file": "Cat near Kabataş in Istanbul, 20260605 1734 1298.jpg", "alt": "Riđa mačka leži na zidiću i gleda u kameru, a iza nje su džamija i obala", "caption": "Mačka blizu pristaništa Kabataš.", "width": 1280, "q": 70},
+ {"id": "macke-spomenik", "file": "Statue of Tombili.jpg", "alt": "Bronzana mačka zavaljena na stepeniku", "caption": "Tombilijev spomenik u Kadikeju.", "width": 1280, "q": 68},
+ {"id": "macke-automat", "file": "Istanbul Stray Cat Food Vending Machine.jpg", "alt": "Crveni automat za hranu na ulici", "caption": "Automat za hranu u kvartu Fatih.", "width": 1100, "q": 66}
 ]

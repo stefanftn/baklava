@@ -1,3 +1,5 @@
 [
- {"id": "carsija-kafana", "file": "Preziosi - A Coffee House Constantinople 1854.jpg", "alt": "Akvarel: ljudi u turbanima sede na klupama u prostranoj kafani sa velikim prozorima", "caption": "Istanbulska kafana 1854, akvarel Amadea Precjozija.", "crop": [0.05, 0.075, 0.9, 0.82], "width": 640, "q": 78}
+ {"id": "carsija-kafana", "file": "Preziosi - A Coffee House Constantinople 1854.jpg", "alt": "Akvarel: ljudi u turbanima sede na klupama u prostranoj kafani sa velikim prozorima", "caption": "Istanbulska kafana 1854, akvarel Amadea Precjozija.", "crop": [0.05, 0.075, 0.9, 0.82], "width": 640, "q": 78},
+ {"id": "carsija-simit-foto", "file": "\"Simit,\" a Traditional Turkish Street Food 16.11.2026.jpg", "alt": "Visoka gomila đevreka sa susamom", "caption": "Simit na ulici.", "width": 1280, "q": 68},
+ {"id": "carsija-baklava", "file": "Turkish baklava in a bakery in Taksim, Istanbul.jpg", "alt": "Tepsije baklave isečene na male kocke", "caption": "Baklava u poslastičarnici na Taksimu.", "width": 1280, "q": 68}
 ]

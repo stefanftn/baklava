@@ -179,3 +179,10 @@ body[data-view=prica] #view { padding: 0; }
 .options .right { background: var(--cobalt); color: var(--glaze); opacity: 1 !important; } .options .miss { border-color: var(--tomato); color: var(--tomato); opacity: 1 !important; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Pictures on the cards of places and people ---------- */
+.place-card .photo, .walk-panel .photo { margin-top: 1rem; }
+.place-card .photo img, .walk-panel .photo img { display: block; width: 100%; height: auto; max-height: 24rem; object-fit: cover; }
+.bio .photo { margin-top: 1.4rem; }
+.bio .photo img { display: block; width: auto; max-width: 100%; height: auto; max-height: min(30rem, 70dvh); }
+.place-card .photo figcaption, .walk-panel .photo figcaption, .bio .photo figcaption { padding-top: .35rem; }

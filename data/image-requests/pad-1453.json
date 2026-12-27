@@ -1,5 +1,7 @@
 [
  {"id": "pad-romanova-kapija", "file": "Romanus Gate in the Theodosian Walls of Constantinople.jpg", "alt": "Kapija u Teodosijevim bedemima između dve visoke kule sa prugama od cigle", "caption": "Kapija Svetog Romana. Danas se zove Topkapi, Topovska kapija.", "width": 1280, "q": 68},
  {"id": "pad-rumeli", "file": "Fortress Rumeli hisarı as seen from a Bosphorus boat.jpg", "alt": "Kamene kule i zidovi tvrđave Rumeli Hisar uz obalu Bosfora", "caption": "Rumeli Hisar, sagrađen 1452.", "width": 1400},
- {"id": "pad-minijatura", "file": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg", "alt": "Stara slika: grad okružen morem, šatori vojske i brodovi koje vuku preko brda", "author": "Jean Le Tavernier", "caption": "Opsada na francuskoj slici, nastaloj posle 1455.", "width": 1000}
+ {"id": "pad-minijatura", "file": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg", "alt": "Stara slika: grad okružen morem, šatori vojske i brodovi koje vuku preko brda", "author": "Jean Le Tavernier", "caption": "Opsada na francuskoj slici, nastaloj posle 1455.", "width": 1000},
+ {"id": "pad-top", "file": "Great Turkish Bombard at Fort Nelson.JPG", "alt": "Ogroman bronzani top u muzejskoj hali", "caption": "Osmanski top iz istog vremena, danas u Engleskoj.", "width": 1280, "q": 68},
+ {"id": "pad-panorama", "file": "Panorama 1453 History Museum 3.JPG", "alt": "Slika probijenih zidina, dima i vojske", "caption": "Današnja slika u muzeju Panorama 1453.", "width": 1280, "q": 68}
 ]

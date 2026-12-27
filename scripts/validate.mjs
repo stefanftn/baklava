@@ -102,6 +102,7 @@ c.quiz.forEach((q, i) => {
   if (q.slide) { const s = c.presentations.find((x) => x.id === q.story); if (s && !s.slides[q.slide - 1]) err(w, `no slide ${q.slide}`); }
   sourced(w, q);
 });
+for (const o of [...c.places, ...c.people]) if (o.image) image(`card ${o.id}`, o.image);
 for (const id of Object.keys(c.images)) if (!c.images[id].author || !c.images[id].license) err(`image ${id}`, 'no author or licence');
 
 // Language: Latin script, no long dashes, no links in stories
