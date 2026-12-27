@@ -1,0 +1,10 @@
+[
+ { "q": "Koliko je zlata vredela gradnja palate Dolmabahče?", "options": ["Oko 5 tona", "Oko 35 tona", "Oko 350 tona"], "answer": 1, "why": "Pet miliona osmanskih lira vredelo je koliko 35 tona zlata.", "slide": 2, "level": 1, "sources": ["w-dolmabahce-palace"] },
+ { "q": "Šta je otkrio račun za luster, nađen 2006?", "options": ["Da ga je platio sultan", "Da je lažni kristal", "Da nikad nije plaćen"], "answer": 0, "why": "Do tada se verovalo da je luster poklon kraljice Viktorije.", "slide": 3, "level": 1, "sources": ["w-dolmabahce-palace"] },
+ { "q": "Iz kog grada je kretao Orijent ekspres?", "options": ["Iz Londona", "Iz Berlina", "Iz Pariza"], "answer": 2, "why": "Prvi put je krenuo iz Pariza 1883, a kasnije je vozio pravo do Carigrada.", "slide": 4, "level": 1, "sources": ["w-orient-express"] },
+ { "q": "Kako je poslednji sultan napustio Istanbul?", "options": ["Britanskim brodom", "Orijent ekspresom", "Kolima preko Bugarske"], "answer": 0, "why": "Mehmed VI je 17. novembra 1922. otišao britanskim ratnim brodom na Maltu.", "slide": 6, "level": 2, "sources": ["w-mehmed-vi"] },
+ { "q": "Čime se bavio poslednji kalif, Abdul Medžid II?", "options": ["Gradio je mostove", "Slikao je", "Pisao je kuvare"], "answer": 1, "why": "Bio je ozbiljan slikar; naslikao je i svoju ženu Šehsuvar.", "slide": 7, "level": 2, "sources": ["w-abdulmejid-ii"] },
+ { "q": "Koji grad je prestonica Republike Turske?", "options": ["Istanbul", "Izmir", "Ankara"], "answer": 2, "why": "Republika je za prestonicu izabrala Ankaru.", "slide": 8, "level": 1, "sources": ["w-istanbul"] },
+ { "q": "Koje godine Turska prelazi na latinicu?", "options": ["1908.", "1928.", "1948."], "answer": 1, "why": "Zakon o novim slovima izglasan je 1. novembra 1928.", "slide": 9, "level": 2, "sources": ["w-turkish-alphabet-reform"] },
+ { "q": "Koliko sati i danas pokazuje sat u Ataturkovoj sobi?", "options": ["9 i 5", "12 i 15", "6 i 30"], "answer": 0, "why": "U 9 i 5, 10. novembra 1938, Ataturk je umro u palati Dolmabahče.", "slide": 12, "level": 1, "sources": ["w-dolmabahce-palace"] }
+]
