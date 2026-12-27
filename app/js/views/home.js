@@ -1,8 +1,8 @@
 import { db, progress, esc, plural } from '../store.js';
 import { tile } from '../art/tiles.js';
+import { SECTIONS } from '../sections.js';
 import { onOffline, offlineHtml, download } from '../offline.js';
 
-export const SECTIONS = [];
 let off;
 
 export function render(root) {
@@ -14,7 +14,7 @@ export function render(root) {
     </header>
     <div class="wall">
       ${db.presentations.map((p) => `<a class="cell ${progress.has(p.id) ? 'glazed' : 'sketch'}" href="#/prica/${p.id}" aria-label="${esc(p.title)}">${tile(p.emblem, esc(p.short))}</a>`).join('')}
-      ${SECTIONS.map((s) => `<a class="cell glazed" href="${s.href}" aria-label="${esc(s.title)}">${tile(s.emblem, s.short, 'section')}</a>`).join('')}
+      ${SECTIONS.filter((s) => s.view.ready).map((s) => `<a class="cell glazed" href="${s.href}" aria-label="${esc(s.title)}">${tile(s.emblem, s.short, 'section')}</a>`).join('')}
     </div>
     <p class="offline-line" role="status"></p>
   </div>`;

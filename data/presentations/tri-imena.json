@@ -1,0 +1,21 @@
+{
+ "id": "tri-imena", "order": 1, "title": "Tri imena grada", "short": "Tri imena", "emblem": "imena", "epoch": "vizantion",
+ "end": "Vizantion, Konstantinopolj, Istanbul. Sva tri su i dalje tu, jedno ispod drugog.",
+ "slides": [
+  { "kind": "cover", "title": "Tri imena grada", "text": "Vizantion, Konstantinopolj, Istanbul. Isti bregovi i isto more. Tri potpuno različita sveta.", "sources": ["w-names-of-istanbul"] },
+  { "tag": "Legenda", "title": "Naspram slepih", "art": "dve-obale", "text": "Grk Vizas pita proročište gde da podigne grad. Odgovor je zagonetka: naspram zemlje slepih. On stiže do moreuza i vidi naseljenu azijsku obalu. Preko puta stoji mnogo bolje mesto, a prazno. Kako to nisu videli? Tu će biti Vizantion.", "places": ["kadikoj"], "sources": ["w-byzas", "w-chalcedon"] },
+  { "kind": "layers", "title": "Zašto baš ovde?", "art": "poluostrvo", "layers": [
+     { "label": "Bosfor", "text": "Jedini morski put između Crnog i Sredozemnog mora. Ko drži grad, broji svaki brod." },
+     { "label": "Zlatni rog", "text": "Dubok zaliv, miran i kad na moru besni oluja. Savršena luka." },
+     { "label": "Mramorno more", "text": "Čuva grad sa juga. Sa tri strane voda, kao rov koji niko nije morao da kopa." },
+     { "label": "Kopno", "text": "Jedina slaba strana. Zato će ovde jednog dana stajati najčuveniji bedemi u Evropi." } ],
+    "places": ["bedemi"], "sources": ["w-constantinople", "w-golden-horn", "w-walls-of-constantinople"] },
+  { "title": "Kažnjen, pa obnovljen", "art": "razrusen", "text": "Godine 196. Vizantion bira pogrešnu stranu u rimskom građanskom ratu. Car Septimije Sever ga osvaja i razara. Onda shvata šta je uradio: takvo mesto ne sme da stoji prazno. Gradi ga ponovo, i to sa hipodromom.", "places": ["hipodrom"], "sources": ["w-constantinople", "w-hippodrome-of-constantinople"] },
+  { "title": "Grad jednog čoveka", "image": "konstantin-glava", "text": "Car Konstantin traži novu prestonicu. Posle šest godina gradnje, 11. maja 330, svečano je otvara. Zovu je Novi Rim. Ali ljudi je prozovu po njemu: Konstantinopolj, Konstantinov grad.", "people": ["konstantin"], "places": ["konstantinov-stub"], "sources": ["w-constantinople", "w-names-of-istanbul"] },
+  { "title": "Svako ga zove drugačije", "art": "imena-naroda", "text": "Vikinzi kažu Miklagard, veliki grad. Sloveni kažu Carigrad, carev grad. A oni koji u njemu žive često kažu samo: Grad. Kao da drugog i nema.", "sources": ["w-names-of-istanbul"] },
+  { "title": "Osvajač ne menja ime", "image": "mehmed-ii-belini", "fit": "contain", "text": "Kada Mehmed Drugi 1453. osvoji grad, ime ostaje. Na turskom zvuči malo drugačije: Kostantinije. Stoji na novcu i u pismima sultana skoro do kraja carstva.", "people": ["mehmed-ii"], "sources": ["w-names-of-istanbul"] },
+  { "kind": "guess", "title": "Odakle dolazi reč Istanbul?", "art": "koverta", "options": ["Od grčkih reči za „u Grad“", "Po sultanu Stambulu", "Od turske reči za most"], "answer": 0, "reveal": "Od grčkog „is tin poli“, u Grad. Oko tačnog oblika naučnici se još spore. Reč je mnogo starija od 1453. i dugo je bila samo svakodnevni naziv.", "sources": ["w-names-of-istanbul"] },
+  { "title": "Pišite Istanbul", "art": "tabla", "text": "Turska 1928. prelazi na latinicu. Od 1930. traži od sveta da njene gradove piše na turski način. Tako Konstantinopolj nestaje sa koverata i mapa. Ostaje İstanbul, sa tačkom i na velikom slovu.", "people": ["ataturk"], "sources": ["w-names-of-istanbul", "w-turkish-alphabet-reform"] },
+  { "title": "Grad koji i dalje raste", "image": "panorama-danas", "text": "Danas ovde živi više od petnaest miliona ljudi, na dva kontinenta. U srpskom su preživela oba imena. Kažemo Istanbul kada mislimo na današnji grad, a Carigrad kada mislimo na priču.", "places": ["galata-kula", "sulejmanija"], "sources": ["w-istanbul", "w-names-of-istanbul"] }
+ ]
+}

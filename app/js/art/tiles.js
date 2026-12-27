@@ -4,7 +4,7 @@ import { placeArt } from './places.js';
 
 const at = (inner, s = 1, y = 128) => G(inner, 100, y, s);
 export const EMBLEMS = {
-  imena: () => rep(3, (i) => { const x = 28 + i * 50; return arch(x, 128, 44, 84, ['p o', 't o', 'k o'][i]); }) + G(waves(0, 24, 3, 9).replace(/d="M(0|-13)/g, 'd="M0'), 34, 90) + G(P('M0-24V24M-15-7H15', 'ln wl s3'), 100, 98) + crescent(146, 98, 0.72, 'w o'),
+  imena: () => rep(3, (i) => { const x = 28 + i * 50; return arch(x, 128, 44, 84, ['p o', 't o', 'k o'][i]); }) + G(waves(0, 26, 3, 9).replace(/d="M(0|-13)/g, 'd="M0'), 37, 90) + G(P('M0-24V24M-15-7H15', 'ln wl s3'), 100, 98) + crescent(146, 98, 0.72, 'w o'),
   hagia: () => at(placeArt('hagia'), 1.05),
   hipodrom: () => at(placeArt('hipodrom'), 0.98),
   opsada: () => R(36, 60, 128, 30, 'w o') + crenels(36, 60, 128, 9, 8) + bricks(36, 90, 128, 30) + R(52, 34, 24, 56, 'w o') + crenels(50, 34, 28, 7, 4) + R(124, 34, 24, 56, 'w o') + crenels(122, 34, 28, 7, 4) + G(P('M-40-10L34-20V12L-40 8C-48 6-48-8-40-10Z', 'k o') + R(-24, -13, 7, 24, 't o') + R(8, -18, 7, 30, 't o') + C(-20, 16, 11, 'w o') + C(12, 16, 11, 'w o') + C(50, -4, 7, 'r o'), 92, 106),
@@ -32,7 +32,7 @@ export const tile = (emblem, label, kind = 'story') => {
 };
 // Epoch motifs for the time slider and the story covers
 export const EPOCH = {
-  vizantion: () => G(waves(0, 40, 3, 11).replace(/d="M(0|-13)/g, 'd="M0'), -26, -8),
+  vizantion: () => G(waves(0, 52, 3, 11).replace(/d="M(0|-13)/g, 'd="M0'), -26, -8),
   vizantija: () => rosette(0, 0, 27),
   osmansko: () => carnation(0, 26, 1, 0),
   lala: () => tulip(0, 30, 1),

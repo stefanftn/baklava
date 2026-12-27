@@ -2,6 +2,7 @@
 import { db, byId, progress, esc, rich } from '../store.js';
 import { scene } from '../art/scenes.js';
 import { coverArt, tile } from '../art/tiles.js';
+import { canShow } from '../sections.js';
 import { icon } from '../icons.js';
 import { figureHtml, creditHtml, chip, tagHtml, iconButton, reducedMotion } from '../ui.js';
 
@@ -22,8 +23,8 @@ const media = (s) => {
   return `<div class="media">${scene(s.art)}</div>`;
 };
 const links = (s) => {
-  const a = [...(s.people || []).map((id) => byId.people.get(id)).filter(Boolean).map((p) => chip(`#/osoba/${p.id}`, 'person', p.name)),
-    ...(s.places || []).map((id) => byId.places.get(id)).filter(Boolean).map((p) => chip(`#/mesto/${p.id}`, 'pin', p.name))];
+  const a = [...((canShow.person() && s.people) || []).map((id) => byId.people.get(id)).filter(Boolean).map((p) => chip(`#/osoba/${p.id}`, 'person', p.name)),
+    ...((canShow.place() && s.places) || []).map((id) => byId.places.get(id)).filter(Boolean).map((p) => chip(`#/mesto/${p.id}`, 'pin', p.name))];
   return a.length ? `<div class="chips">${a.join('')}</div>` : '';
 };
 const body = (s) => {

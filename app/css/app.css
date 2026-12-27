@@ -45,6 +45,8 @@ main:focus, h2:focus { outline: none; }
 .ln.dash { stroke-dasharray: 2 9; }
 .yes { font-family: 'Yeseva One', serif; } .sans { font-family: 'Alegreya Sans', sans-serif; font-weight: 700; }
 .section .o, .section .ln { stroke: #0f3478; } .section .ln.wl { stroke: #fbfdfc; } .section .ln.s3, .section .ln.stem { stroke: #fbfdfc; }
+text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-spacing: .08em; }
+.ln.wallline { stroke: #c8321f; } .ln.cut { stroke: #12356f; stroke-width: 5; } .ln.snake { stroke-width: 9; }
 /* unglazed tile: only the painter's outline */
 .tile .k, .tile .t, .tile .r, .tile .p, .tile .w, .tile .m, .tile .l { transition: fill .7s ease; }
 .sketch .tile :is(.k, .t, .r, .p, .w, .m, .l):not(text) { fill: #fbfdfc; }

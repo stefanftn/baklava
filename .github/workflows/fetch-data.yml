@@ -4,7 +4,7 @@ name: Fetch data
 # to the branch that asked for it. Runs only when a request file changes, never on main.
 #  - research/articles.json   -> research/wiki/*.txt (plain text for fact checking)
 #  - research/searches.json   -> research/commons/*.json and contact sheets for choosing images
-#  - data/image-requests.json -> img/*.webp and data/images.json (author, licence)
+#  - data/image-requests/*  -> img/*.webp and data/images/*.json (author, licence)
 #  - research/osm.json        -> research/osm/*.json (coastline)
 on:
   push:
@@ -13,7 +13,7 @@ on:
       - research/articles.json
       - research/searches.json
       - research/osm.json
-      - data/image-requests.json
+      - data/image-requests/**
   workflow_dispatch:
 
 permissions:
