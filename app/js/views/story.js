@@ -58,9 +58,15 @@ function draw(dir = 0) {
 }
 function wire(s, stage) {
   if (s.kind === 'compare') {
-    const box = stage.querySelector('.compare'), r = box.querySelector('input');
+    const box = stage.querySelector('.media.compare'), r = box.querySelector('input'); // the slide itself is also called compare
     const set = () => box.style.setProperty('--cut', `${r.value}%`);
-    r.addEventListener('input', set); set();
+    r.addEventListener('input', set); set(); // the range is there for the keyboard and screen readers
+    // fingers and the mouse may take the line anywhere on the picture: Safari would move the range only by its tiny thumb
+    const move = (e) => { const b = box.getBoundingClientRect(); r.value = Math.min(100, Math.max(0, ((e.clientX - b.left) / b.width) * 100)); set(); };
+    let held = false;
+    box.addEventListener('pointerdown', (e) => { if (e.button || e.target.closest('.cap')) return; held = true; box.classList.add('used'); box.setPointerCapture(e.pointerId); move(e); });
+    box.addEventListener('pointermove', (e) => { if (held) move(e); });
+    for (const end of ['pointerup', 'pointercancel']) box.addEventListener(end, () => { held = false; });
   }
   if (s.kind === 'layers') {
     const art = stage.querySelector('.layers');
@@ -102,7 +108,7 @@ export function render(el, [id, n]) {
   root.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => go(Number(b.dataset.go))));
   const stage = root.querySelector('.stage');
   let x0 = null, y0 = 0;
-  stage.addEventListener('pointerdown', (e) => { x0 = e.target.closest('input') ? null : e.clientX; y0 = e.clientY; });
+  stage.addEventListener('pointerdown', (e) => { x0 = e.target.closest('.media.compare') ? null : e.clientX; y0 = e.clientY; });
   stage.addEventListener('pointerup', (e) => {
     if (x0 === null) return;
     const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
@@ -113,6 +119,7 @@ export function render(el, [id, n]) {
     if (card) { turn(card); return; } // these pictures turn over; the arrows and a swipe change the slide
     if (!m.closest('[data-still]')) { const r = m.getBoundingClientRect(); go(e.clientX - r.left < r.width / 3 ? -1 : 1); }
   });
+  stage.addEventListener('dragstart', (e) => e.preventDefault()); // a mouse moves the line or the slide, never the picture file
   stage.addEventListener('pointercancel', () => { x0 = null; });
   onKey ||= (e) => {
     if (e.target.matches?.('input')) return;

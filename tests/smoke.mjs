@@ -142,6 +142,25 @@ async function player(site, size) {
     await page.mouse.move(x + 100, y); await page.mouse.down(); await page.mouse.move(x - 100, y, { steps: 5 }); await page.mouse.up(); await at(2, 'drag');
     await page.mouse.click(x - box.width * 0.4, y); await at(1, 'click on the left');
   }
+  // before and after: the line follows the finger, also far from the middle of the picture, and the slide stays
+  for (const p of content.presentations) for (const [i, s] of p.slides.entries()) if (s.kind === 'compare') {
+    const hash = `#/prica/${p.id}/${i + 1}`;
+    await page.goto(`${site.url}${hash}`); await page.locator('.media.compare').waitFor();
+    await page.waitForTimeout(350);
+    const b = await page.locator('.media.compare').boundingBox(), y = b.y + b.height * 0.2;
+    const line = async () => ((await page.evaluate(() => document.querySelector('.cmp-line').getBoundingClientRect().left)) - b.x) / b.width;
+    const cut = () => page.evaluate(() => getComputedStyle(document.querySelector('.cmp-b')).clipPath);
+    const start = await cut();
+    for (const to of [0.85, 0.2]) {
+      const x = [0.5, 0.6, 0.7, 1].map((k) => b.x + b.width * (0.5 + (to - 0.5) * k));
+      if (size.touch) {
+        const cdp = await context.newCDPSession(page), send = (type, at) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: at === undefined ? [] : [{ x: at, y }] });
+        await send('touchStart', x[0]); for (const at of x.slice(1)) await send('touchMove', at); await send('touchEnd');
+      } else { await page.mouse.move(x[0], y); await page.mouse.down(); for (const at of x.slice(1)) await page.mouse.move(at, y); await page.mouse.up(); }
+      check(Math.abs(await line() - to) < 0.02 && await cut() !== start, `player ${size.name}: ${hash}: the line does not follow, at ${(await line()).toFixed(2)} instead of ${to}`);
+    }
+    check(await page.evaluate((h) => location.hash === h, hash), `player ${size.name}: ${hash}: moving the line changes the slide`);
+  }
   // a drawing with the real picture on its back: turn, enlarge, zoom, close, turn back, swipe on
   const two = content.presentations.flatMap((p) => p.slides.map((s, i) => ({ s, hash: `#/prica/${p.id}/${i + 1}` }))).find(({ s }) => s.image && s.art);
   if (check(two, 'player: no slide has both a drawing and a picture')) {
@@ -240,6 +259,9 @@ function publish(dir, version) {
 const cacheOf = (page, scope) => page.evaluate(async (s) => (await (await caches.open(`baklava:${s}`)).keys()).map((r) => r.url).sort(), scope);
 const waitText = (page, text, what, timeout = 60000) => page.waitForFunction((t) => document.querySelector('.offline-line')?.textContent.includes(t), text, { timeout }).then(() => true, async () => { fail(`offline: ${what}: "${await page.locator('.offline-line').textContent().catch(() => 'no line')}"`); return false; });
 
+// The good news comes as a short note. What stays is a mark on the page, and an empty line on the home screen.
+const waitReady = (page, what) => page.waitForSelector('html[data-offline=ready]', { state: 'attached', timeout: 60000 }).then(() => true, async () => { fail(`offline: ${what}: "${await page.locator('.offline-line').textContent().catch(() => 'no line')}"`); return false; });
+
 async function offline() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'baklava-'));
   fs.cpSync(siteDir, dir, { recursive: true });
@@ -272,7 +294,10 @@ async function offline() {
     check(keys.length === files.length - 2 && !keys.some((k) => /proba-[12]\./.test(k)), `offline: expected ${files.length - 2} files after the interruption, found ${keys.length}`);
     rules.clear(); requests.length = 0;
     await page.click('[data-retry]');
-    if (!await waitText(page, READY, 'the download does not finish')) return;
+    if (!await waitReady(page, 'the download does not finish')) return;
+    check(await page.locator('.ready-note').textContent({ timeout: 2000 }).catch(() => '') === READY, 'offline: no note when everything is here');
+    check(!(await page.locator('.offline-line').textContent()), 'offline: the line stays on the home screen');
+    check(await page.waitForFunction(() => !document.querySelector('.ready-note'), null, { timeout: 6000 }).then(() => true, () => false), 'offline: the note does not go away');
     check(requests.filter((r) => !r.endsWith('sw.js')).every((r) => /proba-[12]\./.test(r)), `offline: resuming fetched again ${requests.filter((r) => !/proba-[12]\./.test(r))}`);
     check((await cacheOf(page, scope)).length === files.length, 'offline: "ready" without all files');
 
@@ -280,7 +305,7 @@ async function offline() {
     keys = await cacheOf(page, scope);
     const second = await context.newPage();
     await second.goto(`${site.url}preview/proba/`); await loaded(second);
-    await waitText(second, READY, 'the preview does not get ready');
+    await waitReady(second, 'the preview does not get ready');
     check(JSON.stringify(await cacheOf(page, scope)) === JSON.stringify(keys), 'offline: the preview changed the production cache');
     const theirs = await cacheOf(second, `${scope}preview/proba/`);
     check(theirs.length === files.length && theirs.every((k) => k.includes('/preview/proba/')), 'offline: the preview cache is not its own');
@@ -294,7 +319,7 @@ async function offline() {
     check(keys.some((k) => k.endsWith(`proba-0.webp?h=${hashOf(IMG(0, 'v1'))}`)), 'offline: the old picture is gone before the new one arrived');
     rules.clear();
     await page.click('[data-retry]');
-    await waitText(page, READY, 'the new version does not get ready');
+    await waitReady(page, 'the new version does not get ready');
     keys = await cacheOf(page, scope);
     check(keys.length === files.length && keys.some((k) => k.endsWith(`proba-0.webp?h=${hashOf(IMG(0, 'v2'))}`)), 'offline: the new version left the cache in a wrong state');
     check(requests.every((r) => /sw\.js$|proba-0\.webp$/.test(r)), `offline: the update fetched more than what changed: ${[...new Set(requests)].slice(0, 5)}`);
@@ -306,7 +331,8 @@ async function offline() {
     site.server.close(); site.server.closeAllConnections();
     page.expectErrors = false;
     await page.reload(); await loaded(page);
-    await waitText(page, READY, 'not ready after a reload without network');
+    await waitReady(page, 'not ready after a reload without network');
+    check(!(await page.locator('.ready-note').count()) && !(await page.locator('.offline-line').textContent()), 'offline: the note comes again at the next visit');
     for (const s of ['', ...await sectionsOf(page), ...content.presentations.map((p) => `prica/${p.id}/2`)]) {
       await go(page, s);
       check(await page.evaluate(() => document.body.dataset.view) === (s.split('/')[0] || 'home'), `offline: #/${s} does not open`);

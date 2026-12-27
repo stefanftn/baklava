@@ -93,3 +93,7 @@ Krem podlogu sa serifom i terakotom, crnu podlogu, zaobljene kartice sa senkom, 
 - Okreće se dodirom bilo gde na slici, dugmetom, strelicom gore ili dole i tasterom Enter. Slajdovi se i dalje listaju prevlačenjem i strelicama.
 - Dugme u gornjem desnom uglu otvara sliku preko celog ekrana; dodir je uvećava, Escape ili X zatvara.
 - Uz `prefers-reduced-motion` nema odškrinjavanja, a kartica se okrene odmah.
+
+## Pre i posle
+- Linija prati prst ili miša bilo gde na slici, ne samo na crvenoj ručki. Po dolasku se ručka jednom blago pomeri levo i desno.
+- Na tim slajdovima prevlačenje pomera liniju, a slajd se menja strelicama.

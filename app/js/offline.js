@@ -3,10 +3,14 @@ import { icon } from './icons.js';
 
 const state = { supported: 'serviceWorker' in navigator, ready: false, running: false, done: 0, total: 0, failed: 0, full: false };
 const listeners = new Set();
+// The version that is already complete on this device, so that good news is told once and not at every visit
+const KEY = `baklava:ready:${new URL('.', location.href).pathname}`;
+const known = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+let heard = false; // the worker has reported something that is not finished
 export const offlineState = () => state;
 export const onOffline = (fn) => { listeners.add(fn); fn(state); return () => listeners.delete(fn); };
 
-let shown = '';
+let note, shown = '';
 const update = (change) => {
   Object.assign(state, change);
   const now = offlineHtml(state);
@@ -14,6 +18,14 @@ const update = (change) => {
   shown = now;
   listeners.forEach((fn) => fn(state));
 };
+function celebrate(version) {
+  document.documentElement.dataset.offline = 'ready';
+  if (known() === version) return;
+  try { localStorage.setItem(KEY, version); } catch { /* private window: the note simply comes again */ }
+  note.innerHTML = `<div class="ready-note">${offlineHtml(state)}</div>`;
+  setTimeout(() => note.firstElementChild?.classList.add('leaving'), 3400);
+  setTimeout(() => { note.textContent = ''; }, 3800);
+}
 
 let reg = null, quiet, retry;
 // The browser may stop a worker in the middle of a long download. If it goes silent, start it again: it continues where it stopped.
@@ -59,18 +71,25 @@ export async function startOffline() {
   navigator.serviceWorker.addEventListener('message', (e) => {
     const m = e.data;
     if (m?.type !== 'offline-status' || (reg && m.scope !== reg.scope)) return;
+    heard ||= !m.ready;
+    if (!m.ready) delete document.documentElement.dataset.offline;
     update({ ready: m.ready, running: m.running, done: m.done, total: m.total, failed: m.failed, full: m.full });
     clearTimeout(quiet);
     if (m.running) listen();
     else if (!m.ready && !m.full) failed();
-    if (m.ready) keep();
+    if (m.ready) { keep(); celebrate(m.version); }
   });
   // a new version took over: check again, only changed files are missing
   navigator.serviceWorker.addEventListener('controllerchange', ask);
   addEventListener('online', () => { if (!state.ready) download(); });
+  note = document.createElement('div');
+  note.setAttribute('role', 'status');
+  document.body.append(note);
   state.running = true;
   await connect();
 }
+// The home screen says something only while there is something to wait for or to do
+export const offlineLine = (s) => (s.ready || (!heard && !s.failed && known()) ? '' : offlineHtml(s));
 export function offlineHtml(s) {
   if (!s.supported) return '';
   if (s.ready) return `${icon('check')}<span>Spremno za rad bez interneta</span>`;

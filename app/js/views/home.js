@@ -1,7 +1,7 @@
 import { db, progress, esc } from '../store.js';
 import { tile, filler } from '../art/tiles.js';
 import { SECTIONS } from '../sections.js';
-import { onOffline, offlineHtml, download } from '../offline.js';
+import { onOffline, offlineLine, download } from '../offline.js';
 
 let off;
 
@@ -25,6 +25,6 @@ export function render(root) {
   </div>`;
   const line = root.querySelector('.offline-line');
   off?.();
-  off = onOffline((s) => { line.innerHTML = offlineHtml(s); line.querySelector('[data-retry]')?.addEventListener('click', download); });
+  off = onOffline((s) => { line.innerHTML = offlineLine(s); line.querySelector('[data-retry]')?.addEventListener('click', download); });
 }
 export function leave() { off?.(); off = null; }
