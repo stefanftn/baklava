@@ -8,7 +8,7 @@ export const figureHtml = (id, { cls = '', eager = false } = {}) => {
   return `<figure class="photo ${cls}"><img src="img/${id}.webp" width="${m.w}" height="${m.h}" alt="${esc(m.alt || '')}"${eager ? '' : ' loading="lazy"'} decoding="async"><figcaption>${creditHtml(id)}</figcaption></figure>`;
 };
 // Commons author fields carry notes that are not part of the name
-const author = (a) => a.replace(/^Photograph:\s*/, '').replace(/\s*\(photographer\)/i, '').replace(/ from [^,]+(, [^,]+)*$/, '');
+const author = (a) => (/^(unknown|anonymous)/i.test(a) ? 'nepoznat autor' : a).replace(/^Photograph:\s*/, '').replace(/\s*\(photographer\)/i, '').replace(/ from [^,]+(, [^,]+)*$/, '');
 const licence = (l) => ({ 'Public domain': 'javno vlasništvo', 'No restrictions': 'bez ograničenja' }[l] || l);
 export const creditHtml = (id) => { const m = db.images[id]; return m ? `${m.caption ? `${esc(m.caption)} ` : ''}<span class="credit">Slika: ${esc(author(m.author))}, ${esc(licence(m.license))}</span>` : ''; };
 export const chip = (href, ico, label, cls = '') => `<a class="chip ${cls}" href="${href}">${icon(ico)}<span>${esc(label)}</span></a>`;
