@@ -78,5 +78,5 @@
   .qz-side { min-width: calc(var(--slot) * 5 + var(--pad) * 2 + 6px); }
 }
 @media (min-width: 900px) { .qz { --slot: 60px; } .qz-end.one .qz-panel, .qz-end.two .qz-panel { --slot: 84px; } .qz-options { gap: .7rem; } .qz-options button { min-height: 68px; } .two .qz-panels { gap: 2.5rem; } }
-@media (min-width: 1700px) and (min-height: 900px) { .qz { --slot: 92px; } .qz-end.one .qz-panel, .qz-end.two .qz-panel { --slot: 124px; } .qz-options { max-width: 60rem; } .qz-options button { min-height: 104px; } .qz-turn { min-height: 110px; } .qz-pick span { min-height: 80px; min-width: 88px; } }
+@media (min-width: 1700px) and (min-height: 900px) { .qz { --slot: 82px; } .qz-end.one .qz-panel, .qz-end.two .qz-panel { --slot: 124px; } .qz-options { max-width: 60rem; } .qz-options button { min-height: 104px; } .qz-turn { min-height: 110px; } .qz-pick span { min-height: 80px; min-width: 88px; } }
 @media (min-width: 640px) and (max-height: 520px) { .qz { --slot: 30px; } .qz-turn { min-height: 48px; } .qz-options button { min-height: 48px; } }
