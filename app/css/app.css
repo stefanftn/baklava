@@ -218,3 +218,4 @@ body[data-view=prica] #view { padding: 0; }
 .photo { position: relative; }
 .person .hero .flip { height: min(58dvh, 520px); flex: 1; } .person .hero .hero-art { height: 100%; } .hero .flip-front { background: var(--cobalt); }
 @media (min-width: 640px) { .person .hero .flip { height: 100%; } .hero .flip-front { align-items: flex-end; } .hero .flip-front > .hero-art { height: min(100%, 82vh); } }
+.hero .flip-back .photo img { object-position: 50% 6%; }
