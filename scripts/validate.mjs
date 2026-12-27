@@ -36,7 +36,8 @@ const image = (w, id) => {
   if (!m.author) err(w, `image "${id}" has no author`);
   if (!m.license) err(w, `image "${id}" has no licence`);
 };
-const picture = (w, o) => { if (o.image) image(w, o.image); else if (!o.art) err(w, 'no picture'); else if (!SCENES[o.art]) err(w, `unknown drawing "${o.art}"`); };
+// a photograph is always the back side of one of our drawings
+const picture = (w, o, both = false) => { if (o.image) image(w, o.image); if (!o.art) { if (!o.image || both) err(w, 'no drawing'); } else if (!SCENES[o.art]) err(w, `unknown drawing "${o.art}"`); };
 
 for (const p of c.places) {
   const w = `place ${p.id}`;
@@ -71,7 +72,7 @@ for (const s of c.presentations) {
     if (!x.title) err(v, 'no title');
     sourced(v, x); known(v, x.places, places, 'place'); known(v, x.people, people, 'person');
     const kind = x.kind || 'plain';
-    if (kind === 'compare') { picture(v, x.before); picture(v, x.after); } else if (kind !== 'cover') picture(v, x);
+    if (kind === 'compare') { picture(v, x.before); picture(v, x.after); } else if (kind !== 'cover') picture(v, x, true);
     const sets = kind === 'layers' ? x.layers.map((l) => [x.title, x.text, l.text]) : [[x.title, x.text, x.options, x.reveal]];
     for (const t of sets) if (words(...t) > 60) err(v, `${words(...t)} words, at most 60`);
     if (kind === 'guess' && !(x.options?.[x.answer] && x.reveal)) err(v, 'guess without answer or reveal');
@@ -91,7 +92,7 @@ for (const [t, list] of [['person', c.people], ['place', c.places], ['story', c.
   if (!['legenda', 'nepotvrdjeno'].includes(x.kind)) err(w, 'kind must be "legenda" or "nepotvrdjeno"');
   if (!x.title || !x.text) err(w, 'no title or text'); else if (words(x.text) > 60) err(w, 'more than 60 words');
 }
-for (const e of c.serbia.timeline) { const w = `serbia ${e.id || e.year}`; year(w, e.year); sourced(w, e); known(w, e.people, people, 'person'); known(w, e.places, places, 'place'); if (e.story) known(w, [e.story], stories, 'presentation'); if (e.image || e.art) picture(w, e); if (words(e.text) > 80) err(w, `text has ${words(e.text)} words`); }
+for (const e of c.serbia.timeline) { const w = `serbia ${e.id || e.year}`; year(w, e.year); sourced(w, e); known(w, e.people, people, 'person'); known(w, e.places, places, 'place'); if (e.story) known(w, [e.story], stories, 'presentation'); if (e.image || e.art) picture(w, e, true); if (words(e.text) > 80) err(w, `text has ${words(e.text)} words`); }
 for (const x of c.serbia.words) sourced(`word ${x.word}`, x);
 for (const r of c.rulers.rulers) { year(`ruler ${r.name}`, r.from); year(`ruler ${r.name}`, r.to); if (r.person) known(`ruler ${r.name}`, [r.person], people, 'person'); }
 c.quiz.forEach((q, i) => {

@@ -4,7 +4,8 @@ import { canShow } from '../sections.js';
 import { icon } from '../icons.js';
 import { tile } from '../art/tiles.js';
 import { P, R, G, saz, rosette } from '../art/svg.js';
-import { tagHtml, talesHtml, figureHtml } from '../ui.js';
+import { tagHtml, talesHtml } from '../ui.js';
+import { flipHtml } from '../flip.js';
 import { bust, bustArt } from '../art/bust.js';
 import { shortName, reignText, lifeText, isWoman, tied } from './people-text.js';
 
@@ -43,7 +44,7 @@ export function renderCard(root, id, { back, focus }) {
   const life = lifeText(p);
   const placeRow = ({ place, type }) => { const t = `${icon('pin')}<span><strong>${esc(place.name)}</strong><span>${esc(type)}</span></span>`; return canShow.place() ? `<a class="row" href="#/mesto/${place.id}">${t}</a>` : `<span class="row">${t}</span>`; };
   root.innerHTML = `<article class="person">
-    <div class="hero"><button type="button" class="ib back" aria-label="Nazad" title="Nazad">${icon('prev')}</button>${cover(p.look)}</div>
+    <div class="hero"><button type="button" class="ib back" aria-label="Nazad" title="Nazad">${icon('prev')}</button>${p.image ? flipHtml(cover(p.look), p.image) : cover(p.look)}</div>
     <div class="bio">
       <h1 tabindex="-1">${tied(esc(p.name))}</h1>
       ${p.native && p.native !== p.name ? `<p class="native">${esc(p.native)}</p>` : ''}
@@ -51,7 +52,7 @@ export function renderCard(root, id, { back, focus }) {
       <dl>${p.reign ? `<div><dt>Vladavina</dt><dd>${reignText(p)}</dd></div>` : ''}${life ? `<div><dt>Život</dt><dd>${esc(life)}</dd></div>` : ''}</dl>
       ${tagHtml(p.tag)}
       <p class="tale">${rich(p.text)}</p>
-      ${p.image ? figureHtml(p.image) : ''}${talesHtml(p.tales)}
+      ${talesHtml(p.tales)}
       ${inTree || (places.length && canShow.place()) ? `<div class="actions">${inTree ? `<a class="btn" href="#/loza/${id}">${icon('crown')}<span>Pokaži u lozi</span></a>` : ''}${places.length && canShow.place() ? `<a class="btn quiet" href="#/mapa-osoba/${id}">${icon('map')}<span>Pokaži na mapi</span></a>` : ''}</div>` : ''}
       ${kin.length ? `<section><h2>Porodica</h2><div class="kins">${kin.join('')}</div></section>` : ''}
       ${near.length ? `<section><h2>Ukršteni putevi</h2><div class="kins">${near.map((o) => link({ name: shortName(o), p: o })).join('')}</div></section>` : ''}

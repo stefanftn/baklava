@@ -24,6 +24,9 @@ const I = {
   team: '<path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-8 12-8 12 0M16 14c4 0 6 2 6 6"/>',
   cup: '<path d="M7 4h10v6a5 5 0 0 1-10 0zM7 6H4c0 4 1 5 3 5M17 6h3c0 4-1 5-3 5M12 15v5M8 20h8"/>',
   swap: '<path d="M12 3v18M8 8l-4 4 4 4M16 8l4 4-4 4"/>',
+  photo: '<path d="M3 5h18v14H3zM3 17l6-6 5 5 3-3 4 4M15 8h2v2h-2z"/>',
+  sketch: '<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4M4 20l5-1"/>',
+  bigger: '<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>',
   heart: '<path d="M12 20C4 14 3 11 3 8a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1c0 3-1 6-9 12z"/>',
 };
 export const icon = (name) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${I[name] || ''}</svg>`;

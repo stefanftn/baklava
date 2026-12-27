@@ -5,7 +5,7 @@ import { icon } from './icons.js';
 export const figureHtml = (id, { cls = '', eager = false } = {}) => {
   const m = db.images[id];
   if (!m) return '';
-  return `<figure class="photo ${cls}"><img src="img/${id}.webp" width="${m.w}" height="${m.h}" alt="${esc(m.alt || '')}"${eager ? '' : ' loading="lazy"'} decoding="async"><figcaption>${creditHtml(id)}</figcaption></figure>`;
+  return `<figure class="photo ${cls}"><img src="img/${id}.webp" width="${m.w}" height="${m.h}" alt="${esc(m.alt || '')}"${eager ? '' : ' loading="lazy"'} decoding="async"><button type="button" class="ib big-open" data-big="${id}" aria-label="Uvećaj sliku" title="Uvećaj sliku">${icon('bigger')}</button><figcaption>${creditHtml(id)}</figcaption></figure>`;
 };
 // Commons author fields carry notes that are not part of the name
 const author = (a) => {
