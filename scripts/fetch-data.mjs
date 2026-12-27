@@ -46,6 +46,16 @@ for (const a of read('research/articles.json', [])) {
   } catch (e) { warn(`${a}: ${e.message}`); }
 }
 
+// 1b. Raw wikitext, for the tables that plain text leaves out
+for (const t of read('research/raw.json', [])) {
+  const f = `research/raw/${slug(t)}.wiki`;
+  if (fs.existsSync(f)) continue;
+  try {
+    const j = await api('en.wikipedia.org', { action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', redirects: '1', titles: t });
+    write(f, j.query.pages[0].revisions[0].slots.main.content);
+  } catch (e) { warn(`raw ${t}: ${e.message}`); }
+}
+
 const FREE = /^(cc0|cc[ -]by|public domain|pd|no restrictions|attribution|fal|gfdl)/i;
 const info = (p) => {
   const i = p.imageinfo?.[0]; const m = i?.extmetadata || {};
