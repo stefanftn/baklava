@@ -18,7 +18,16 @@ async function get(url, opt = {}) {
     } catch (e) { if (e.final || i >= 5) throw e; await sleep(3000 * (i + 1)); }
   }
 }
-const api = async (host, params) => (await get(`https://${host}/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`)).json();
+const api = async (host, params) => {
+  const url = `https://${host}/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`;
+  for (let i = 0; ; i++) {
+    const j = await (await get(url)).json();
+    // the API reports throttling as 200 with an error object
+    if (!j.error) return j;
+    if (i >= 6) throw new Error(`${j.error.code}: ${j.error.info}`);
+    await sleep(5000 * (i + 1));
+  }
+};
 const strip = (h = '') => h.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;|&#160;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').toLowerCase();
 const warn = (m) => console.log(`::warning::${m}`);
@@ -57,7 +66,8 @@ for (const s of read('research/searches.json', [])) {
       delete x.thumb; await sleep(150);
     }
     if (tiles.length) { fs.mkdirSync('research/commons', { recursive: true }); execFileSync('montage', [...tiles, '-tile', '6x', '-geometry', '230x190+4+4', '-pointsize', '16', '-quality', '70', `research/commons/${s.id}.jpg`]); }
-    write(f, JSON.stringify(list, null, 1));
+    if (list.length) write(f, JSON.stringify(list, null, 1)); else warn(`${s.id}: nothing usable, ${j.query?.pages?.length ?? 0} raw results`);
+    await sleep(1200);
   } catch (e) { warn(`${s.id}: ${e.message}`); }
 }
 
