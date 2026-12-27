@@ -16,4 +16,4 @@
 ## Otvoreno
 - **Turske reči** u celini o Srbiji: izvor potvrđuje da su pozajmljene, ali turski oblici i objašnjenja nisu poređeni sa rečnikom.
 - **Pravi telefon i Safari:** rad bez interneta je proveren samo u Chromium-u.
-- **Slike:** neke teme imaju samo jednu fotografiju, a na ostalim slajdovima su naši crteži. Nove slike se dodaju u `data/image-requests/<tema>.json`; predlozi sa Commons-a su na grani `data/research`.
+- **Slike:** neki slajdovi, mesta i ličnosti nemaju slobodnu fotografiju, pa tu stoje naši crteži.

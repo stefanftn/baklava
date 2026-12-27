@@ -28,7 +28,7 @@
  {"id": "lik-mihrimah", "file": "İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg", "alt": "Žena sa visokom šiljatom kapom i velom", "caption": "Mihrimah, zamišljena po evropskim slikama.", "width": 760, "q": 66},
  {"id": "lik-kosem", "file": "A portrait of Kösem Sultan.jpg", "alt": "Žena sa bisernim ukrasom, u tamnoj haljini", "caption": "Portret za koji se smatra da prikazuje Kosem.", "width": 760, "q": 66},
  {"id": "lik-konstantin-xi", "file": "Konstantinos XI Palaiologos fresco (edit).jpg", "alt": "Freska cara sa krunom i oreolom", "caption": "Konstantin XI, freska u manastiru Taksijarha, Grčka.", "width": 760, "q": 66},
- {"id": "lik-sinan", "file": "Edirne Mimar Sinan statue in 2009 6506.jpg", "alt": "Spomenik starca sa turbanom koji sedi i crta", "caption": "Sinanov spomenik u Jedrenu.", "width": 760, "q": 66},
+ {"id": "lik-sinan", "file": "Edirne Mimar Sinan statue in 2009 6506.jpg", "alt": "Spomenik starca sa turbanom koji sedi i crta", "caption": "Sinanov spomenik u Jedrenu.", "width": 760, "q": 66, "crop": [0.1, 0.25, 0.8, 0.7]},
  {"id": "lik-hezarfen", "file": "Hezârfen - Adem Başpınar.jpg", "alt": "Čovek sa krilima poleće sa kule", "caption": "Hezarfen, kako ga danas zamišlja jedan umetnik.", "width": 760, "q": 66},
  {"id": "lik-ataturk", "file": "Ghazi Moustapha Kemal Pasha LCCN2014716853.jpg", "alt": "Čovek u odelu, sa crnom krznenom kapom", "caption": "Mustafa Kemal, fotografija.", "width": 760, "q": 66},
  {"id": "lik-sokolovic", "file": "Sokollu Mehmed Pasha (portrait) exploring the surroundings of Szigetvár. Nüzhet, fol. 22a.jpg", "alt": "Minijatura velikog vezira sa belim turbanom", "caption": "Mehmed-paša kod Sigeta. Minijatura iz 1569.", "width": 760, "q": 66}

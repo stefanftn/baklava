@@ -37,6 +37,7 @@ Izvozi `{ 'id-scene': () => svgString }`, polje 400 x 400 (nebo je već obojeno;
 - Id scene mora biti jedinstven na celom sajtu; počni ga temom.
 
 ## Slike: `data/image-requests/<id>.json`
+Slika se dodaje i na karticu mesta ili ličnosti: polje `"image"` u `places.json` ili `people.json`. Portrete naslikane mnogo kasnije u potpisu označi kao zamišljene.
 `[{ "id": "kratko-ime", "file": "Tačno ime sa Commons-a.jpg", "alt": "opis za čitač", "caption": "Šta je na slici.", "crop": [x, y, w, h], "width": 1280, "q": 68 }]`; `crop` (delovi od 0 do 1), `width` i `q` su opcioni. Biramo sa listova na grani `data/research` (`research/commons/*.jpg` je pregled sa rednim brojevima, `.json` podaci istim redom). Akcija `Fetch data` preuzima slike i upisuje autora i licencu. Bez portreta živih privatnih osoba i bez fotografija na kojima su prepoznatljivi prolaznici u prvom planu.
 
 ## Kviz: `data/quiz/<id>.json`
