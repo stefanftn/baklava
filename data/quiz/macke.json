@@ -1,0 +1,10 @@
+[
+ { "q": "Koliko mačaka, po procenama, živi na ulicama Istanbula?", "options": ["Nekoliko stotina", "Oko pet hiljada", "Više od sto hiljada"], "answer": 2, "why": "Procene idu od sto hiljada do preko milion.", "slide": 2, "level": 1, "sources": ["w-feral-cats-in-istanbul"] },
+ { "q": "Zašto su mačke bile korisne na brodovima?", "options": ["Lovile su miševe i pacove", "Grejale su mornare noću", "Najavljivale su oluju"], "answer": 0, "why": "Trgovci su ih vozili da čuvaju robu od glodara.", "slide": 3, "level": 1, "sources": ["w-feral-cats-in-istanbul"] },
+ { "q": "Šta je radio mančadži?", "options": ["Lovio ribu", "Hranio mačke", "Gradio krovove"], "answer": 1, "why": "Mančadži je u osmanskom gradu živeo od toga što hrani ulične mačke.", "slide": 4, "level": 2, "sources": ["w-feral-cats-in-istanbul"] },
+ { "q": "Kako rade automati za mačke?", "options": ["Mačka pritisne dugme", "Ubaciš novčić, ispadne hrana", "Uključe se sami u podne"], "answer": 1, "why": "Prolaznik ubaci novčić, a hrana ispadne u činiju.", "slide": 7, "level": 1, "sources": ["w-feral-cats-in-istanbul"] },
+ { "q": "Šta znači turska reč kedi?", "options": ["Mačka", "Krov", "Prijatelj"], "answer": 0, "why": "Kedi znači mačka, a tako se zove i film iz 2016.", "slide": 9, "level": 1, "sources": ["w-kedi-2016-film"] },
+ { "q": "Gde je živela mačka Gli?", "options": ["U Topkapi palati", "U Kapali čaršiji", "U Aja Sofiji"], "answer": 2, "why": "Gli je tu rođena 2004. i tu je odrasla.", "slide": 10, "level": 1, "sources": ["w-gli"] },
+ { "q": "Koliko ljudi je tražilo spomenik za Tombilija?", "options": ["Oko 1.700", "Oko 17.000", "Oko 170.000"], "answer": 1, "why": "Peticiju je potpisalo 17.000 ljudi i opština je pristala.", "slide": 11, "level": 2, "sources": ["w-tombili"] },
+ { "q": "Šta se desilo sa Tombilijevim spomenikom?", "options": ["Ukraden je, pa vraćen", "Preseljen je u muzej", "Pretopljen je u zvono"], "answer": 0, "why": "Nestao je noću 7. novembra 2016, a 10. novembra je bio opet na mestu.", "slide": 12, "level": 1, "sources": ["w-tr-tombili"] }
+]

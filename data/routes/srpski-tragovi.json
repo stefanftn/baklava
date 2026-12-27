@@ -1,0 +1,55 @@
+{
+  "id": "srpski-tragovi",
+  "order": 2,
+  "title": "Srpski tragovi",
+  "intro": "Dečak sa Drine, tužna kraljica i kapija koja se zove po Beogradu.",
+  "stops": [
+    {
+      "place": "sokolovica-dzamija",
+      "why": "Dečak odveden iz sela kod Višegrada postao je drugi čovek carstva. Ovo je njegova zadužbina.",
+      "presentation": "sinan"
+    },
+    {
+      "place": "pantokrator",
+      "why": "Mlada kraljica Simonida je ovde sahranila majku i nije htela kući.",
+      "note_before": "Preko brda, ispod starog akvadukta.",
+      "via": [
+        [
+          28.9572,
+          41.0137
+        ],
+        [
+          28.9556,
+          41.016
+        ]
+      ]
+    },
+    {
+      "place": "beogradska-kapija",
+      "why": "Pet vekova kasnije, na kapiji i dalje piše Beograd.",
+      "note_before": "Sve do kopnenih bedema, gde se grad nekada završavao."
+    },
+    {
+      "place": "bedemi",
+      "why": "Srbin ih je popravljao, a Srbi su ih i opsedali.",
+      "note_before": "Uz zid, ka severu.",
+      "presentation": "pad-1453"
+    },
+    {
+      "place": "ejup",
+      "why": "Mehmed-paša Sokolović počiva ovde, u mauzoleju koji mu je sazidao Sinan.",
+      "note_before": "Tamo gde se Zlatni rog sužava."
+    },
+    {
+      "place": "beogradska-suma",
+      "why": "Na kraju šuma. Beograđani su ovde imali svoje selo, a ime im je ostalo na mapi.",
+      "note_before": "Daleko na sever, van starog grada.",
+      "via": [
+        [
+          28.945,
+          41.09
+        ]
+      ]
+    }
+  ]
+}

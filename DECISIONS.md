@@ -7,3 +7,9 @@ Odluke donete bez pitanja, da rad ne stoji. Najnovije su na dnu.
 3. **Objava.** Na sajt ide najnoviji commit `main` grane koji je prošao CI, čak i ako je posle njega stigao neispravan. Spojene grane nemaju preview, jer su već na sajtu. Ništa se ne briše.
 4. **Provera objavljenog sajta.** Okruženje u kom radi Claude ne može da otvori `github.io`, pa posle svake objave GitHub Actions u pravom browseru otvara sajt i sve preview grane na širini telefona i računara.
 5. **Istraživanje.** Sirovi tekstovi Vikipedije (CC BY-SA) čuvaju se samo na grani `data/research`, koja se ne spaja. Tekstovi na sajtu su pisani svojim rečima.
+6. **Mapa je crtež.** Obale su prave (OpenStreetMap), ali je Stari grad blago uvećan sočivom, kao na starim ilustrovanim mapama, da znamenitosti ne stoje jedna na drugoj. Zato mapa ne služi za merenje rastojanja.
+7. **Klizač kroz vekove** daje više mesta vekovima u kojima se više dešava. Dugmad sa strane skaču na sledeću promenu u gradu. Zgrade menjaju izgled: Aja Sofija pre 1453. nema minarete.
+8. **Izvori** su članci Vikipedije (engleski, srpski, turski) sa brojem revizije. Stoje kao tekst na strani „O sajtu“.
+9. **Delovi po temama.** Svaka priča ima svoje crteže, zahteve za slike i pitanja u svojim fajlovima, a svaka slika svoj zapis o autoru i licenci (`data/images/<id>.json`). Tako se na više tema može raditi istovremeno.
+10. **Celina se pojavljuje tek kad je gotova.** Dok ekran nema `ready = true`, nema ga ni u meniju, ni na zidu, ni u vezama, pa sajt nikad nema praznih strana.
+11. **Rad u paraleli.** Na zahtev korisnika teme piše više agenata, svaki u svojim fajlovima. Zajednički stil, mapa, spajanje i završna provera su na jednom mestu.

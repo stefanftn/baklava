@@ -1,0 +1,34 @@
+{
+ "id": "iznik", "order": 8, "title": "Iznik i lale: kako nastaje pločica", "short": "Lale", "emblem": "lale", "epoch": "lala",
+ "end": "Prvo crtež, pa boja, pa sjaj. Tako se puni i vaš zid.",
+ "slides": [
+  { "kind": "cover", "title": "Iznik i lale: kako nastaje pločica", "text": "Gradić na jezeru, šaka belog peska i cvet zbog kog su ljudi gubili glavu.", "sources": ["w-iznik", "w-iznik-pottery"] },
+  { "title": "Hteli su porculan", "art": "iznik-porcelan", "text": "Sultani obožavaju kineski porculan. Majstori u Izniku ne znaju kako se pravi, pa krajem 15. veka smisle nešto svoje: belo kao porculan, ali po domaćem receptu. Već 1489. carska kuhinja kupuje od njih 97 posuda.", "places": ["topkapi"], "sources": ["w-iznik-pottery"] },
+  { "kind": "layers", "title": "Šta se krije u jednoj pločici?", "art": "iznik-slojevi", "layers": [
+     { "label": "Telo", "text": "Nije obična glina, nego samleven kvarc. Na deset delova kvarca ide otprilike jedan deo stakla i jedan deo gline. U peći se staklo istopi i sve slepi." },
+     { "label": "Bela podloga", "text": "Isti sastav, samo finije samleven i pažljivo probran. I malo gvožđa bi pokvarilo belinu." },
+     { "label": "Crtež", "text": "Prvo ide kontura. Za neke šare majstor izbuši crtež na šablonu, pa kroz rupice otisne tačkice." },
+     { "label": "Boje", "text": "Boja je kamen u prahu: kobalt za plavo, bakar za tirkiz, gvožđe za crveno. Meša se sa samlevenim staklom." },
+     { "label": "Gleđ", "text": "Tanak sloj stakla preko svega. Providan je, pa boje ispod njega ostaju zaštićene i sjajne." } ],
+    "sources": ["w-iznik-pottery"] },
+  { "kind": "compare", "title": "Pre peći i posle peći", "text": "Levo je samo crtež na beloj podlozi. Desno su boje i gleđ, posle vatre od oko 900 stepeni. Sećate se zida na početku? Svaka priča koju otvorite prođe isti put.", "before": { "label": "Crtež", "art": "iznik-sirova" }, "after": { "label": "Pečena", "art": "iznik-pecena" }, "sources": ["w-iznik-pottery"] },
+  { "kind": "layers", "title": "Boje stižu jedna po jedna", "art": "iznik-boje", "layers": [
+     { "label": "Plava", "text": "Najpre postoji samo plava. Kobalt za nju verovatno stiže čak iz Irana. Prvi tanjiri liče na kineske, ali šare su već osmanske." },
+     { "label": "Tirkizna", "text": "Oko 1520. dolazi tirkiz, od bakra. Iz tog vremena je i dugi nazubljeni list, saz, koji se savija kao na vetru." },
+     { "label": "Crvena", "text": "Najteža i najlepša, oko 1560. Pravi se od gline pune gvožđa i nanosi debelo, pa štrči iz pločice kao mali breg. Zovu je paradajz crvena." } ],
+    "sources": ["w-iznik-pottery", "w-rustem-pasha-mosque"] },
+  { "kind": "layers", "title": "Dodirni cvet", "art": "iznik-motivi", "layers": [
+     { "label": "Lala", "text": "Na turskom lale. Napisana arapskim slovima, ima ista slova kao reč Alah. Zato je postala sveti cvet i ukras džamija." },
+     { "label": "Karanfil", "text": "Prepoznaćete ga po nazubljenoj lepezi. U modu ga, zajedno sa lalom, uvodi Kara Memi, glavni slikar na dvoru sultana Sulejmana." },
+     { "label": "Ruža", "text": "Zajedno sa lalom, karanfilom i zumbulom čini slavnu četvorku. Taj stil se zove „četiri cveta“." },
+     { "label": "Zumbul", "text": "Mali plavi cvetovi u klasu. Sa ovim cvećem pločice prestaju da liče na kineske i postaju bašta." },
+     { "label": "List saz", "text": "Dugačak list trske, nazubljen i uvijen. Stariji je od četiri cveta: na tanjirima se javlja dvadesetih godina 16. veka." } ],
+    "people": ["sulejman"], "sources": ["w-iznik-pottery", "w-tulip"] },
+  { "title": "Bašta koja ne vene", "image": "iznik-rustem", "text": "Sinan obično štedi na ukrasu. Ovde ne. U Rustem-pašinoj džamiji zidove pokriva oko 2.300 pločica sa osamdesetak različitih šara. Ovo je prva džamija u kojoj su procvetale crvene lale i karanfili.", "people": ["sinan"], "places": ["rustem-pasina"], "sources": ["w-rustem-pasha-mosque", "w-iznik-pottery"] },
+  { "kind": "guess", "title": "Plavoj džamiji treba 21.043 pločice. Šta sultan uradi 1613?", "art": "iznik-narudzba", "options": ["Kupi pločice u Kini", "Zabrani prodaju svima drugima", "Oboji zidove umesto pločica"], "answer": 1, "reveal": "Ceo Iznik radi samo za njega, da džamija bude gotova na vreme. To je i poslednja važna zgrada sa izničkim pločicama.", "people": ["ahmed-i"], "places": ["plava-dzamija"], "sources": ["w-blue-mosque-istanbul", "w-iznik-pottery"] },
+  { "title": "Zašto su se peći ugasile?", "art": "iznik-pec", "text": "Sve poskupljuje, a dvor drži cene pločica na istom. Novih džamija je malo, posuđe stiže iz Kine. Majstori siromaše, crteži postaju grublji. Oko 1650. radi još nekoliko peći. Uputstvo iz starog Iznika nije sačuvano.", "sources": ["w-iznik-pottery"] },
+  { "title": "Lala ili turban?", "tag": "Istoričari se ne slažu", "art": "lala-putuje", "text": "Najpoznatija priča kaže da je lalu u Evropu poslao Busbek, ambasador kod sultana Sulejmana, 1554. Datumi se baš i ne slažu. A ime je možda zabuna: evropsko „tulipa“ dolazi od reči za turban. Turci cvet zovu lale.", "people": ["sulejman"], "sources": ["w-tulip", "w-tulip-mania"] },
+  { "title": "Cvet za deset godina rada", "image": "iznik-semper", "fit": "contain", "text": "Holandija, 1637. Za jednu lukovicu ovakve lale, Semper Augustus, traže deset hiljada guldena. Dobar majstor toliko ne zaradi ni za deset godina. U februaru kupci odjednom nestanu i cene se sruše. A lepe pruge na laticama? Od virusa.", "sources": ["w-tulip-mania"] },
+  { "title": "Doba lala", "art": "lala-sadabad", "text": "Od 1718. i Istanbul ludi za lalama. Cene lukovica toliko skoče da država pravi zvaničan cenovnik. Sultan Ahmed Treći gradi letnju palatu uz mermerni kanal. Godine 1730. pobuna mu uzima presto, i zabava je gotova.", "people": ["ahmed-iii"], "sources": ["w-tulip-period", "w-ahmed-iii"] }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+ { "q": "Ko je osnivač osmanske dinastije?", "options": ["Orhan", "Osman I", "Mehmed II"], "answer": 1, "why": "Po Osmanu se cela dinastija zove osmanska. On je broj jedan u lozi.", "level": 1, "sources": ["w-osman-i"] },
+ { "q": "Šta je Osman, po legendi, video u snu?", "options": ["Drvo koje mu raste iz grudi", "Zlatnu lađu na Bosforu", "Belog konja na bedemu"], "answer": 0, "why": "Krošnja tog drveta natkrilila je ceo svet. San je zapisan mnogo kasnije.", "level": 1, "sources": ["w-osman-i"] },
+ { "q": "Koliko je bilo osmanskih sultana?", "options": ["24", "30", "36"], "answer": 2, "why": "Vladali su oko šest vekova, od Osmana I do Mehmeda VI.", "level": 1, "sources": ["w-list-of-sultans-of-the-ottoman-empire"] },
+ { "q": "Koji sultan je vladao najduže?", "options": ["Mehmed Osvajač", "Sulejman Veličanstveni", "Mehmed IV"], "answer": 1, "why": "Sulejman je vladao 46 godina, od 1520. do 1566. Drugi po redu je Mehmed IV.", "level": 1, "sources": ["w-suleiman-the-magnificent", "w-mehmed-iv"] },
+ { "q": "Ko je bila majka dvojice sultana, Murata IV i Ibrahima?", "options": ["Hurem", "Turhan", "Kosem"], "answer": 2, "why": "Kosem je vodila državu iza zavese dok je Murat bio dete, a kasnije je imala vlast i kao baka.", "level": 2, "sources": ["w-kosem-sultan"] },
+ { "q": "Po čemu je Ahmed I prekinuo stari običaj kad je došao na presto?", "options": ["Nije pogubio brata", "Nije nosio turban", "Nije živeo u palati"], "answer": 0, "why": "Zato je posle njega vladao njegov brat Mustafa, i tu se loza prvi put račva.", "level": 2, "sources": ["w-ahmed-i", "w-mustafa-i"] },
+ { "q": "Koji sultan je vladao samo 93 dana?", "options": ["Osman III", "Mustafa IV", "Murat V"], "answer": 2, "why": "Murat V je bio sultan od kraja maja do kraja avgusta 1876. Nasledio ga je brat Abdul Hamid II.", "level": 2, "sources": ["w-murad-v"] },
+ { "q": "Koja srpska princeza je bila žena sultana Bajazita I?", "options": ["Mara Branković", "Olivera Lazarević", "Jelena Dragaš"], "answer": 1, "why": "Olivera je bila najmlađa ćerka kneza Lazara. Mara je bila žena sultana Murata II.", "level": 2, "sources": ["w-sr-оливера-лазаревић", "w-olivera-despina"] }
+]

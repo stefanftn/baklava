@@ -1,0 +1,10 @@
+[
+{"q":"Koliko je otprilike godina imala Simonida kad je postala srpska kraljica?","options":["Pet","Dvanaest","Osamnaest"],"answer":0,"why":"Udali su je da bi Vizantija dobila mir, iako se patrijarh bunio.","level":1,"sources":["w-sr-симонида-палеолог"]},
+{"q":"Šta je po predanju narod prosuo na put kad je Olivera odlazila sultanu?","options":["Žito","Ruže","Zlatnike"],"answer":1,"why":"Predanje kaže da joj je put od Kruševca bio posut ružama.","level":1,"sources":["w-sr-оливера-лазаревић"]},
+{"q":"Koju titulu je Stefan Lazarević dobio u Carigradu 1402?","options":["Cara","Kralja","Despota"],"answer":2,"why":"U vizantijskom carstvu je iznad despota bio samo car.","level":2,"sources":["w-sr-стефан-лазаревић"]},
+{"q":"Ko je platio obnovu jedne kule na carigradskim zidinama?","options":["Knez Lazar","Despot Đurađ Branković","Kralj Milutin"],"answer":1,"why":"Na zidinama su o tome ostala dva natpisa.","level":2,"sources":["w-sr-ђурађ-бранковић"]},
+{"q":"Zašto se jedna kapija u Istanbulu zove Beogradska?","options":["Uz nju su naseljeni Beograđani","Gradili su je majstori iz Beograda","Od nje se meri put do Beograda"],"answer":0,"why":"Sulejman ih je preselio 1521, kad je osvojio Beograd.","level":1,"sources":["w-sr-београдска-капија-истанбул","w-sr-опсада-београда-1521"]},
+{"q":"Šta su Beograđani 1521. poneli sa sobom u Carigrad?","options":["Gradska zvona","Ključeve grada","Mošti svete Petke"],"answer":2,"why":"Nosili su i ikonu Bogorodice, a svetinje je otkupio patrijarh.","level":2,"sources":["w-sr-опсада-београда-1521"]},
+{"q":"Koliko lukova ima most Mehmed-paše Sokolovića na Drini?","options":["Sedam","Jedanaest","Petnaest"],"answer":1,"why":"Projektovao ga je Sinan, a o njemu je Ivo Andrić napisao roman.","level":2,"sources":["w-mehmed-pasa-sokolovic-bridge"]},
+{"q":"Koja od ovih reči je u srpski stigla iz turskog?","options":["Jastuk","Voda","Sunce"],"answer":0,"why":"Na turskom se kaže yastık.","level":1,"sources":["w-sr-турцизам"]}
+]

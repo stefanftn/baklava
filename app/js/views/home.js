@@ -1,5 +1,5 @@
 import { db, progress, esc, plural } from '../store.js';
-import { tile } from '../art/tiles.js';
+import { tile, filler } from '../art/tiles.js';
 import { SECTIONS } from '../sections.js';
 import { onOffline, offlineHtml, download } from '../offline.js';
 
@@ -7,6 +7,8 @@ let off;
 
 export function render(root) {
   const n = progress.count(), all = db.presentations.length;
+  const sections = SECTIONS.filter((s) => s.view.ready), cells = all + sections.length;
+  const narrow = (3 - (cells % 3)) % 3, wide = (6 - (cells % 6)) % 6;
   root.innerHTML = `<div class="home">
     <header class="home-head">
       <h1>Istanbul</h1>
@@ -14,7 +16,8 @@ export function render(root) {
     </header>
     <div class="wall">
       ${db.presentations.map((p) => `<a class="cell ${progress.has(p.id) ? 'glazed' : 'sketch'}" href="#/prica/${p.id}" aria-label="${esc(p.title)}">${tile(p.emblem, esc(p.short))}</a>`).join('')}
-      ${SECTIONS.filter((s) => s.view.ready).map((s) => `<a class="cell glazed" href="${s.href}" aria-label="${esc(s.title)}">${tile(s.emblem, s.short, 'section')}</a>`).join('')}
+      ${sections.map((s) => `<a class="cell glazed" href="${s.href}" aria-label="${esc(s.title)}">${tile(s.emblem, s.short, 'section')}</a>`).join('')}
+      ${Array.from({ length: Math.max(narrow, wide) }, (_, i) => `<span class="cell ${i < narrow ? '' : 'wide-only'} ${i < wide ? '' : 'narrow-only'}">${filler(i)}</span>`).join('')}
     </div>
     <p class="offline-line" role="status"></p>
   </div>`;
