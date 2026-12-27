@@ -187,6 +187,26 @@ async function player(site, size) {
   await page.locator('.slide.end').waitFor();
   await page.keyboard.press('Escape');
   check(await page.waitForFunction((id) => document.querySelector(`.wall a[href="#/prica/${id}"].glazed`), story.id, { timeout: 3000 }).then(() => true, () => false), `player ${size.name}: the opened story is not coloured on the wall`);
+  // holding a tile changes its colour, there and back, and does not open the story; the colour is remembered
+  const cell = page.locator(`.wall a[href="#/prica/${story.id}"]`), colour = async () => (await cell.getAttribute('class')).includes('glazed');
+  const c = await cell.boundingBox(), cx = c.x + c.width / 2, cy = c.y + c.height / 2;
+  const cdp = size.touch ? await context.newCDPSession(page) : null;
+  const holds = [async (ms) => {
+    if (cdp) await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: cx, y: cy }] }); else { await page.mouse.move(cx, cy); await page.mouse.down(); }
+    await page.waitForTimeout(ms);
+    if (cdp) await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); else await page.mouse.up();
+  }, async (ms) => { await cell.focus(); await page.keyboard.down('Enter'); await page.waitForTimeout(ms); await page.keyboard.up('Enter'); }];
+  for (const [n, hold] of holds.entries()) {
+    for (const want of [false, true]) {
+      await hold(800); await page.waitForTimeout(150);
+      check(await colour() === want && await page.evaluate(() => document.body.dataset.view === 'home'), `player ${size.name}: hold ${n}: the tile should ${want ? '' : 'not '}be coloured, at ${await page.evaluate(() => location.hash)}`);
+    }
+    await hold(800); await page.reload(); await loaded(page);
+    check(!(await colour()), `player ${size.name}: hold ${n}: the colour is not remembered`);
+    await hold(60);
+    check(await page.locator('.player').waitFor({ timeout: 2000 }).then(() => true, () => false), `player ${size.name}: hold ${n}: a short press does not open the story`);
+    await page.goto(`${site.url}#/`); await page.locator('.wall').waitFor();
+  }
   await context.close();
 }
 
