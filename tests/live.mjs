@@ -32,7 +32,7 @@ for (const [name, url] of targets) {
       }
       if (name === 'main' && vp.width === 390) {
         await page.goto(`${url}#/`);
-        await page.waitForSelector('html[data-offline=ready]', { state: 'attached', { timeout: 180000 });
+        await page.waitForSelector('html[data-offline=ready]', { state: 'attached', timeout: 180000 });
         await context.setOffline(true);
         await page.reload();
         await loaded();
