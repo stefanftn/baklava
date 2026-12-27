@@ -1,0 +1,462 @@
+[
+{
+"person": "konstantin",
+"place": "konstantinov-stub",
+"type": "podigao"
+},
+{
+"person": "konstantin",
+"place": "hipodrom",
+"type": "proširio"
+},
+{
+"person": "justinijan",
+"place": "aja-sofija",
+"type": "sagradio"
+},
+{
+"person": "justinijan",
+"place": "cisterna",
+"type": "sagradio"
+},
+{
+"person": "justinijan",
+"place": "aja-irina",
+"type": "obnovio"
+},
+{
+"person": "justinijan",
+"place": "hipodrom",
+"type": "umalo izgubio krunu"
+},
+{
+"person": "teodora",
+"place": "hipodrom",
+"type": "odrasla uz arenu"
+},
+{
+"person": "teodora",
+"place": "aja-sofija",
+"type": "carica"
+},
+{
+"person": "konstantin-xi",
+"place": "bedemi",
+"type": "poginuo u odbrani"
+},
+{
+"person": "konstantin-xi",
+"place": "jedikule",
+"type": "legenda o mermernom caru"
+},
+{
+"person": "orban",
+"place": "bedemi",
+"type": "top koji je probio zid"
+},
+{
+"person": "sinan",
+"place": "sulejmanija",
+"type": "sagradio"
+},
+{
+"person": "sinan",
+"place": "sehzade",
+"type": "sagradio"
+},
+{
+"person": "sinan",
+"place": "rustem-pasina",
+"type": "sagradio"
+},
+{
+"person": "sinan",
+"place": "sokolovica-dzamija",
+"type": "sagradio"
+},
+{
+"person": "sinan",
+"place": "uskudar",
+"type": "sagradio"
+},
+{
+"person": "sinan",
+"place": "topkapi",
+"type": "obnovio kuhinje"
+},
+{
+"person": "sinan",
+"place": "aja-sofija",
+"type": "dodao minarete i potpornike"
+},
+{
+"person": "hezarfen",
+"place": "galata-kula",
+"type": "skočio sa vrha"
+},
+{
+"person": "hezarfen",
+"place": "uskudar",
+"type": "sleteo u blizini"
+},
+{
+"person": "ataturk",
+"place": "dolmabahce",
+"type": "umro"
+},
+{
+"person": "ataturk",
+"place": "aja-sofija",
+"type": "pretvorena u muzej"
+},
+{
+"person": "bajazit-i",
+"place": "anadolu-hisar",
+"type": "podigao"
+},
+{
+"person": "mehmed-ii",
+"place": "rumeli-hisar",
+"type": "podigao"
+},
+{
+"person": "mehmed-ii",
+"place": "bedemi",
+"type": "probio 1453."
+},
+{
+"person": "mehmed-ii",
+"place": "aja-sofija",
+"type": "pretvorio u džamiju"
+},
+{
+"person": "mehmed-ii",
+"place": "topkapi",
+"type": "počeo gradnju"
+},
+{
+"person": "mehmed-ii",
+"place": "kapali-carsija",
+"type": "osnovao"
+},
+{
+"person": "mehmed-ii",
+"place": "fatih-dzamija",
+"type": "podigao, tu je sahranjen"
+},
+{
+"person": "mehmed-ii",
+"place": "jedikule",
+"type": "dozidao kule"
+},
+{
+"person": "mehmed-ii",
+"place": "ejup",
+"type": "podigao prvu džamiju"
+},
+{
+"person": "murad-ii",
+"place": "bedemi",
+"type": "opsedao 1422."
+},
+{
+"person": "selim-i",
+"place": "topkapi",
+"type": "vladao odavde"
+},
+{
+"person": "sulejman",
+"place": "sulejmanija",
+"type": "podigao, tu je sahranjen"
+},
+{
+"person": "sulejman",
+"place": "sehzade",
+"type": "podigao za sina"
+},
+{
+"person": "sulejman",
+"place": "topkapi",
+"type": "vladao odavde"
+},
+{
+"person": "sulejman",
+"place": "beogradska-kapija",
+"type": "naselio Beograđane"
+},
+{
+"person": "sulejman",
+"place": "beogradska-suma",
+"type": "naselio Beograđane"
+},
+{
+"person": "selim-ii",
+"place": "aja-sofija",
+"type": "sahranjen u dvorištu"
+},
+{
+"person": "selim-ii",
+"place": "topkapi",
+"type": "umro ovde"
+},
+{
+"person": "murad-iii",
+"place": "topkapi",
+"type": "odaja sa pločicama"
+},
+{
+"person": "murad-iii",
+"place": "aja-sofija",
+"type": "sahranjen u dvorištu"
+},
+{
+"person": "mehmed-iii",
+"place": "aja-sofija",
+"type": "sahranjen u dvorištu"
+},
+{
+"person": "ahmed-i",
+"place": "plava-dzamija",
+"type": "podigao, tu je sahranjen"
+},
+{
+"person": "mustafa-i",
+"place": "aja-sofija",
+"type": "sahranjen u dvorištu"
+},
+{
+"person": "mustafa-i",
+"place": "topkapi",
+"type": "zatvoren u odajama"
+},
+{
+"person": "osman-ii",
+"place": "jedikule",
+"type": "ubijen"
+},
+{
+"person": "osman-ii",
+"place": "plava-dzamija",
+"type": "sahranjen"
+},
+{
+"person": "murad-iv",
+"place": "plava-dzamija",
+"type": "sahranjen"
+},
+{
+"person": "murad-iv",
+"place": "topkapi",
+"type": "podigao paviljon Bagdad"
+},
+{
+"person": "ibrahim",
+"place": "aja-sofija",
+"type": "sahranjen u dvorištu"
+},
+{
+"person": "ibrahim",
+"place": "topkapi",
+"type": "soba od krzna"
+},
+{
+"person": "mehmed-iv",
+"place": "misirska-carsija",
+"type": "sagrađena za njegove vlade"
+},
+{
+"person": "ahmed-iii",
+"place": "topkapi",
+"type": "biblioteka i soba sa voćem"
+},
+{
+"person": "mahmud-i",
+"place": "aja-sofija",
+"type": "otvorio biblioteku"
+},
+{
+"person": "osman-iii",
+"place": "topkapi",
+"type": "pola veka u kavezu"
+},
+{
+"person": "mustafa-iii",
+"place": "fatih-dzamija",
+"type": "izgradio iznova"
+},
+{
+"person": "abdul-hamid-i",
+"place": "topkapi",
+"type": "vladao odavde"
+},
+{
+"person": "selim-iii",
+"place": "ejup",
+"type": "izgradio iznova"
+},
+{
+"person": "selim-iii",
+"place": "topkapi",
+"type": "ubijen"
+},
+{
+"person": "mahmud-ii",
+"place": "topkapi",
+"type": "pobegao preko krova"
+},
+{
+"person": "abdul-medzid-i",
+"place": "dolmabahce",
+"type": "sagradio"
+},
+{
+"person": "abdul-medzid-i",
+"place": "aja-sofija",
+"type": "obnovio"
+},
+{
+"person": "mehmed-vi",
+"place": "dolmabahce",
+"type": "otišao zauvek"
+},
+{
+"person": "abdul-medzid-ii",
+"place": "dolmabahce",
+"type": "poslednji kalif u palati"
+},
+{
+"person": "hurem",
+"place": "sulejmanija",
+"type": "sahranjena"
+},
+{
+"person": "hurem",
+"place": "topkapi",
+"type": "živela u haremu"
+},
+{
+"person": "mihrimah",
+"place": "uskudar",
+"type": "podigla"
+},
+{
+"person": "mihrimah",
+"place": "sulejmanija",
+"type": "sahranjena"
+},
+{
+"person": "nurbanu",
+"place": "topkapi",
+"type": "vodila harem"
+},
+{
+"person": "safija",
+"place": "misirska-carsija",
+"type": "započela Novu džamiju pored"
+},
+{
+"person": "kosem",
+"place": "topkapi",
+"type": "vladala iza zavese"
+},
+{
+"person": "kosem",
+"place": "plava-dzamija",
+"type": "sahranjena"
+},
+{
+"person": "turhan",
+"place": "misirska-carsija",
+"type": "dovršila džamiju i čaršiju"
+},
+{
+"person": "turhan",
+"place": "topkapi",
+"type": "vodila harem"
+},
+{
+"person": "gulnus",
+"place": "uskudar",
+"type": "njena džamija je u blizini"
+},
+{
+"person": "mihrisah",
+"place": "ejup",
+"type": "narodna kuhinja"
+},
+{
+"person": "bezmialem",
+"place": "most-galata",
+"type": "dala da se sagradi"
+},
+{
+"person": "bezmialem",
+"place": "dolmabahce",
+"type": "džamija pored palate"
+},
+{
+"person": "pertevnijal",
+"place": "dolmabahce",
+"type": "dočekala caricu Evgeniju"
+},
+{
+"person": "milutin",
+"place": "pantokrator",
+"type": "poslao sina u izgnanstvo"
+},
+{
+"person": "simonida",
+"place": "aja-sofija",
+"type": "krunidbena crkva njenih predaka"
+},
+{
+"person": "simonida",
+"place": "hora",
+"type": "iz istog vremena i iste carske kuće"
+},
+{
+"person": "stefan-decanski",
+"place": "pantokrator",
+"type": "sedam godina izgnanstva"
+},
+{
+"person": "olivera",
+"place": "anadolu-hisar",
+"type": "podigao ga je njen muž"
+},
+{
+"person": "stefan-lazarevic",
+"place": "aja-sofija",
+"type": "u gradu je postao despot"
+},
+{
+"person": "jelena-dragas",
+"place": "pantokrator",
+"type": "sahranjena"
+},
+{
+"person": "djuradj",
+"place": "bedemi",
+"type": "platio popravku kule"
+},
+{
+"person": "konstantin-mihailovic",
+"place": "bedemi",
+"type": "bio u opsadnoj vojsci"
+},
+{
+"person": "sokolovic",
+"place": "sokolovica-dzamija",
+"type": "podigao"
+},
+{
+"person": "sokolovic",
+"place": "ejup",
+"type": "sahranjen"
+},
+{
+"person": "sokolovic",
+"place": "topkapi",
+"type": "vodio carski savet"
+}
+]

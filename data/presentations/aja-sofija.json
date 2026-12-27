@@ -1,16 +1,25 @@
 {
  "id": "aja-sofija", "order": 2, "title": "Aja Sofija: jedna građevina, četiri života", "short": "Aja Sofija", "emblem": "hagia", "epoch": "vizantija",
+ "end": "Carevi, sultani, vikinzi i jedna mačka. Svi su prošli kroz ista vrata.",
  "slides": [
   { "kind": "cover", "title": "Aja Sofija: jedna građevina, četiri života", "text": "Crkva, džamija, muzej, pa opet džamija. Zidovi su isti skoro hiljadu i po godina.", "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Treća sreća", "art": "crkva-u-plamenu", "text": "Na ovom mestu su pre nje stajale dve crkve. Prva izgori u nemirima 404. godine. Druga, otvorena 415, izgori u pobuni Nika 532. Obe su imale drveni krov. Treća će biti od cigle, kamena i ludo hrabre ideje.", "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Solomone, nadmašio sam te", "image": "justinijan-ravena", "text": "Car Justinijan posao daje dvojici naučnika, Antemiju i Isidoru. Znaju geometriju bolje nego zidanje. Gotovo je za pet godina i deset meseci. Kada uđe, car navodno uzvikne da je nadmašio i biblijskog cara Solomona.", "people": ["justinijan"], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
   { "kind": "layers", "art": "aja-sofija-presek", "title": "Kako stoji kupola?",
     "layers": [
-     { "label": "Kupola", "text": "Prečnik je oko 32 metra. Vrh je 55 i po metara iznad poda. Ispod nje bi stala zgrada od osamnaest spratova." },
+     { "label": "Kupola", "text": "Prečnik je oko 32 metra. Vrh je više od 55 metara iznad poda. Tu bi stala zgrada od osamnaest spratova." },
      { "label": "40 prozora", "text": "U dnu kupole je venac od četrdeset prozora. Kroz njega ulazi svetlost, pa kupola izgleda kao da lebdi." },
      { "label": "Pandantifi", "text": "Kupola je krug, a prostor ispod nje kvadrat. Četiri zakrivljena trougla spajaju jedno sa drugim." },
-     { "label": "Polukupole", "text": "Dve velike polukupole podupiru glavnu i produžavaju prostor. Zato unutra nema šume stubova." },
-     { "label": "Stubovi", "text": "Mermer je stizao sa svih strana Sredozemlja. Stubovi nose galerije, a ne samu kupolu." }
+     { "label": "Polukupole", "text": "Dve velike polukupole podupiru glavnu i produžavaju prostor. Zato je sredina potpuno slobodna." },
+     { "label": "Stubovi", "text": "Mermer je stizao sa svih strana Sredozemlja. Stubovi nose galerije sa kojih se gledalo na obred." }
     ], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
-  { "kind": "compare", "title": "Šta se promenilo 1453?", "text": "Sultan Mehmed Drugi pretvara crkvu u džamiju. Krst silazi sa kupole, a tokom narednih vekova niču četiri minareta. Zgrada ostaje.",
-    "before": { "label": "Crkva", "art": "aja-sofija-crkva" }, "after": { "label": "Džamija", "art": "aja-sofija-dzamija" }, "people": ["mehmed-ii"], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] }
+  { "kind": "guess", "title": "Dvadeset godina kasnije dolazi zemljotres. Šta biva sa kupolom?", "image": "aja-sofija-kupola", "options": ["Napukne, ali stoji", "Sruši se", "Ne desi joj se ništa"], "answer": 1, "reveal": "Padne 558. godine. Novu, višu za oko šest metara, zida Isidor Mlađi, rođak prvog graditelja. Ona, uz popravke, stoji i danas.", "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Halfdan je bio ovde", "art": "rune", "text": "Na mermernoj ogradi galerije neko je u srednjem veku urezao rune. Čita se samo ime: Halfdan. Verovatno je bio viking iz careve garde. Stajao je na dugoj službi, bilo mu je dosadno i ostavio je potpis.", "places": ["aja-sofija"], "sources": ["w-runic-inscriptions-in-hagia-sophia", "w-varangian-guard"] },
+  { "kind": "compare", "title": "Šta se promenilo posle 1453?", "text": "Sultan Mehmed Drugi pretvara crkvu u džamiju. Krst silazi sa kupole, a tokom narednog veka niču četiri minareta. Zgrada ostaje.",
+    "before": { "label": "Crkva", "art": "aja-sofija-crkva" }, "after": { "label": "Džamija", "art": "aja-sofija-dzamija" }, "people": ["mehmed-ii", "sinan"], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Lica ispod maltera", "image": "aja-sofija-deizis", "text": "Mozaici sa likovima vremenom su prekriveni malterom. Tako su, skriveni, i sačuvani. Tek tridesetih godina 20. veka ekipa Tomasa Vitmora strpljivo skida sloj po sloj. Ispod čekaju lica stara vekovima.", "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Dva sveta pod istim krovom", "image": "aja-sofija-unutra", "text": "Ogromni okrugli natpisi nose imena Boga, Muhameda i prvih kalifa. Postavljeni su kada su braća Fosati obnavljala zgradu, od 1847. do 1849. Iznad njih je i dalje Bogorodica sa detetom.", "people": ["abdul-medzid-i"], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Muzej, pa opet džamija", "image": "aja-sofija-spolja", "text": "Republika 1935. od džamije pravi muzej, otvoren za sve. Godine 2020. zgrada ponovo postaje džamija. O toj odluci se u svetu i danas raspravlja. Aja Sofija je preživela i veće rasprave.", "people": ["ataturk"], "places": ["aja-sofija"], "sources": ["w-hagia-sophia"] },
+  { "title": "Gli, gospodarica carske crkve", "image": "gli", "text": "Mačka Gli je rođena u samoj zgradi, 2004. Kada je američki predsednik Obama došao u obilazak, stao je da je pomazi. Na internetu ju je pratilo više od sto hiljada ljudi. Umrla je 2020. i sahranjena u vrtu Aja Sofije.", "places": ["aja-sofija"], "sources": ["w-gli"] }
  ]
 }

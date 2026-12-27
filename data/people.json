@@ -1,0 +1,1886 @@
+[
+ {
+  "id": "osman-i",
+  "name": "Osman I",
+  "native": "Osman Gazi",
+  "group": "sultan",
+  "no": 1,
+  "born": null,
+  "died": "1323. ili 1324.",
+  "reign": [
+   [
+    1299,
+    1324
+   ]
+  ],
+  "father": null,
+  "mother": null,
+  "role": "1. osmanski sultan, osnivač dinastije",
+  "text": "Osman, kaže priča, prenoći kod derviša Edebalija i usni drvo koje mu izrasta iz grudi. Krošnja natkrili ceo svet. San je zapisan tek vek i po kasnije. Iz njegovog života nije sačuvan nijedan pisani izvor, pa i godina 1299. stoji samo po običaju.",
+  "sources": [
+   "w-osman-i"
+  ],
+  "tag": "Legenda",
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "orhan",
+  "name": "Orhan",
+  "native": "Orhan Gazi",
+  "group": "sultan",
+  "no": 2,
+  "born": null,
+  "died": "1362.",
+  "reign": [
+   [
+    1324,
+    1362
+   ]
+  ],
+  "father": "osman-i",
+  "mother": "Malhun-hatun",
+  "role": "2. osmanski sultan",
+  "text": "Osmanlije prvi put prelaze u Evropu zahvaljujući svadbi. Vizantijski car Jovan Kantakuzin usred građanskog rata traži saveznika i Orhanu daje ćerku Teodoru. Orhanova vojska dolazi u pomoć, a Evropu posle toga više ne napušta.",
+  "sources": [
+   "w-orhan"
+  ],
+  "consorts": [
+   "nilufer"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "murad-i",
+  "name": "Murat I",
+  "native": "I. Murad",
+  "group": "sultan",
+  "no": 3,
+  "born": "1326.",
+  "died": "1389.",
+  "reign": [
+   [
+    1362,
+    1389
+   ]
+  ],
+  "father": "orhan",
+  "mother": "nilufer",
+  "role": "3. osmanski sultan",
+  "text": "Jedini sultan koji je poginuo na bojnom polju. Ubijen je 1389. na Kosovu. Srpska predanja kažu da ga je nožem ubio vitez Miloš Obilić. Osmanski hroničari pišu da se to desilo posle bitke, dok je obilazio polje. Izvori se tu nikad nisu složili.",
+  "sources": [
+   "w-murad-i"
+  ],
+  "tag": "Izvori se ne slažu",
+  "with": [
+   "bajazit-i",
+   "olivera"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "m",
+   "trim": "w",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "bajazit-i",
+  "name": "Bajazit I",
+  "native": "I. Bayezid",
+  "group": "sultan",
+  "no": 4,
+  "born": "oko 1360.",
+  "died": "1403.",
+  "reign": [
+   [
+    1389,
+    1402
+   ]
+  ],
+  "father": "murad-i",
+  "mother": "Gulčiček-hatun",
+  "role": "4. osmanski sultan, zvani Munja",
+  "text": "Zovu ga Jildirim, Munja, jer se nenadano pojavljuje sa vojskom. Oženi se Oliverom, ćerkom kneza Lazara. Zamalo osvoji Carigrad, ali 1402. kod Ankare gubi od Timura i pada u ropstvo. Priča da ga je Timur vozio u gvozdenom kavezu verovatno je izmišljena.",
+  "sources": [
+   "w-bayezid-i"
+  ],
+  "consorts": [
+   "olivera"
+  ],
+  "with": [
+   "stefan-lazarevic"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mehmed-i",
+  "name": "Mehmed I",
+  "native": "I. Mehmed",
+  "group": "sultan",
+  "no": 5,
+  "born": "oko 1386.",
+  "died": "1421.",
+  "reign": [
+   [
+    1413,
+    1421
+   ]
+  ],
+  "father": "bajazit-i",
+  "mother": "Devlet-hatun",
+  "role": "5. osmanski sultan, obnovitelj",
+  "text": "Posle očevog poraza četiri brata se bore za presto punih jedanaest godina. Pobeđuje Mehmed i ponovo sastavlja carstvo koje se raspalo. Sahranjen je u Bursi, pored džamije obložene zelenim pločicama. Zato je i danas zovu Zelena.",
+  "sources": [
+   "w-mehmed-i"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "murad-ii",
+  "name": "Murat II",
+  "native": "II. Murad",
+  "group": "sultan",
+  "no": 6,
+  "born": "1404.",
+  "died": "1451.",
+  "reign": [
+   [
+    1421,
+    1444
+   ],
+   [
+    1446,
+    1451
+   ]
+  ],
+  "father": "mehmed-i",
+  "mother": "Emine-hatun",
+  "role": "6. osmanski sultan",
+  "text": "Umoran od ratova, 1444. prepušta presto dvanaestogodišnjem sinu Mehmedu. Mir ne traje dugo. Kreću krstaši, a vojska traži starog sultana. Vraća se, pobeđuje kod Varne i dve godine kasnije ponovo preuzima vlast. Žena mu je Mara, ćerka srpskog despota Đurđa.",
+  "sources": [
+   "w-murad-ii"
+  ],
+  "consorts": [
+   "mara"
+  ],
+  "with": [
+   "djuradj"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "m",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mehmed-ii",
+  "name": "Mehmed II",
+  "native": "Fatih Sultan Mehmed",
+  "group": "sultan",
+  "no": 7,
+  "born": "1432.",
+  "died": "1481.",
+  "reign": [
+   [
+    1444,
+    1446
+   ],
+   [
+    1451,
+    1481
+   ]
+  ],
+  "father": "murad-ii",
+  "mother": "Huma-hatun",
+  "role": "7. osmanski sultan, zvani Osvajač",
+  "text": "Sa dvadeset i jednom godinom osvaja grad koji je odoleo desetinama opsada. Sebe zove i rimskim carem. Skuplja rukopise na grčkom i latinskom, a iz Venecije poziva slikara Đentilea Belinija da mu naslika portret. Portret i danas postoji.",
+  "sources": [
+   "w-mehmed-ii"
+  ],
+  "with": [
+   "mara",
+   "konstantin-xi",
+   "orban",
+   "konstantin-mihailovic"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "r",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "bajazit-ii",
+  "name": "Bajazit II",
+  "native": "II. Bayezid",
+  "group": "sultan",
+  "no": 8,
+  "born": "1447. ili 1448.",
+  "died": "1512.",
+  "reign": [
+   [
+    1481,
+    1512
+   ]
+  ],
+  "father": "mehmed-ii",
+  "mother": "Gulbahar-hatun",
+  "role": "8. osmanski sultan",
+  "text": "Španija 1492. proteruje Jevreje. Bajazit im otvara luke i naređuje namesnicima da ih lepo dočekaju. Španskom kralju se, kažu, smejao: osiromašio je svoju zemlju, a obogatio moju. Mnoge porodice su u Istanbulu govorile španski još vekovima.",
+  "sources": [
+   "w-bayezid-ii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "t",
+   "trim": "k",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "selim-i",
+  "name": "Selim I",
+  "native": "I. Selim",
+  "group": "sultan",
+  "no": 9,
+  "born": "1470.",
+  "died": "1520.",
+  "reign": [
+   [
+    1512,
+    1520
+   ]
+  ],
+  "father": "bajazit-ii",
+  "mother": "Gulbahar-hatun",
+  "role": "9. osmanski sultan, zvani Strogi",
+  "text": "Vlada samo osam godina, a carstvo poraste za više od dve trećine. Osvaja Siriju, Egipat i sveta mesta islama. Vojska ga se boji, veziri još više. A onda uveče piše pesme, i to na persijskom, jeziku svog najvećeg neprijatelja.",
+  "sources": [
+   "w-selim-i"
+  ],
+  "consorts": [
+   "hafsa"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "k",
+   "trim": "r",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "sulejman",
+  "name": "Sulejman I",
+  "native": "I. Süleyman, Kanuni",
+  "group": "sultan",
+  "no": 10,
+  "born": "1494.",
+  "died": "1566.",
+  "reign": [
+   [
+    1520,
+    1566
+   ]
+  ],
+  "father": "selim-i",
+  "mother": "hafsa",
+  "role": "10. osmanski sultan, Veličanstveni",
+  "text": "Vlada 46 godina, duže od svih. Evropa ga zove Veličanstveni, a njegovi Zakonodavac. Pod imenom Muhibi, onaj koji voli, piše ljubavne pesme. Umire u šatoru pod Sigetom. Mehmed-paša Sokolović smrt krije 48 dana, da se vojska ne raspadne.",
+  "sources": [
+   "w-suleiman-the-magnificent"
+  ],
+  "consorts": [
+   "hurem"
+  ],
+  "with": [
+   "sinan",
+   "sokolovic",
+   "mihrimah"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "selim-ii",
+  "name": "Selim II",
+  "native": "II. Selim",
+  "group": "sultan",
+  "no": 11,
+  "born": "1524.",
+  "died": "1574.",
+  "reign": [
+   [
+    1566,
+    1574
+   ]
+  ],
+  "father": "sulejman",
+  "mother": "hurem",
+  "role": "11. osmanski sultan, zvani Plavokosi",
+  "text": "Prvi sultan koji ne ide u rat. Državu vodi zet, veliki vezir Sokolović. Selim više voli poeziju, vino i društvo. Sinanu poverava džamiju u Jedrenu, najlepšu od svih. Umire pošto se oklizne na mermernom podu.",
+  "sources": [
+   "w-selim-ii"
+  ],
+  "consorts": [
+   "nurbanu"
+  ],
+  "with": [
+   "sokolovic",
+   "sinan"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "r",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "murad-iii",
+  "name": "Murat III",
+  "native": "III. Murad",
+  "group": "sultan",
+  "no": 12,
+  "born": "1546.",
+  "died": "1595.",
+  "reign": [
+   [
+    1574,
+    1595
+   ]
+  ],
+  "father": "selim-ii",
+  "mother": "nurbanu",
+  "role": "12. osmanski sultan",
+  "text": "Godinama je veran samo jednoj ženi, Safiji, na veliko nezadovoljstvo majke Nurbanu. Kasnije ih je u haremu bilo mnogo. Iz palate skoro da ne izlazi. U Topkapiju ostavlja odaju obloženu najlepšim izničkim pločicama, kraj fontane koja skriva razgovore.",
+  "sources": [
+   "w-murad-iii"
+  ],
+  "consorts": [
+   "safija"
+  ],
+  "with": [
+   "sokolovic"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "mehmed-iii",
+  "name": "Mehmed III",
+  "native": "III. Mehmed",
+  "group": "sultan",
+  "no": 13,
+  "born": "1566.",
+  "died": "1603.",
+  "reign": [
+   [
+    1595,
+    1603
+   ]
+  ],
+  "father": "murad-iii",
+  "mother": "safija",
+  "role": "13. osmanski sultan",
+  "text": "Čim stupi na presto, po surovom starom zakonu daje da se pogubi devetnaest braće. Grad tuguje za njima. Engleska kraljica Jelisaveta mu šalje čudo tehnike: orgulje sa satom, na kojima mehanički kosovi pevaju i mašu krilima.",
+  "sources": [
+   "w-mehmed-iii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "m",
+   "trim": "k",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "ahmed-i",
+  "name": "Ahmed I",
+  "native": "I. Ahmed",
+  "group": "sultan",
+  "no": 14,
+  "born": "1590.",
+  "died": "1617.",
+  "reign": [
+   [
+    1603,
+    1617
+   ]
+  ],
+  "father": "mehmed-iii",
+  "mother": "Handan-sultan",
+  "role": "14. osmanski sultan",
+  "text": "Na presto dolazi sa trinaest godina i prvi prekida običaj da novi sultan pobije braću. Gradi Plavu džamiju tačno naspram Aja Sofije. Ima šest minareta, a toliko je tada imala samo džamija u Meki. Zato je, kažu, u Meku poslao pare za sedmi.",
+  "sources": [
+   "w-ahmed-i"
+  ],
+  "consorts": [
+   "kosem"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mustafa-i",
+  "name": "Mustafa I",
+  "native": "I. Mustafa",
+  "group": "sultan",
+  "no": 15,
+  "born": "oko 1600.",
+  "died": "1639.",
+  "reign": [
+   [
+    1617,
+    1618
+   ],
+   [
+    1622,
+    1623
+   ]
+  ],
+  "father": "mehmed-iii",
+  "mother": "Halime-sultan",
+  "role": "15. osmanski sultan",
+  "text": "Godinama živi zatvoren u odajama palate, u strahu da će doći po njega. Kad ga izvedu na presto, vezirima skida turbane i čupa brade, a novčiće baca ribama i pticama. Dva puta ga proglašavaju sultanom i dva puta svrgavaju.",
+  "sources": [
+   "w-mustafa-i"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "w",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "osman-ii",
+  "name": "Osman II",
+  "native": "II. Osman, Genç Osman",
+  "group": "sultan",
+  "no": 16,
+  "born": "1604.",
+  "died": "1622.",
+  "reign": [
+   [
+    1618,
+    1622
+   ]
+  ],
+  "father": "ahmed-i",
+  "mother": "Mahfiruz-hatun",
+  "role": "16. osmanski sultan, zvani Mladi",
+  "text": "Sultan sa trinaest godina, mrtav sa sedamnaest. Posle neuspelog rata sa Poljskom okrivljuje janičare i sprema se da stvori novu vojsku. Oni to saznaju. Odvode ga u tvrđavu Jedikule i dave. Prvi put vojska ubija svog sultana.",
+  "sources": [
+   "w-osman-ii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 0,
+   "robe": "r",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "murad-iv",
+  "name": "Murat IV",
+  "native": "IV. Murad",
+  "group": "sultan",
+  "no": 17,
+  "born": "1612.",
+  "died": "1640.",
+  "reign": [
+   [
+    1623,
+    1640
+   ]
+  ],
+  "father": "ahmed-i",
+  "mother": "kosem",
+  "role": "17. osmanski sultan",
+  "text": "Kao dete vlada pod majkom Kosem. Kad poraste, uzima vlast gvozdenom rukom. Zabranjuje duvan, zatvara kafane, a kazna je smrt. Svojevremeno je i sam voleo vino. Umire sa 27 godina, a za sobom ostavlja red i strah.",
+  "sources": [
+   "w-murad-iv"
+  ],
+  "with": [
+   "hezarfen"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "r",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "ibrahim",
+  "name": "Ibrahim",
+  "native": "İbrahim",
+  "group": "sultan",
+  "no": 18,
+  "born": "1617.",
+  "died": "1648.",
+  "reign": [
+   [
+    1640,
+    1648
+   ]
+  ],
+  "father": "ahmed-i",
+  "mother": "kosem",
+  "role": "18. osmanski sultan, zvani Ludi",
+  "text": "Odrasta zatvoren, u strahu da će ga pogubiti kao i braću. Kad postane sultan, troši bez mere. Jednu sobu je dao da oblože samurovim i risovim krznom. Svrgnut je i ubijen, a na presto seda njegov šestogodišnji sin.",
+  "sources": [
+   "w-ibrahim-of-the-ottoman-empire"
+  ],
+  "consorts": [
+   "turhan"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "m",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mehmed-iv",
+  "name": "Mehmed IV",
+  "native": "IV. Mehmed",
+  "group": "sultan",
+  "no": 19,
+  "born": "1642.",
+  "died": "1693.",
+  "reign": [
+   [
+    1648,
+    1687
+   ]
+  ],
+  "father": "ibrahim",
+  "mother": "turhan",
+  "role": "19. osmanski sultan, zvani Lovac",
+  "text": "Postaje sultan sa šest godina i vlada skoro četrdeset. Najviše voli lov, pa ga i zovu Lovac. Dok on lovi, državu vode veziri iz porodice Ćuprilić. Godine 1683. njegova vojska opseda Beč i doživljava poraz od kog se carstvo nije oporavilo.",
+  "sources": [
+   "w-mehmed-iv"
+  ],
+  "consorts": [
+   "gulnus"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "t",
+   "trim": "k",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "sulejman-ii",
+  "name": "Sulejman II",
+  "native": "II. Süleyman",
+  "group": "sultan",
+  "no": 20,
+  "born": "1642.",
+  "died": "1691.",
+  "reign": [
+   [
+    1687,
+    1691
+   ]
+  ],
+  "father": "ibrahim",
+  "mother": "Dilašub-sultan",
+  "role": "20. osmanski sultan",
+  "text": "Skoro četrdeset godina proveo je zatvoren u palati. Kad su došli da mu kažu da je sultan, mislio je da je došao dželat. Tražio je samo da se pomoli pre smrti. Vladao je četiri godine, skroman i bolestan, ali je vratio Beograd.",
+  "sources": [
+   "w-suleiman-ii-of-the-ottoman-empire"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "w",
+   "trim": "k",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "ahmed-ii",
+  "name": "Ahmed II",
+  "native": "II. Ahmed",
+  "group": "sultan",
+  "no": 21,
+  "born": "1643.",
+  "died": "1695.",
+  "reign": [
+   [
+    1691,
+    1695
+   ]
+  ],
+  "father": "ibrahim",
+  "mother": "Muazez-sultan",
+  "role": "21. osmanski sultan",
+  "text": "U palatnim odajama za prinčeve, takozvanom kavezu, čeka 43 godine. Na presto dolazi kad mu je skoro pedeset, bez ikakvog iskustva sa svetom napolju. Iste godine vojska gubi veliku bitku kod Slankamena, na Dunavu.",
+  "sources": [
+   "w-ahmed-ii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "m",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mustafa-ii",
+  "name": "Mustafa II",
+  "native": "II. Mustafa",
+  "group": "sultan",
+  "no": 22,
+  "born": "1664.",
+  "died": "1703.",
+  "reign": [
+   [
+    1695,
+    1703
+   ]
+  ],
+  "father": "mehmed-iv",
+  "mother": "gulnus",
+  "role": "22. osmanski sultan",
+  "text": "Poslednji sultan koji lično predvodi vojsku. Kod Sente 1697, na Tisi, gubi i bitku i velikog vezira. Dve godine kasnije mir se potpisuje u Sremskim Karlovcima. Da bi sve strane ušle istovremeno, tamo je, priča se, sagrađena kuća sa četvora vrata.",
+  "sources": [
+   "w-mustafa-ii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "ahmed-iii",
+  "name": "Ahmed III",
+  "native": "III. Ahmed",
+  "group": "sultan",
+  "no": 23,
+  "born": "1673.",
+  "died": "1736.",
+  "reign": [
+   [
+    1703,
+    1730
+   ]
+  ],
+  "father": "mehmed-iv",
+  "mother": "gulnus",
+  "role": "23. osmanski sultan, sultan doba lala",
+  "text": "Grad ludi za lalama, a bogati se takmiče čiji je vrt lepši. Otvara se prva štamparija koja sme da štampa na turskom. Onda 1730. bivši janičar Patrona Halil digne pobunu. Sultan se povlači, a sa njim i doba lala.",
+  "sources": [
+   "w-ahmed-iii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "r",
+   "trim": "t",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "mahmud-i",
+  "name": "Mahmud I",
+  "native": "I. Mahmud",
+  "group": "sultan",
+  "no": 24,
+  "born": "1696.",
+  "died": "1754.",
+  "reign": [
+   [
+    1730,
+    1754
+   ]
+  ],
+  "father": "mustafa-ii",
+  "mother": "Saliha-sultan",
+  "role": "24. osmanski sultan",
+  "text": "Dolazi na vlast u pobuni, a zatim mirno upokorava pobunjenike. Voli knjige: otvara biblioteku u Aja Sofiji sa četiri hiljade rukopisa i dolazi tamo da sluša čitanje. Umire na konju, vraćajući se sa molitve.",
+  "sources": [
+   "w-mahmud-i"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "osman-iii",
+  "name": "Osman III",
+  "native": "III. Osman",
+  "group": "sultan",
+  "no": 25,
+  "born": "1699.",
+  "died": "1757.",
+  "reign": [
+   [
+    1754,
+    1757
+   ]
+  ],
+  "father": "mustafa-ii",
+  "mother": "Šehsuvar-sultan",
+  "role": "25. osmanski sultan",
+  "text": "Pola veka je proveo u kavezu, u tišini. Kad je postao sultan, muziku nije podnosio, pa je iz palate oterao sve svirače. Vladao je tri godine i u tom vremenu nekoliko puta menjao velikog vezira.",
+  "sources": [
+   "w-osman-iii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "m",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mustafa-iii",
+  "name": "Mustafa III",
+  "native": "III. Mustafa",
+  "group": "sultan",
+  "no": 26,
+  "born": "1717.",
+  "died": "1774.",
+  "reign": [
+   [
+    1757,
+    1774
+   ]
+  ],
+  "father": "ahmed-iii",
+  "mother": "Mihrišah-kadin",
+  "role": "26. osmanski sultan",
+  "text": "Zemljotres 1766. ruši Fatihovu džamiju. Mustafa je gradi iznova, od temelja. Divi se pruskom kralju Fridrihu i hteo bi vojsku kao njegovu. Ipak ulazi u rat sa Rusijom i gubi. Piše tužne stihove o svetu koji se raspada.",
+  "sources": [
+   "w-mustafa-iii"
+  ],
+  "consorts": [
+   "mihrisah"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "abdul-hamid-i",
+  "name": "Abdul Hamid I",
+  "native": "I. Abdülhamid",
+  "group": "sultan",
+  "no": 27,
+  "born": "1725.",
+  "died": "1789.",
+  "reign": [
+   [
+    1774,
+    1789
+   ]
+  ],
+  "father": "ahmed-iii",
+  "mother": "Rabija Šermi",
+  "role": "27. osmanski sultan",
+  "text": "Kada 1782. gori Istanbul, stari sultan lično izlazi na ulice i komanduje vatrogascima. Narod ga zbog dobrote zove svecem. Ali države se ne brane samo dobrotom: gubi Krim, a vest o još jednom porazu dotuče ga.",
+  "sources": [
+   "w-abdul-hamid-i"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "selim-iii",
+  "name": "Selim III",
+  "native": "III. Selim",
+  "group": "sultan",
+  "no": 28,
+  "born": "1761.",
+  "died": "1808.",
+  "reign": [
+   [
+    1789,
+    1807
+   ]
+  ],
+  "father": "mustafa-iii",
+  "mother": "mihrisah",
+  "role": "28. osmanski sultan, kompozitor",
+  "text": "Komponuje muziku koja se i danas svira. Osniva novu vojsku po evropskom uzoru, a janičari u tome vide svoj kraj. Svrgavaju ga. Godinu dana kasnije, dok pristalice provaljuju u palatu da ga oslobode, ubijaju ga po naređenju rođaka.",
+  "sources": [
+   "w-selim-iii"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "r",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mustafa-iv",
+  "name": "Mustafa IV",
+  "native": "IV. Mustafa",
+  "group": "sultan",
+  "no": 29,
+  "born": "1779.",
+  "died": "1808.",
+  "reign": [
+   [
+    1807,
+    1808
+   ]
+  ],
+  "father": "abdul-hamid-i",
+  "mother": "Sinepever-sultan",
+  "role": "29. osmanski sultan",
+  "text": "Da bi ostao na prestolu, naređuje da se ubiju poslednja dva muška člana dinastije: rođak Selim i brat Mahmud. Selim strada, Mahmud umakne. Nekoliko meseci kasnije strada i Mustafa. Od cele osmanske loze ostaje jedan jedini muškarac.",
+  "sources": [
+   "w-mustafa-iv"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 1,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mahmud-ii",
+  "name": "Mahmud II",
+  "native": "II. Mahmud",
+  "group": "sultan",
+  "no": 30,
+  "born": "1785.",
+  "died": "1839.",
+  "reign": [
+   [
+    1808,
+    1839
+   ]
+  ],
+  "father": "abdul-hamid-i",
+  "mother": "Nakšidil-sultan",
+  "role": "30. osmanski sultan, reformator",
+  "text": "Život mu spasava sluškinja Dževri. Ubicama u oči baca pepeo, a princ beži preko krova. Osamnaest godina čeka, pa 1826. za jedan dan ukida janičare. Uvodi fes umesto turbana, novine i školu za lekare.",
+  "sources": [
+   "w-mahmud-ii"
+  ],
+  "consorts": [
+   "bezmialem"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 2,
+   "robe": "k",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "abdul-medzid-i",
+  "name": "Abdul Medžid I",
+  "native": "I. Abdülmecid",
+  "group": "sultan",
+  "no": 31,
+  "born": "1823.",
+  "died": "1861.",
+  "reign": [
+   [
+    1839,
+    1861
+   ]
+  ],
+  "father": "mahmud-ii",
+  "mother": "bezmialem",
+  "role": "31. osmanski sultan",
+  "text": "Sa šesnaest godina proglašava da su svi podanici, bez obzira na veru, jednaki pred zakonom. Topkapi mu je star i mračan, pa gradi Dolmabahče, palatu po evropskoj modi. Poziva i braću Fosati da poprave Aja Sofiju.",
+  "sources": [
+   "w-abdulmejid-i"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 1,
+   "robe": "k",
+   "trim": "t",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "abdul-aziz",
+  "name": "Abdul Aziz",
+  "native": "Abdülaziz",
+  "group": "sultan",
+  "no": 32,
+  "born": "1830.",
+  "died": "1876.",
+  "reign": [
+   [
+    1861,
+    1876
+   ]
+  ],
+  "father": "mahmud-ii",
+  "mother": "pertevnijal",
+  "role": "32. osmanski sultan",
+  "text": "Prvi sultan koji u Evropu ide kao gost, a ne sa vojskom. U leto 1867. obilazi Pariz, London i Beč, a kraljica Viktorija mu dodeljuje orden podvezice. Vozio se posebnim vagonom, koji i danas stoji u muzeju u Istanbulu.",
+  "sources": [
+   "w-abdulaziz"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 2,
+   "robe": "m",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "murad-v",
+  "name": "Murat V",
+  "native": "V. Murad",
+  "group": "sultan",
+  "no": 33,
+  "born": "1840.",
+  "died": "1904.",
+  "reign": [
+   [
+    1876,
+    1876
+   ]
+  ],
+  "father": "abdul-medzid-i",
+  "mother": "Ševkefza-sultan",
+  "role": "33. osmanski sultan",
+  "text": "Sultan samo 93 dana, najkraće od svih. Obrazovan i osetljiv, slomi se pod pritiskom i brat ga zameni na prestolu. Ostatak života, 28 godina, provodi zatvoren u palati Čiragan, gde svira klavir i komponuje.",
+  "sources": [
+   "w-murad-v"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 1,
+   "robe": "t",
+   "trim": "k",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "abdul-hamid-ii",
+  "name": "Abdul Hamid II",
+  "native": "II. Abdülhamid",
+  "group": "sultan",
+  "no": 34,
+  "born": "1842.",
+  "died": "1918.",
+  "reign": [
+   [
+    1876,
+    1909
+   ]
+  ],
+  "father": "abdul-medzid-i",
+  "mother": "Tirimužgan-kadin",
+  "role": "34. osmanski sultan",
+  "text": "Poslednji sultan koji je zaista vladao. Stalno strahuje od zavere. Omiljena knjiga su mu priče o Šerloku Holmsu, pa Konanu Dojlu 1907. dodeljuje orden. Bio je i odličan stolar i sam je pravio nameštaj.",
+  "sources": [
+   "w-abdul-hamid-ii"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 2,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mehmed-v",
+  "name": "Mehmed V Rešad",
+  "native": "V. Mehmed Reşad",
+  "group": "sultan",
+  "no": 35,
+  "born": "1844.",
+  "died": "1918.",
+  "reign": [
+   [
+    1909,
+    1918
+   ]
+  ],
+  "father": "abdul-medzid-i",
+  "mother": "Gulčemal-kadin",
+  "role": "35. osmanski sultan",
+  "text": "Decenijama je živeo zatvoren, pod nadzorom brata. Na presto dolazi sa 64 godine, blag i bolešljiv, dok sve odluke donose mladi oficiri. Oni uvode carstvo u Prvi svetski rat. Umire četiri meseca pre poraza.",
+  "sources": [
+   "w-mehmed-v"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mehmed-vi",
+  "name": "Mehmed VI Vahidedin",
+  "native": "VI. Mehmed Vahideddin",
+  "group": "sultan",
+  "no": 36,
+  "born": "1861.",
+  "died": "1926.",
+  "reign": [
+   [
+    1918,
+    1922
+   ]
+  ],
+  "father": "abdul-medzid-i",
+  "mother": "Gulistu-kadin",
+  "role": "36. osmanski sultan, poslednji sultan",
+  "text": "Prvog novembra 1922. nova vlada u Ankari ukida sultanat. Dve nedelje kasnije sultan sa sinom i nekoliko slugu izlazi iz palate i ukrcava se na britanski ratni brod. Na pitanje kuda želi, nema odgovor. Šest vekova dinastije završava se na Malti.",
+  "sources": [
+   "w-mehmed-vi"
+  ],
+  "with": [
+   "ataturk"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 1,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "abdul-medzid-ii",
+  "name": "Abdul Medžid II",
+  "native": "II. Abdülmecid",
+  "group": "dinastija",
+  "role": "poslednji kalif",
+  "born": "1868.",
+  "died": "1944.",
+  "text": "Nije sultan, samo kalif, verski poglavar. I to kratko: 1924. republika ukida i kalifat, a cela porodica mora iz zemlje. Bio je ozbiljan slikar. Umro je u Parizu.",
+  "sources": [
+   "w-abdulmejid-ii"
+  ],
+  "father": "abdul-aziz",
+  "with": [
+   "ataturk"
+  ],
+  "look": {
+   "hat": "fez",
+   "beard": 2,
+   "robe": "m",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "nilufer",
+  "name": "Nilufer-hatun",
+  "native": "Nilüfer Hatun",
+  "group": "zene",
+  "role": "žena sultana Orhana, majka Murata I",
+  "born": null,
+  "died": "oko 1383.",
+  "text": "Po predanju je bila Vizantinka Holofira, nevesta oteta sa svadbe u Biledžiku. Istoričari misle da su se tu pomešale dve različite žene. Sigurno je samo da je bila majka Murata Prvog i da se o njoj pričalo sa poštovanjem.",
+  "sources": [
+   "w-nilufer-hatun"
+  ],
+  "tag": "Predanje",
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "l",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "hafsa",
+  "name": "Hafsa-sultan",
+  "native": "Hafsa Sultan",
+  "group": "zene",
+  "role": "majka Sulejmana Veličanstvenog",
+  "born": null,
+  "died": "1534.",
+  "text": "Prva majka sultana čije se ime pominje sa titulom valide. Dok je Sulejman mlad princ u Manisi, ona je uz njega i vodi njegov dvor. Kad on postane sultan, njena reč se u palati sluša odmah posle njegove.",
+  "sources": [
+   "w-hafsa-sultan"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "hurem",
+  "name": "Hurem-sultan",
+  "native": "Hürrem Sultan, Roxelana",
+  "group": "zene",
+  "role": "žena Sulejmana Veličanstvenog",
+  "born": "oko 1504.",
+  "died": "1558.",
+  "text": "Devojka iz Rutenije, današnje Ukrajine, dovedena kao robinja. Ime Hurem znači vesela. Sulejman učini nečuveno: oslobodi je i venča se sa njom. Kad je na pohodu, pišu jedno drugom pisma puna ljubavi, ali i vesti šta se sprema u gradu.",
+  "sources": [
+   "w-hurrem-sultan"
+  ],
+  "with": [
+   "sulejman",
+   "mihrimah",
+   "sinan"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "r",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mihrimah",
+  "name": "Mihrimah-sultan",
+  "native": "Mihrimah Sultan",
+  "group": "zene",
+  "role": "ćerka Sulejmana i Hurem",
+  "born": "1522.",
+  "died": "1578.",
+  "text": "Pre udaje za Rustem-pašu neprijatelji pričaju da je mladoženja gubav. Lekar mu na košulji nađe vaš, a gubavce, veruje se, vaši izbegavaju. Znači, zdrav je, i svadba može! Sinan je za Mihrimah sagradio dve džamije.",
+  "sources": [
+   "w-mihrimah-sultan-daughter-of-suleiman-i"
+  ],
+  "father": "sulejman",
+  "mother": "hurem",
+  "with": [
+   "sinan",
+   "sulejman"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "k",
+   "trim": "t",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "nurbanu",
+  "name": "Nurbanu-sultan",
+  "native": "Nurbanu Sultan",
+  "group": "zene",
+  "role": "žena Selima II, majka Murata III",
+  "born": "oko 1525.",
+  "died": "1583.",
+  "text": "Verovatno je bila Venecijanka, mada neki istoričari misle Grkinja. Kad Selim iznenada umre, ona dvanaest dana skriva njegovu smrt, sve dok joj sin ne stigne na presto. Iz harema se dopisuje sa Venecijom.",
+  "sources": [
+   "w-nurbanu-sultan"
+  ],
+  "with": [
+   "selim-ii"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "m",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "safija",
+  "name": "Safija-sultan",
+  "native": "Safiye Sultan",
+  "group": "zene",
+  "role": "majka Mehmeda III",
+  "born": "oko 1550.",
+  "died": "posle 1619.",
+  "text": "Poreklom Albanka. Piše se sa engleskom kraljicom Jelisavetom, a kraljica joj na poklon šalje kočiju. Na iznenađenje celog grada, Safija se njome vozi po Istanbulu. Počinje i gradnju Nove džamije u Eminonuu.",
+  "sources": [
+   "w-safiye-sultan-wife-of-murad-iii"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "t",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "kosem",
+  "name": "Kosem-sultan",
+  "native": "Kösem Sultan",
+  "group": "zene",
+  "role": "majka Murata IV i Ibrahima",
+  "born": "oko 1589.",
+  "died": "1651.",
+  "text": "Najmoćnija žena u istoriji carstva. Žena je jednog sultana, majka dvojice i baka trećeg. Iza zavese vodi državu za maloletnog sina, pa i za unuka. Kad nije htela da prepusti vlast snaji Turhan, udavljena je u palati.",
+  "sources": [
+   "w-kosem-sultan"
+  ],
+  "with": [
+   "ahmed-i",
+   "turhan"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "r",
+   "trim": "t",
+   "bg": "l"
+  }
+ },
+ {
+  "id": "turhan",
+  "name": "Turhan-sultan",
+  "native": "Turhan Hatice Sultan",
+  "group": "zene",
+  "role": "majka Mehmeda IV",
+  "born": "oko 1627.",
+  "died": "1683.",
+  "text": "U palatu stiže kao devojčica, robinja iz Rusije. Sa dvadesetak godina vlada umesto šestogodišnjeg sina. Pobeđuje svekrvu Kosem, pa vlast mudro predaje velikom veziru Ćupriliću. Završava Novu džamiju, koju je Safija započela pre više od pola veka.",
+  "sources": [
+   "w-turhan-sultan"
+  ],
+  "with": [
+   "kosem"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "k",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "gulnus",
+  "name": "Gulnuš-sultan",
+  "native": "Gülnuş Sultan",
+  "group": "zene",
+  "role": "majka Mustafe II i Ahmeda III",
+  "born": "1642.",
+  "died": "1715.",
+  "text": "Rođena je na Kritu kao Evmanija, ćerka pravoslavnog sveštenika. Odvedena je u ropstvo, a završila kao majka dvojice sultana. Njena džamija stoji u Uskudaru, na azijskoj obali.",
+  "sources": [
+   "w-gulnus-sultan"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "l",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mihrisah",
+  "name": "Mihrišah-sultan",
+  "native": "Mihrişah Sultan",
+  "group": "zene",
+  "role": "majka Selima III",
+  "born": "oko 1745.",
+  "died": "1805.",
+  "text": "Poreklom iz Gruzije. Podržava sina u reformama, a u kvartu Ejup ostavlja narodnu kuhinju za siromašne. Kuhinja radi i danas, više od dva veka kasnije.",
+  "sources": [
+   "w-mihrisah-sultan-mother-of-selim-iii"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "bezmialem",
+  "name": "Bezmialem-sultan",
+  "native": "Bezmiâlem Sultan",
+  "group": "zene",
+  "role": "majka Abdul Medžida I",
+  "born": "oko 1807.",
+  "died": "1853.",
+  "text": "Otvara školu i bolnicu za siromašne, a obe postoje i danas. Zbog toga je pamte više nego mnoge sultane. Njena džamija stoji tik uz palatu Dolmabahče.",
+  "sources": [
+   "w-bezmialem-sultan"
+  ],
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "m",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "pertevnijal",
+  "name": "Pertevnijal-sultan",
+  "native": "Pertevniyal Sultan",
+  "group": "zene",
+  "role": "majka Abdul Aziza",
+  "born": "oko 1812.",
+  "died": "1883.",
+  "text": "Kada 1868. u goste dođe francuska carica Evgenija, sultan je povede pod ruku pravo kod majke u harem. Pertevnijal je, priča se, caricu dočekala šamarom. Jedva je izbegnut diplomatski skandal.",
+  "sources": [
+   "w-pertevniyal-sultan"
+  ],
+  "tag": "Priča sa dvora",
+  "look": {
+   "hat": "veil",
+   "beard": 0,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "konstantin",
+  "name": "Konstantin Veliki",
+  "native": "Flavius Valerius Constantinus",
+  "group": "licnosti",
+  "role": "rimski car, osnivač Konstantinopolja",
+  "born": "272.",
+  "died": "337.",
+  "text": "Rođen je u Naisu, današnjem Nišu. Od starog Vizantiona pravi novu prestonicu i svečano je otvara 11. maja 330. Iz celog carstva dovlači stubove i kipove. Sebi podiže stub od porfira, a na vrh stavlja svoj kip. Stub i danas stoji.",
+  "sources": [
+   "w-constantine-the-great",
+   "w-column-of-constantine"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p",
+   "halo": true
+  }
+ },
+ {
+  "id": "justinijan",
+  "name": "Justinijan I",
+  "native": "Iustinianus",
+  "group": "licnosti",
+  "role": "vizantijski car, 527. do 565.",
+  "born": "482.",
+  "died": "565.",
+  "text": "Rođen je u selu Taurezijumu, blizu današnjeg Skoplja, u seljačkoj porodici. Latinski mu je bio maternji jezik. Zovu ga car koji ne spava. Uredio je rimsko pravo, na kome i danas počivaju mnogi zakoni, i sagradio Aju Sofiju.",
+  "sources": [
+   "w-justinian-i"
+  ],
+  "with": [
+   "teodora"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "r",
+   "trim": "w",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "teodora",
+  "name": "Teodora",
+  "native": "Theodora",
+  "group": "licnosti",
+  "role": "vizantijska carica",
+  "born": "oko 500.",
+  "died": "548.",
+  "text": "Otac joj je čuvao medvede na hipodromu, a ona je bila glumica. Zakon je branio da se plemić oženi glumicom, pa je zakon promenjen. Kao carica, brani prava žena i u pobuni Nika ne pristaje na bekstvo.",
+  "sources": [
+   "w-theodora-wife-of-justinian-i"
+  ],
+  "with": [
+   "justinijan"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "t",
+   "trim": "r",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "konstantin-xi",
+  "name": "Konstantin XI Dragaš",
+  "native": "Konstantinos Palaiologos",
+  "group": "licnosti",
+  "role": "poslednji vizantijski car",
+  "born": "1405.",
+  "died": "1453.",
+  "text": "Majka mu je Jelena, ćerka srpskog gospodina Konstantina Dejanovića. Poslednjeg jutra skida carske oznake i ulazi u borbu na bedemu. Telo nikad nije pouzdano pronađeno. Zato legenda kaže da car od mermera spava ispod Zlatne kapije i čeka.",
+  "sources": [
+   "w-constantine-xi-palaiologos"
+  ],
+  "with": [
+   "mehmed-ii",
+   "jelena-dragas"
+  ],
+  "tag": "Istorija i legenda",
+  "look": {
+   "hat": "crown",
+   "beard": 1,
+   "robe": "k",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "orban",
+  "name": "Orban",
+  "native": "Orbán",
+  "group": "licnosti",
+  "role": "livac topova",
+  "born": null,
+  "died": "1453.",
+  "text": "Majstor iz Ugarske prvo nudi topove vizantijskom caru. Car nema para. Orban zato ode kod Mehmeda i kaže da može da izlije top koji bi srušio i zidine Vavilona. Vukla su ga desetine volova.",
+  "sources": [
+   "w-orban",
+   "w-fall-of-constantinople"
+  ],
+  "with": [
+   "mehmed-ii",
+   "konstantin-xi"
+  ],
+  "look": {
+   "hat": "hood",
+   "beard": 1,
+   "robe": "m",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "sinan",
+  "name": "Mimar Sinan",
+  "native": "Mimar Koca Sinan",
+  "group": "licnosti",
+  "role": "glavni carski arhitekta",
+  "born": "oko 1490.",
+  "died": "1588.",
+  "text": "Dete iz hrišćanske porodice, odveden u janičare. Na pohodima gradi mostove, a arhitekta postaje tek sa skoro pedeset. Onda za pola veka podigne preko tri stotine građevina. Sam kaže: Šehzade je delo šegrta, Sulejmanija kalfe, a Selimija majstora.",
+  "sources": [
+   "w-mimar-sinan"
+  ],
+  "with": [
+   "sulejman",
+   "sokolovic",
+   "hurem"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "hezarfen",
+  "name": "Hezarfen Ahmed Čelebi",
+  "native": "Hezârfen Ahmed Çelebi",
+  "group": "licnosti",
+  "role": "učenjak koji je, kažu, poleteo",
+  "born": "oko 1609.",
+  "died": "oko 1640.",
+  "text": "Evlija Čelebija piše da je Hezarfen sa krilima skočio sa kule Galata i sleteo u Uskudar, na drugoj strani Bosfora. Sultan mu dade kesu zlata, pa ga ipak protera, jer takav čovek može sve. To je jedini izvor, pa istoričari sumnjaju.",
+  "sources": [
+   "w-hezarfen-ahmed-celebi"
+  ],
+  "with": [
+   "murad-iv"
+  ],
+  "tag": "Legenda",
+  "look": {
+   "hat": "turban",
+   "beard": 1,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "ataturk",
+  "name": "Mustafa Kemal Ataturk",
+  "native": "Mustafa Kemal Atatürk",
+  "group": "licnosti",
+  "role": "osnivač i prvi predsednik Republike Turske",
+  "born": "1881.",
+  "died": "1938.",
+  "text": "Rođen je u Solunu. Posle Prvog svetskog rata predvodi borbu za nezavisnost i 1923. proglašava republiku. Uvodi latinicu i lično sa tablom i kredom ide od grada do grada. Umire u palati Dolmabahče, 10. novembra u 9 i 5.",
+  "sources": [
+   "w-mustafa-kemal-ataturk"
+  ],
+  "with": [
+   "mehmed-vi",
+   "abdul-medzid-ii"
+  ],
+  "look": {
+   "hat": "bare",
+   "beard": 0,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "milutin",
+  "name": "Kralj Milutin",
+  "native": "Stefan Uroš II Milutin",
+  "group": "srbija",
+  "role": "srpski kralj, 1282. do 1321.",
+  "born": "oko 1253.",
+  "died": "1321.",
+  "text": "Toliko je jak da mu Vizantija za mir nudi carevu ćerku. U Carigradu gradi bolnicu. Ko bi pomislio da će kralj iz Raške imati bolnicu usred carskog grada! Podigao je i Gračanicu.",
+  "sources": [
+   "w-sr-стефан-милутин"
+  ],
+  "with": [
+   "simonida",
+   "stefan-decanski"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 2,
+   "robe": "r",
+   "trim": "w",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "simonida",
+  "name": "Simonida",
+  "native": "Simonis Paleologina",
+  "group": "srbija",
+  "role": "vizantijska princeza, srpska kraljica",
+  "born": "1294.",
+  "died": "posle 1345.",
+  "text": "Sa pet godina udata je za kralja Milutina, koji je mogao da joj bude deda. Carigradska crkva se bunila. Kao odrasla je jednom pokušala da ostane u manastiru, ali su je vratili u Srbiju. Posle Milutinove smrti vraća se u Carigrad i postaje monahinja.",
+  "sources": [
+   "w-sr-симонида-палеолог",
+   "w-simonida"
+  ],
+  "with": [
+   "milutin"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "k",
+   "trim": "r",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "stefan-decanski",
+  "name": "Stefan Dečanski",
+  "native": "Stefan Uroš III",
+  "group": "srbija",
+  "role": "srpski kralj, 1322. do 1331.",
+  "born": "oko 1276.",
+  "died": "1331.",
+  "text": "Pobuni se protiv oca Milutina i izgubi. Otac ga daje oslepiti i šalje u Carigrad, u manastir Pantokrator, na sedam godina. Kad se vrati i Milutin umre, skida zavoj sa očiju i objavi da mu je sveti Nikola vratio vid.",
+  "sources": [
+   "w-sr-стефан-дечански"
+  ],
+  "with": [
+   "milutin"
+  ],
+  "tag": "Istorija i predanje",
+  "look": {
+   "hat": "crown",
+   "beard": 2,
+   "robe": "t",
+   "trim": "w",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "olivera",
+  "name": "Olivera Lazarević",
+  "native": "Olivera Despina Hatun",
+  "group": "srbija",
+  "role": "kćerka kneza Lazara, žena Bajazita I",
+  "born": "oko 1373.",
+  "died": "posle 1444.",
+  "text": "Posle Kosova, 1390, udata je za Bajazita, sina sultana poginulog u toj bici. Tako je porodica kupila mir. Posle bitke kod Ankare pada u Timurovo ropstvo zajedno sa mužem. Kad se oslobodi, živi u Beogradu, kod brata, despota Stefana.",
+  "sources": [
+   "w-sr-оливера-лазаревић",
+   "w-olivera-despina"
+  ],
+  "with": [
+   "bajazit-i",
+   "stefan-lazarevic"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "t",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "stefan-lazarevic",
+  "name": "Despot Stefan Lazarević",
+  "native": "Stefan Lazarević",
+  "group": "srbija",
+  "role": "srpski despot",
+  "born": "1377.",
+  "died": "1427.",
+  "text": "Kao osmanski vazal, kod Ankare 1402. bori se tako da zadivi i pobednika Timura. Na povratku, u Carigradu, dobija titulu despota. Onda Beograd pretvara u prestonicu.",
+  "sources": [
+   "w-sr-стефан-лазаревић"
+  ],
+  "with": [
+   "olivera",
+   "bajazit-i"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 1,
+   "robe": "k",
+   "trim": "r",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "jelena-dragas",
+  "name": "Jelena Dragaš",
+  "native": "Helena Dragaš",
+  "group": "srbija",
+  "role": "vizantijska carica srpskog porekla",
+  "born": "oko 1372.",
+  "died": "1450.",
+  "text": "Ćerka srpskog velmože Konstantina Dejanovića i žena cara Manojla II. Dva sina su joj bili poslednja dva cara, a njihov savetnik bila je ona. Konstantin je jedini uzeo i njeno prezime, Dragaš. Umrla je tri godine pre pada grada.",
+  "sources": [
+   "w-sr-јелена-драгаш"
+  ],
+  "with": [
+   "konstantin-xi"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "m",
+   "trim": "r",
+   "bg": "l",
+   "halo": true
+  }
+ },
+ {
+  "id": "djuradj",
+  "name": "Despot Đurađ Branković",
+  "native": "Đurađ Branković",
+  "group": "srbija",
+  "role": "srpski despot, 1427. do 1456.",
+  "born": "oko 1377.",
+  "died": "1456.",
+  "text": "Ćerku Maru daje sultanu Muratu, ali to ne spasava Smederevo. Pomagao je i popravku carigradskih bedema; na zidu su ostala dva natpisa sa njegovim imenom. Nekoliko godina kasnije morao je sultanu da pošalje odred za opsadu istog tog grada.",
+  "sources": [
+   "w-sr-ђурађ-бранковић"
+  ],
+  "with": [
+   "mara",
+   "murad-ii"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 2,
+   "robe": "m",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "mara",
+  "name": "Mara Branković",
+  "native": "Mara Hatun",
+  "group": "srbija",
+  "role": "kćerka despota Đurđa, žena Murata II",
+  "born": "oko 1416.",
+  "died": "1487.",
+  "text": "Sultanija, ali ostaje hrišćanka. Pastorak Mehmed Osvajač zove je majkom i sluša njen savet. Živi u Ježevu, danas u Grčkoj. Kod nje svraćaju poslanici iz Venecije i monasi sa Svete Gore, jer se zna: Mara može do sultana.",
+  "sources": [
+   "w-sr-мара-бранковић",
+   "w-mara-brankovic"
+  ],
+  "with": [
+   "murad-ii",
+   "mehmed-ii",
+   "djuradj"
+  ],
+  "look": {
+   "hat": "crown",
+   "beard": 0,
+   "robe": "k",
+   "trim": "w",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "konstantin-mihailovic",
+  "name": "Konstantin Mihailović",
+  "native": "Konstantin iz Ostrovice",
+  "group": "srbija",
+  "role": "pisac Janičarovih uspomena",
+  "born": "oko 1435.",
+  "died": "posle 1501.",
+  "text": "Rođen je blizu rudarskog grada Novog Brda. Pod Carigrad 1453. dolazi u srpskom odredu, protiv svoje volje. Dve godine kasnije pada Novo Brdo i odvode ga u janičare. Kasnije se oslobodi i napiše knjigu o svemu što je video.",
+  "sources": [
+   "w-sr-константин-михаиловић",
+   "w-konstantin-mihailovic"
+  ],
+  "with": [
+   "mehmed-ii"
+  ],
+  "look": {
+   "hat": "janissary",
+   "beard": 1,
+   "robe": "k",
+   "trim": "r",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "sokolovic",
+  "name": "Mehmed-paša Sokolović",
+  "native": "Sokollu Mehmed Paşa",
+  "group": "srbija",
+  "role": "veliki vezir trojice sultana",
+  "born": "oko 1505.",
+  "died": "1579.",
+  "text": "Rođen je kao Bajica Nenadić u selu Sokolovići kod Rudog. Odveden u danku u krvi, stiže do velikog vezira i petnaest godina drži carstvo. U rodnom kraju podiže most na Drini. Ubio ga je u Istanbulu čovek prerušen u derviša.",
+  "sources": [
+   "w-sr-мехмед-паша-соколовић",
+   "w-sokollu-mehmed-pasha"
+  ],
+  "with": [
+   "sulejman",
+   "selim-ii",
+   "murad-iii",
+   "sinan",
+   "makarije"
+  ],
+  "look": {
+   "hat": "bigturban",
+   "beard": 2,
+   "robe": "k",
+   "trim": "t",
+   "bg": "p"
+  }
+ },
+ {
+  "id": "makarije",
+  "name": "Makarije Sokolović",
+  "native": "Patrijarh Makarije",
+  "group": "srbija",
+  "role": "srpski patrijarh",
+  "born": null,
+  "died": "1574.",
+  "text": "Godine 1557. obnovljena je Pećka patrijaršija, a na njenom čelu je Makarije iz iste porodice kao Mehmed-paša. Brat ili bliski rođak, izvori se ne slažu. Na jednoj strani carstva vezir, na drugoj patrijarh.",
+  "sources": [
+   "w-sr-макарије-соколовић"
+  ],
+  "with": [
+   "sokolovic"
+  ],
+  "tag": "Izvori se ne slažu",
+  "look": {
+   "hat": "hood",
+   "beard": 2,
+   "robe": "k",
+   "trim": "r",
+   "bg": "l",
+   "halo": true
+  }
+ }
+]

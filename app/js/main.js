@@ -3,10 +3,16 @@ import { icon } from './icons.js';
 import { startOffline } from './offline.js';
 import * as home from './views/home.js';
 import * as story from './views/story.js';
+import { SECTIONS } from './sections.js';
 
 // First part of the hash -> view module { render(root, args), leave?() }, and the navigation item it belongs to
 const VIEWS = { '': [home, 'home'], prica: [story, 'home'] };
 const NAV = [['home', '#/', 'home', 'Početna']];
+for (const s of SECTIONS) {
+  if (!s.view.ready) continue;
+  for (const r of s.routes) VIEWS[r] = [s.view, s.id];
+  if (s.icon) NAV.push([s.id, s.href, s.icon, s.short]);
+}
 
 const app = document.getElementById('app');
 app.innerHTML = `<nav id="nav" aria-label="Glavni meni">${NAV.map(([id, href, ico, label]) => `<a href="${href}" data-nav="${id}" aria-label="${label}" title="${label}">${icon(ico)}<span>${label}</span></a>`).join('')}</nav><main id="view" tabindex="-1"></main>`;
