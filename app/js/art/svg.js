@@ -72,10 +72,10 @@ export const cypress = (x, y, h = 40, c = 't') => P(`M${f(x)} ${f(y)}C${f(x - h 
 export const house = (x, y, w, h, c = 'w', roof = 'r') => R(x, y - h, w, h, `${c} o`) + P(`M${f(x - 3)} ${f(y - h)}L${f(x + w / 2)} ${f(y - h - w * 0.4)}L${f(x + w + 3)} ${f(y - h)}Z`, `${roof} o`) + R(x + w * 0.2, y - h * 0.7, w * 0.2, h * 0.3, 'k') + R(x + w * 0.6, y - h * 0.7, w * 0.2, h * 0.3, 'k');
 
 // ---------- Water, sky, ships ----------
-export const waves = (y, w = 400, rows = 3, gap = 14, c = 'ln wave') => rep(rows, (r) => { const s = 26, o = r % 2 ? -13 : 0; let d = `M${o} ${f(y + r * gap)}`; for (let i = 0; i <= w / s + 1; i++) d += `q${s / 4}-6 ${s / 2} 0t${s / 2} 0`; return P(d, c); });
-export const sea = (y, w = 400, h = 400) => R(-w, y, w * 3, h - y + 400, 'p') + waves(y + 14, w, Math.floor((h - y) / 22), 22);
+export const waves = (y, w = 400, rows = 3, gap = 14, c = 'ln wave') => rep(rows, (r) => { const s = 26, o = r % 2 ? -13 : 0; let d = `M${o} ${f(y + r * gap)}`; for (let i = 0; i < Math.floor(w / s); i++) d += `q${s / 4}-6 ${s / 2} 0t${s / 2} 0`; return P(d, c); });
+export const sea = (y, w = 400, h = 400) => R(-w, y, w * 3, h - y + 400, 'p') + G(waves(y + 14, w * 3, Math.floor((h - y) / 22), 22), -w, 0);
 export const sun = (x, y, r = 22) => rep(12, (i) => G(P(`M0 ${-r - 4}L-4 ${-r - 14}H4Z`, 'k'), x, y, 1, i * 30)) + C(x, y, r, 'w o');
-export const crescent = (x, y, s = 1, c = 'k') => G(P('M8-20A20 20 0 1 0 8 20 16 16 0 1 1 8-20Z', c), x, y, s);
+export const crescent = (x, y, s = 1, c = 'k') => G(P('M13.8-14.5A20 20 0 1 0 13.8 14.5 16 16 0 1 1 13.8-14.5Z', c), x, y, s);
 export const star = (x, y, r, c = 'k', n = 5) => { let d = ''; for (let i = 0; i < n * 2; i++) { const q = (Math.PI * i) / n - Math.PI / 2, k = i % 2 ? r * 0.42 : r; d += `${i ? 'L' : 'M'}${f(x + Math.cos(q) * k)} ${f(y + Math.sin(q) * k)}`; } return P(`${d}Z`, c); };
 export const galley = (x, y, s = 1, { sail = 'w', emblem = '', flip = false } = {}) => G(
   P('M0-14V-84', 'ln s3') + P('M4-80C40-72 44-40 34-24 24-30 12-32 4-30Z', `${sail} o`) + emblem +

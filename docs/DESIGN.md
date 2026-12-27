@@ -30,14 +30,13 @@ Osnovna jedinica je pločica, kvadrat bez razmaka i bez zaobljenih uglova.
 telefon 390            računar 1280
 +-----------------+    +--+-----------------------------+
 | Istanbul        |    |  | Istanbul       3 od 12      |
-| 3 od 12         |    |n +----+----+----+----+----+----+
-+-----+-----+-----+    |a |pr. |pr. |pr. |pr. |CEL.|CEL.|
+| 7 obojeno       |    |n +----+----+----+----+----+----+
++-----+-----+-----+    |a |pr. |pr. |pr. |pr. |pr. |pr. |
 |priča|priča|priča|    |v +----+----+----+----+----+----+
-+-----+-----+-----+    |i |pr. |pr. |pr. |pr. |CEL.|CEL.|
-|priča|priča|priča|    |g +----+----+----+----+----+----+
-|   ... 12 ...    |    |  |pr. |pr. |pr. |pr. |CEL.|CEL.|
-|celina x 6       |    +--+----+----+----+----+----+----+
-+-navigacija------+
++-----+-----+-----+    |i |pr. |pr. |pr. |pr. |pr. |pr. |
+|   ... 12 ...    |    |g +----+----+----+----+----+----+
+|celina x 6       |    |  |cel.|cel.|cel.|cel.|cel.|cel.|
++-navigacija------+    +--+----+----+----+----+----+----+
 
 slajd, telefon         slajd, računar
 +-----------------+    +------------------+-----------+
@@ -80,3 +79,10 @@ Krem podlogu sa serifom i terakotom, crnu podlogu, zaobljene kartice sa senkom, 
 - Prva verzija je imala naslovnu fotografiju Bosfora i ispod nje kartice celina. To je svaka turistička strana. Zamenjeno zidom koji se menja.
 - Prva verzija je imala ornament u pozadini svake strane. Uklonjeno: ornament stoji samo gde nešto znači (zid, luk, epoha, celina).
 - Rizik: crtež na beloj glini može da izgleda kao nešto isključeno. Zato je natpis uvek pun i čitak, a kontura kobaltna, ne siva.
+
+## Kritika prve verzije (početna i tri slajda o Aja Sofiji)
+1. Fasada džamije je bila cela crvena. Crvena je izgubila smisao; ostala je samo na potpornim stubovima.
+2. Na računaru je tekst slajda bio sitan u velikom praznom polju. Povećan na 24 px, na televizoru na 34 px.
+3. Celine su na računaru stajale u dve kolone desno i cepale zid. Sada su donji red, kao sokl od kobaltnih pločica.
+4. Pandantifi na preseku su ličili na zavesu. Nacrtani su ponovo kao trouglovi između kruga i kvadrata.
+5. Cifre su skakale ispod reda (starinske cifre). Uključene su ravne.
