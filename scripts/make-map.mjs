@@ -77,9 +77,15 @@ const dp = (pts, eps) => {
 const area = (p) => Math.abs(p.reduce((q, [x, y], i) => { const [X, Y] = p[(i + 1) % p.length]; return q + x * Y - X * y; }, 0) / 2);
 // long straight border segments must bend with the lens too
 const dense = (l) => l.flatMap((p, i) => { const q = l[i + 1]; if (!q) return [p]; const k = Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 0.01); return Array.from({ length: k || 1 }, (_, j) => [p[0] + ((q[0] - p[0]) * j) / k, p[1] + ((q[1] - p[1]) * j) / k]); });
-const ring = (r, eps) => { const p = r.map(([x, y]) => project(x, y)), h = Math.floor(p.length / 2); return [...dp(p.slice(0, h + 1), eps).slice(0, -1), ...dp([...p.slice(h), p[0]], eps).slice(0, -1)]; };
+// points on the border of the box move far outside the picture, so that land fills the screen at any size
+const FAR = 900, B = 1e-6;
+const place = ([x, y]) => { const [X, Y] = project(x, y); const side = Math.abs(x - w) < B ? -1 : Math.abs(x - e) < B ? 1 : 0, end = Math.abs(y - n) < B ? -1 : Math.abs(y - s) < B ? 1 : 0;
+  // the coast leaves the frame at a slant instead of a ruler-straight line
+  const slantX = end === 1 && !side && x > 29 ? FAR * 1.3 : 0, slantY = side === -1 && !end && y < 41 ? 170 : side === 1 && !end && y > 41.15 ? -120 : 0;
+  return [X + side * FAR + slantX, Y + end * FAR + slantY]; };
+const ring = (r, eps) => { const p = r.map(place), h = Math.floor(p.length / 2); return [...dp(p.slice(0, h + 1), eps).slice(0, -1), ...dp([...p.slice(h), p[0]], eps).slice(0, -1)]; };
 const toPath = (p, close = true) => `M${p.map(([x, y]) => `${Math.round(x * 10) / 10} ${Math.round(y * 10) / 10}`).join('L')}${close ? 'Z' : ''}`;
-const land = polys.map((r) => ring(dense(r), 0.9)).filter((r) => r.length > 2 && area(r) > 25).sort((a, b) => area(b) - area(a));
+const land = polys.map((r) => ring(dense(r), 1.6)).filter((r) => r.length > 2 && area(r) > 25).sort((a, b) => area(b) - area(a));
 
 // 5. land walls: points of the standing walls, averaged from south to north
 const wallPts = load('walls').filter((x) => /wall/.test(`${x.tags.barrier} ${x.tags.historic}`)).flatMap((x) => x.geometry.filter(Boolean).map((g) => [g.lon, g.lat]))
@@ -93,14 +99,13 @@ const forestWays = load('forest').find((x) => x.type === 'relation').members.fil
 const fp = forestWays.flat().filter(inside), fc = fp.reduce((a, p) => [a[0] + p[0] / fp.length, a[1] + p[1] / fp.length], [0, 0]);
 console.log('forest centre', fc, fp.length);
 
-const corner = [project(w, n), project(e, n), project(e, s), project(w, s)];
 const map = {
   attribution: '© OpenStreetMap contributors',
-  size: [Math.ceil(Math.max(...corner.map((c) => c[0]))), Math.ceil(Math.max(...corner.map((c) => c[1])))],
+  view: [-90, 10, 1000, 1380],
   land: land.map((r) => toPath(r)),
   walls: toPath(walls.map((p) => project(...p)), false),
   bridges: [['Galata Köprüsü', 1845], ['15 Temmuz Şehitler Köprüsü', 1973], ['Fatih Sultan Mehmet Köprüsü', 1988], ['Yavuz Sultan Selim Köprüsü', 2016]].map(([nm, from]) => ({ from, d: bridge(nm) })).filter((b) => b.d),
-  labels: [['Zlatni rog', 28.9475, 41.0365, -52], ['Bosfor', 29.0525, 41.066, -62], ['Mramorno more', 28.965, 40.985, 0], ['Crno more', 29.09, 41.222, 0], ['EVROPA', 28.93, 41.11, 0], ['AZIJA', 29.11, 41.04, 0]].map(([t, lon, lat, rot]) => ({ t, p: project(lon, lat), rot })),
+  labels: [['Zlatni rog', 236, 846, 36], ['Bosfor', 545, 880, 0], ['Bosfor', 790, 478, 0], ['Mramorno more', 455, 1330, 0], ['Crno more', 1100, -30, 0]].map(([t, x, y, rot]) => ({ t, p: [x, y], rot })),
 };
 fs.writeFileSync(path.join(ROOT, 'data/map.json'), `${JSON.stringify(map, null, 1)}\n`);
-console.log('land', map.land.length, 'bytes', fs.statSync(path.join(ROOT, 'data/map.json')).size, 'size', map.size, 'bridges', map.bridges.length);
+console.log('land', map.land.length, 'bytes', fs.statSync(path.join(ROOT, 'data/map.json')).size, 'size', map.view, 'bridges', map.bridges.length);

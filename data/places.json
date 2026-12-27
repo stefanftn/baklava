@@ -34,6 +34,12 @@
   ],
   "sources": [
    "w-hagia-sophia"
+  ],
+  "looks": [
+   {
+    "until": 1453,
+    "art": "hagiaCrkva"
+   }
   ]
  },
  {
@@ -67,7 +73,8 @@
   ],
   "sources": [
    "w-topkapi-palace"
-  ]
+  ],
+  "label": "Topkapi"
  },
  {
   "id": "cisterna",
@@ -92,7 +99,8 @@
   ],
   "sources": [
    "w-basilica-cistern"
-  ]
+  ],
+  "label": "Cisterna"
  },
  {
   "id": "hipodrom",
@@ -282,7 +290,8 @@
    "w-rustem-pasha-mosque"
   ],
   "dx": -20,
-  "dy": -4
+  "dy": -4,
+  "label": "Rustem-pašina"
  },
  {
   "id": "sulejmanija",
@@ -354,7 +363,8 @@
   ],
   "sources": [
    "w-valens-aqueduct"
-  ]
+  ],
+  "label": "Akvadukt"
  },
  {
   "id": "fatih-dzamija",
@@ -411,7 +421,8 @@
    "w-sr-стефан-дечански"
   ],
   "dx": -6,
-  "dy": -12
+  "dy": -12,
+  "label": "Pantokrator"
  },
  {
   "id": "hora",
@@ -448,6 +459,13 @@
   ],
   "sources": [
    "w-chora-church"
+  ],
+  "label": "Hora",
+  "looks": [
+   {
+    "until": 1511,
+    "art": "irina"
+   }
   ]
  },
  {
@@ -479,7 +497,8 @@
    "w-walls-of-constantinople"
   ],
   "dx": 26,
-  "dy": 0
+  "dy": 0,
+  "label": "Bedemi"
  },
  {
   "id": "beogradska-kapija",
@@ -507,7 +526,14 @@
    "w-sr-београдска-капија-истанбул"
   ],
   "dx": 26,
-  "dy": 0
+  "dy": 0,
+  "looks": [
+   {
+    "until": 1521,
+    "label": "Kapija",
+    "name": "Kapija u bedemima"
+   }
+  ]
  },
  {
   "id": "jedikule",
@@ -539,7 +565,16 @@
    "w-osman-ii"
   ],
   "dx": 10,
-  "dy": 8
+  "dy": 8,
+  "label": "Jedikule",
+  "looks": [
+   {
+    "until": 1458,
+    "art": "bedemi",
+    "label": "Zlatna kapija",
+    "name": "Zlatna kapija"
+   }
+  ]
  },
  {
   "id": "sokolovica-dzamija",
@@ -560,7 +595,8 @@
   ],
   "sources": [
    "w-sokollu-mehmed-pasha-mosque-kadirga"
-  ]
+  ],
+  "label": "Sokolovićeva"
  },
  {
   "id": "ejup",
@@ -587,7 +623,8 @@
    "w-eyup-sultan-mosque",
    "w-sokollu-mehmed-pasha"
   ],
-  "dy": -6
+  "dy": -6,
+  "label": "Ejup"
  },
  {
   "id": "patrijarsija",
@@ -611,7 +648,8 @@
    "w-st-georges-cathedral-istanbul"
   ],
   "dx": -8,
-  "dy": 8
+  "dy": 8,
+  "label": "Patrijaršija"
  },
  {
   "id": "most-galata",
@@ -831,7 +869,8 @@
    "w-mihrimah-sultan-daughter-of-suleiman-i"
   ],
   "dx": 14,
-  "dy": -6
+  "dy": -6,
+  "label": "Mihrimahina"
  },
  {
   "id": "kadikoj",
@@ -864,7 +903,14 @@
    "w-tombili"
   ],
   "dx": 16,
-  "dy": 0
+  "dy": 0,
+  "label": "Kadikej",
+  "looks": [
+   {
+    "until": 1909,
+    "art": "gradic"
+   }
+  ]
  },
  {
   "id": "beogradska-suma",
@@ -876,7 +922,7 @@
   "built": 1521,
   "tier": 1,
   "sub": "Šuma sa našim imenom",
-  "text": "Hrastova šuma na severu grada. Beograđani dovedeni 1521. naselili su ovde selo i čuvali vodovode. Selo je iseljeno u 19. veku, da se ne bi zagadila voda. Ime je ostalo.",
+  "text": "Hrastova šuma na severu grada. Beograđani dovedeni 1521. naselili su ovde selo i čuvali vodovode, pa je šuma dobila ime po njima.",
   "phases": [
    {
     "year": 1521,
