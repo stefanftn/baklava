@@ -1,0 +1,42 @@
+[
+ {
+  "file": "Tombili statue Istanbul.jpg",
+  "w": 3200,
+  "h": 2400,
+  "license": "CC BY-SA 4.0",
+  "author": "Johannes Nickel",
+  "date": "2016-11-07",
+  "desc": "statue Tombili, Istanbul",
+  "mime": "image/jpeg"
+ },
+ {
+  "file": "Statue of Tombili.jpg",
+  "w": 3309,
+  "h": 2482,
+  "license": "CC0",
+  "author": "Painjet",
+  "date": "2024-09-29",
+  "desc": "Statue of Tombili, in Kadıköy, İstanbul, on 29 September 2024",
+  "mime": "image/jpeg"
+ },
+ {
+  "file": "Tombili the cat n1.jpg",
+  "w": 5312,
+  "h": 2988,
+  "license": "CC BY-SA 3.0",
+  "author": "Nevit",
+  "date": "6 October 2016 (according to Exif data)",
+  "desc": "Statue of tombili the cat",
+  "mime": "image/jpeg"
+ },
+ {
+  "file": "Tombili the cat n2.jpg",
+  "w": 2988,
+  "h": 5312,
+  "license": "CC BY-SA 3.0",
+  "author": "Nevit",
+  "date": "6 October 2016, 08:16 (according to Exif data)",
+  "desc": "Statue of tombili the cat",
+  "mime": "image/jpeg"
+ }
+]
