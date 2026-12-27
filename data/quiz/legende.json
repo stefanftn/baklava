@@ -1,0 +1,10 @@
+[
+ { "q": "Gde se, po legendi, sakrila zmija koja je ujela carevu ćerku?", "options": ["U korpi voća", "U čamcu", "U bunaru"], "answer": 0, "why": "Korpu joj je doneo sam otac, na rođendan.", "slide": 2, "level": 1, "sources": ["w-maidens-tower"] },
+ { "q": "Gde se zapravo dešava mit o Hero i Leandru?", "options": ["Na Zlatnom rogu", "Na Dardanelima", "Na Crnom moru"], "answer": 1, "why": "Priča se vezala za kulu jer moreuzi liče jedan na drugi.", "slide": 4, "level": 2, "sources": ["w-maidens-tower"] },
+ { "q": "Šta na grčkom, po predanju, znači Bosfor?", "options": ["Kravlji prolaz", "Duboka voda", "Vrata mora"], "answer": 0, "why": "Tuda je prošla Io, devojka pretvorena u kravu.", "slide": 5, "level": 1, "sources": ["w-bosporus"] },
+ { "q": "Šta se, po mitu, desi onome ko pogleda Meduzu?", "options": ["Zaspi sto godina", "Izgubi glas", "Skameni se"], "answer": 2, "why": "Zato predanje kaže da je u cisterni okrenuta naopako.", "slide": 6, "level": 1, "sources": ["w-medusa"] },
+ { "q": "Kada su glave Meduze izašle na videlo?", "options": ["Posle pada grada 1453.", "Kada je iznet mulj, 1985. do 1987.", "U požaru 1721."], "answer": 1, "why": "Iz cisterne je tada izneto 50.000 tona mulja.", "slide": 7, "level": 2, "sources": ["w-basilica-cistern"] },
+ { "q": "Sa koje kule je Hezarfen, kažu, poleteo?", "options": ["Sa Devojačke kule", "Sa Jedikule", "Sa Galatske kule"], "answer": 2, "why": "Po priči je sleteo u Uskudar, na azijskoj strani.", "slide": 8, "level": 1, "sources": ["w-hezarfen-ahmed-celebi"] },
+ { "q": "Ko je jedini zapisao Hezarfenov let?", "options": ["Putopisac Evlija Čelebija", "Sultan Murat Četvrti", "Ambasador Busbek"], "answer": 0, "why": "Evlija je voleo da pretera, pa mnogi istoričari sumnjaju.", "slide": 9, "level": 2, "sources": ["w-hezarfen-ahmed-celebi", "w-evliya-celebi"] },
+ { "q": "Gde, po legendi, spava car od mermera?", "options": ["Ispod Aja Sofije", "Ispod Zlatne kapije", "Ispod Hipodroma"], "answer": 1, "why": "Anđeo je tu, kažu, sakrio poslednjeg cara Konstantina.", "slide": 11, "level": 1, "sources": ["w-constantine-xi-palaiologos"] }
+]
