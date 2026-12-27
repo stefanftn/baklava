@@ -2,7 +2,7 @@
   "id": "srpski-tragovi",
   "order": 2,
   "title": "Srpski tragovi",
-  "intro": "Dečak sa Drine, izgnani kraljević i kapija koja se zove po Beogradu.",
+  "intro": "Dečak sa Drine, tužna kraljica i kapija koja se zove po Beogradu.",
   "stops": [
     {
       "place": "sokolovica-dzamija",
@@ -11,7 +11,7 @@
     },
     {
       "place": "pantokrator",
-      "why": "Ovde je u izgnanstvu živeo kraljević kome su pretili mrakom.",
+      "why": "Mlada kraljica Simonida je ovde sahranila majku i nije htela kući.",
       "note_before": "Preko brda, ispod starog akvadukta.",
       "via": [
         [

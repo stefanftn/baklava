@@ -408,8 +408,8 @@
   "lat": 41.0196,
   "built": 1118,
   "tier": 3,
-  "sub": "Mesto srpskog izgnanika",
-  "text": "Carski manastir sa tri spojene crkve i čuvenom bolnicom. Po predanju, ovde je u izgnanstvu živeo i slepi srpski kraljević Stefan Dečanski. Posle 1453. postaje džamija Zejrek.",
+  "sub": "Gde je Simonida htela da ostane",
+  "text": "Carski manastir sa tri spojene crkve i čuvenom bolnicom. Ovde je sahranjena carica, majka srpske kraljice Simonide. Posle pogreba Simonida nije htela nazad u Srbiju, pa je obukla monašku rizu. Posle 1453. manastir postaje džamija Zejrek.",
   "phases": [
    {
     "year": 1118,
@@ -422,7 +422,7 @@
   ],
   "sources": [
    "w-zeyrek-mosque",
-   "w-sr-стефан-дечански"
+   "w-sr-симонида-палеолог"
   ],
   "dx": -6,
   "dy": -12,

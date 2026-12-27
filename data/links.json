@@ -395,24 +395,9 @@
 "type": "dočekala caricu Evgeniju"
 },
 {
-"person": "milutin",
-"place": "pantokrator",
-"type": "poslao sina u izgnanstvo"
-},
-{
-"person": "simonida",
-"place": "aja-sofija",
-"type": "krunidbena crkva njenih predaka"
-},
-{
 "person": "simonida",
 "place": "hora",
 "type": "iz istog vremena i iste carske kuće"
-},
-{
-"person": "stefan-decanski",
-"place": "pantokrator",
-"type": "sedam godina izgnanstva"
 },
 {
 "person": "olivera",
@@ -423,11 +408,6 @@
 "person": "stefan-lazarevic",
 "place": "aja-sofija",
 "type": "u gradu je postao despot"
-},
-{
-"person": "jelena-dragas",
-"place": "bedemi",
-"type": "majka poslednjeg branioca"
 },
 {
 "person": "djuradj",
@@ -453,5 +433,30 @@
 "person": "sokolovic",
 "place": "topkapi",
 "type": "vodio carski savet"
+},
+{
+"person": "simonida",
+"place": "pantokrator",
+"type": "tu joj je sahranjena majka"
+},
+{
+"person": "milutin",
+"place": "pantokrator",
+"type": "tražio je da mu vrate ženu"
+},
+{
+"person": "jelena-dragas",
+"place": "bedemi",
+"type": "majka poslednjeg branioca"
+},
+{
+"person": "ahmed-iii",
+"place": "devojacka-kula",
+"type": "u njegovo doba obnovljena posle požara"
+},
+{
+"person": "abdul-aziz",
+"place": "kapali-carsija",
+"type": "projahao noću 1867."
 }
 ]
