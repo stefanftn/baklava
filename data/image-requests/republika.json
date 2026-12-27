@@ -1,5 +1,7 @@
 [
- { "id": "republika-sultan-malta", "file": "Le sultan Mehemet VI et son fils prince Mohammed Ertogroul à Malte - btv1b53094763v.jpg", "alt": "Stara fotografija: visok čovek sa fesom i štapom hoda, a pored njega ide dečak", "caption": "Mehmed VI sa sinom Ertugrulom na Malti, 1922.", "crop": [0.05, 0.04, 0.9, 0.86], "width": 1200, "q": 70 },
- { "id": "republika-sehsuvar", "file": "Şehsuvar, wife of Abdulmecid.jpg", "alt": "Slika uljem: žena u zlatnožutoj haljini sedi u naslonjači sa knjigom u krilu", "caption": "Šehsuvar, žena Abdul Medžida II. Naslikao ju je on sam.", "width": 798, "q": 78 },
- { "id": "republika-tabla", "file": "Mustafa Kemal harf devriminde.jpg", "alt": "Ataturk u odelu stoji pored školske table sa novim slovima, okružen ljudima", "caption": "Ataturk pokazuje nova slova, 20. septembra 1928.", "width": 1000, "q": 72 }
+ {"id": "republika-sultan-malta", "file": "Le sultan Mehemet VI et son fils prince Mohammed Ertogroul à Malte - btv1b53094763v.jpg", "alt": "Stara fotografija: visok čovek sa fesom i štapom hoda, a pored njega ide dečak", "caption": "Mehmed VI sa sinom Ertugrulom na Malti, 1922.", "crop": [0.05, 0.04, 0.9, 0.86], "width": 1200, "q": 70},
+ {"id": "republika-sehsuvar", "file": "Şehsuvar, wife of Abdulmecid.jpg", "alt": "Slika uljem: žena u zlatnožutoj haljini sedi u naslonjači sa knjigom u krilu", "caption": "Šehsuvar, žena Abdul Medžida II. Naslikao ju je on sam.", "width": 798, "q": 78},
+ {"id": "republika-tabla", "file": "Mustafa Kemal harf devriminde.jpg", "alt": "Ataturk u odelu stoji pored školske table sa novim slovima, okružen ljudima", "caption": "Ataturk pokazuje nova slova, 20. septembra 1928.", "width": 1000, "q": 72},
+ {"id": "republika-dolmabahce", "file": "Dolmabahce Palace (3220479960).jpg", "alt": "Raskošna dvorana sa stubovima i velikim lusterom", "caption": "Svečana dvorana Dolmabahčea.", "width": 1280, "q": 68},
+ {"id": "republika-sirkedzi", "file": "Lokomotive Orient-Express.jpg", "alt": "Stara crna parna lokomotiva", "caption": "Stara lokomotiva ispred stanice Sirkedži.", "width": 1280, "q": 68}
 ]

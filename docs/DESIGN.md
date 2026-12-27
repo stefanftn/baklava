@@ -86,3 +86,10 @@ Krem podlogu sa serifom i terakotom, crnu podlogu, zaobljene kartice sa senkom, 
 3. Celine su na računaru stajale u dve kolone desno i cepale zid. Sada su donji red, kao sokl od kobaltnih pločica.
 4. Pandantifi na preseku su ličili na zavesu. Nacrtani su ponovo kao trouglovi između kruga i kvadrata.
 5. Cifre su skakale ispod reda (starinske cifre). Uključene su ravne.
+
+## Crtež napred, prava slika pozadi
+- Prvo se vidi crtež, u bojama sajta. Fotografija je na poleđini (`app/js/flip.js`).
+- Da se kartica okreće vidi se na tri načina: po dolasku se jednom kratko odškrine, u uglu je sličica fotografije sa natpisom „Prava slika“, a paradajz crvena ivica je izdvaja. Kad se okrene, isto dugme piše „Crtež“.
+- Okreće se dodirom bilo gde na slici, dugmetom, strelicom gore ili dole i tasterom Enter. Slajdovi se i dalje listaju prevlačenjem i strelicama.
+- Dugme u gornjem desnom uglu otvara sliku preko celog ekrana; dodir je uvećava, Escape ili X zatvara.
+- Uz `prefers-reduced-motion` nema odškrinjavanja, a kartica se okrene odmah.

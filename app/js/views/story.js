@@ -4,6 +4,7 @@ import { scene } from '../art/scenes.js';
 import { coverArt, tile } from '../art/tiles.js';
 import { canShow } from '../sections.js';
 import { icon } from '../icons.js';
+import { flipHtml, turn } from '../flip.js';
 import { figureHtml, creditHtml, chip, tagHtml, talesHtml, iconButton, reducedMotion } from '../ui.js';
 
 let story, at = 0, root, onKey;
@@ -19,6 +20,7 @@ const media = (s) => {
       <input type="range" min="0" max="100" value="50" aria-label="Pomeri: ${esc(s.before.label)} ili ${esc(s.after.label)}">
       ${[s.before, s.after].some((x) => x.image) ? `<p class="cap">${[s.before, s.after].filter((x) => x.image).map((x) => creditHtml(x.image)).join('<br>')}</p>` : ''}</div>`;
   if (s.kind === 'layers') return `<div class="media layers" data-still>${scene(s.art)}</div>`;
+  if (s.image && s.art) return `<div class="media ${s.fit || ''}">${flipHtml(scene(s.art), s.image)}</div>`;
   if (s.image) return figureHtml(s.image, { cls: `media ${s.fit || ''}`, eager: true });
   return `<div class="media">${scene(s.art)}</div>`;
 };
@@ -106,13 +108,17 @@ export function render(el, [id, n]) {
     const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { go(dx < 0 ? 1 : -1); return; }
     const m = e.target.closest('.media');
-    if (m && !m.closest('[data-still]') && Math.hypot(dx, dy) < 8) { const r = m.getBoundingClientRect(); go(e.clientX - r.left < r.width / 3 ? -1 : 1); }
+    if (!m || e.target.closest('button') || Math.hypot(dx, dy) >= 8) return;
+    const card = m.querySelector('.flip');
+    if (card) { turn(card); return; } // these pictures turn over; the arrows and a swipe change the slide
+    if (!m.closest('[data-still]')) { const r = m.getBoundingClientRect(); go(e.clientX - r.left < r.width / 3 ? -1 : 1); }
   });
   stage.addEventListener('pointercancel', () => { x0 = null; });
   onKey ||= (e) => {
     if (e.target.matches?.('input')) return;
     if (['ArrowRight', 'PageDown'].includes(e.key) || (e.key === ' ' && !e.target.closest?.('button, a'))) { e.preventDefault(); go(1); }
     if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
+    if (['ArrowUp', 'ArrowDown'].includes(e.key) || (e.key === 'Enter' && !e.target.closest?.('button, a'))) { const card = root.querySelector('.flip'); if (card) { e.preventDefault(); turn(card); } }
     if (e.key === 'Escape') location.hash = '#/';
   };
   removeEventListener('keydown', onKey);

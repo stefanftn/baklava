@@ -1,6 +1,6 @@
 [
  {
-  "id": "osman-i",
+  "id": "osman-i", "image": "lik-osman-i",
   "name": "Osman I",
   "native": "Osman Gazi",
   "group": "sultan",
@@ -34,7 +34,7 @@
   }
  },
  {
-  "id": "orhan",
+  "id": "orhan", "image": "lik-orhan",
   "name": "Orhan",
   "native": "Orhan Gazi",
   "group": "sultan",
@@ -67,7 +67,7 @@
   }
  },
  {
-  "id": "murad-i",
+  "id": "murad-i", "image": "lik-murad-i",
   "name": "Murat I",
   "native": "I. Murad",
   "group": "sultan",
@@ -102,7 +102,7 @@
   }
  },
  {
-  "id": "bajazit-i",
+  "id": "bajazit-i", "image": "lik-bajazit-i",
   "name": "Bajazit I",
   "native": "I. Bayezid",
   "group": "sultan",
@@ -141,7 +141,7 @@
   }
  },
  {
-  "id": "mehmed-i",
+  "id": "mehmed-i", "image": "lik-mehmed-i",
   "name": "Mehmed I",
   "native": "I. Mehmed",
   "group": "sultan",
@@ -173,7 +173,7 @@
   }
  },
  {
-  "id": "murad-ii",
+  "id": "murad-ii", "image": "lik-murad-ii",
   "name": "Murat II",
   "native": "II. Murad",
   "group": "sultan",
@@ -213,7 +213,7 @@
   }
  },
  {
-  "id": "mehmed-ii",
+  "id": "mehmed-ii", "image": "mehmed-ii-belini",
   "name": "Mehmed II",
   "native": "Fatih Sultan Mehmed",
   "group": "sultan",
@@ -256,7 +256,7 @@
   }
  },
  {
-  "id": "bajazit-ii",
+  "id": "bajazit-ii", "image": "lik-bajazit-ii",
   "name": "Bajazit II",
   "native": "II. Bayezid",
   "group": "sultan",
@@ -286,7 +286,7 @@
   }
  },
  {
-  "id": "selim-i",
+  "id": "selim-i", "image": "lik-selim-i",
   "name": "Selim I",
   "native": "I. Selim",
   "group": "sultan",
@@ -322,7 +322,7 @@
   }
  },
  {
-  "id": "sulejman",
+  "id": "sulejman", "image": "lik-sulejman",
   "name": "Sulejman I",
   "native": "I. Süleyman, Kanuni",
   "group": "sultan",
@@ -364,7 +364,7 @@
   }
  },
  {
-  "id": "selim-ii",
+  "id": "selim-ii", "image": "lik-selim-ii",
   "name": "Selim II",
   "native": "II. Selim",
   "group": "sultan",
@@ -401,7 +401,7 @@
   }
  },
  {
-  "id": "murad-iii",
+  "id": "murad-iii", "image": "lik-murad-iii",
   "name": "Murat III",
   "native": "III. Murad",
   "group": "sultan",
@@ -440,7 +440,7 @@
   }
  },
  {
-  "id": "mehmed-iii",
+  "id": "mehmed-iii", "image": "lik-mehmed-iii",
   "name": "Mehmed III",
   "native": "III. Mehmed",
   "group": "sultan",
@@ -473,7 +473,7 @@
   }
  },
  {
-  "id": "ahmed-i",
+  "id": "ahmed-i", "image": "lik-ahmed-i",
   "name": "Ahmed I",
   "native": "I. Ahmed",
   "group": "sultan",
@@ -509,7 +509,7 @@
   "tag": "Istorija i legenda"
  },
  {
-  "id": "mustafa-i",
+  "id": "mustafa-i", "image": "lik-mustafa-i",
   "name": "Mustafa I",
   "native": "I. Mustafa",
   "group": "sultan",
@@ -545,7 +545,7 @@
   }
  },
  {
-  "id": "osman-ii",
+  "id": "osman-ii", "image": "lik-osman-ii",
   "name": "Osman II",
   "native": "II. Osman, Genç Osman",
   "group": "sultan",
@@ -577,7 +577,7 @@
   }
  },
  {
-  "id": "murad-iv",
+  "id": "murad-iv", "image": "lik-murad-iv",
   "name": "Murat IV",
   "native": "IV. Murad",
   "group": "sultan",
@@ -613,7 +613,7 @@
   }
  },
  {
-  "id": "ibrahim",
+  "id": "ibrahim", "image": "lik-ibrahim",
   "name": "Ibrahim",
   "native": "İbrahim",
   "group": "sultan",
@@ -646,7 +646,7 @@
   }
  },
  {
-  "id": "mehmed-iv",
+  "id": "mehmed-iv", "image": "lik-mehmed-iv",
   "name": "Mehmed IV",
   "native": "IV. Mehmed",
   "group": "sultan",
@@ -742,7 +742,7 @@
   }
  },
  {
-  "id": "mustafa-ii",
+  "id": "mustafa-ii", "image": "lik-mustafa-ii",
   "name": "Mustafa II",
   "native": "II. Mustafa",
   "group": "sultan",
@@ -808,7 +808,7 @@
   }
  },
  {
-  "id": "mahmud-i",
+  "id": "mahmud-i", "image": "lik-mahmud-i",
   "name": "Mahmud I",
   "native": "I. Mahmud",
   "group": "sultan",
@@ -939,7 +939,7 @@
   }
  },
  {
-  "id": "selim-iii",
+  "id": "selim-iii", "image": "lik-selim-iii",
   "name": "Selim III",
   "native": "III. Selim",
   "group": "sultan",
@@ -1005,7 +1005,7 @@
   }
  },
  {
-  "id": "mahmud-ii",
+  "id": "mahmud-ii", "image": "lik-mahmud-ii",
   "name": "Mahmud II",
   "native": "II. Mahmud",
   "group": "sultan",
@@ -1043,7 +1043,7 @@
   }
  },
  {
-  "id": "abdul-medzid-i",
+  "id": "abdul-medzid-i", "image": "lik-abdul-medzid-i",
   "name": "Abdul Medžid I",
   "native": "I. Abdülmecid",
   "group": "sultan",
@@ -1175,7 +1175,7 @@
   }
  },
  {
-  "id": "mehmed-v",
+  "id": "mehmed-v", "image": "lik-mehmed-v",
   "name": "Mehmed V Rešad",
   "native": "V. Mehmed Reşad",
   "group": "sultan",
@@ -1208,7 +1208,7 @@
   }
  },
  {
-  "id": "mehmed-vi",
+  "id": "mehmed-vi", "image": "lik-mehmed-vi",
   "name": "Mehmed VI Vahidedin",
   "native": "VI. Mehmed Vahideddin",
   "group": "sultan",
@@ -1316,7 +1316,7 @@
   }
  },
  {
-  "id": "hurem",
+  "id": "hurem", "image": "lik-hurem",
   "name": "Hurem-sultan",
   "native": "Hürrem Sultan, Roxelana",
   "group": "zene",
@@ -1347,7 +1347,7 @@
   }
  },
  {
-  "id": "mihrimah",
+  "id": "mihrimah", "image": "lik-mihrimah",
   "name": "Mihrimah-sultan",
   "native": "Mihrimah Sultan",
   "group": "zene",
@@ -1425,7 +1425,7 @@
   }
  },
  {
-  "id": "kosem",
+  "id": "kosem", "image": "lik-kosem",
   "name": "Kosem-sultan",
   "native": "Kösem Sultan",
   "group": "zene",
@@ -1572,7 +1572,7 @@
   }
  },
  {
-  "id": "konstantin",
+  "id": "konstantin", "image": "konstantin-glava",
   "name": "Konstantin Veliki",
   "native": "Flavius Valerius Constantinus",
   "group": "licnosti",
@@ -1599,7 +1599,7 @@
   "mother": "Jelena"
  },
  {
-  "id": "justinijan",
+  "id": "justinijan", "image": "justinijan-ravena",
   "name": "Justinijan I",
   "native": "Iustinianus",
   "group": "licnosti",
@@ -1629,7 +1629,7 @@
   ]
  },
  {
-  "id": "teodora",
+  "id": "teodora", "image": "teodora-ravena",
   "name": "Teodora",
   "native": "Theodora",
   "group": "licnosti",
@@ -1657,7 +1657,7 @@
   }
  },
  {
-  "id": "konstantin-xi",
+  "id": "konstantin-xi", "image": "lik-konstantin-xi",
   "name": "Konstantin XI Dragaš",
   "native": "Konstantinos Palaiologos",
   "group": "licnosti",
@@ -1717,7 +1717,7 @@
   }
  },
  {
-  "id": "sinan",
+  "id": "sinan", "image": "lik-sinan",
   "name": "Mimar Sinan",
   "native": "Mimar Koca Sinan",
   "group": "licnosti",
@@ -1746,7 +1746,7 @@
   }
  },
  {
-  "id": "hezarfen",
+  "id": "hezarfen", "image": "lik-hezarfen",
   "name": "Hezarfen Ahmed Čelebi",
   "native": "Hezârfen Ahmed Çelebi",
   "group": "licnosti",
@@ -1774,7 +1774,7 @@
   }
  },
  {
-  "id": "ataturk",
+  "id": "ataturk", "image": "lik-ataturk",
   "name": "Mustafa Kemal Ataturk",
   "native": "Mustafa Kemal Atatürk",
   "group": "licnosti",
@@ -2072,7 +2072,7 @@
   }
  },
  {
-  "id": "sokolovic",
+  "id": "sokolovic", "image": "lik-sokolovic",
   "name": "Mehmed-paša Sokolović",
   "native": "Sokollu Mehmed Paşa",
   "group": "srbija",

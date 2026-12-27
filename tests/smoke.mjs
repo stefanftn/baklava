@@ -142,6 +142,28 @@ async function player(site, size) {
     await page.mouse.move(x + 100, y); await page.mouse.down(); await page.mouse.move(x - 100, y, { steps: 5 }); await page.mouse.up(); await at(2, 'drag');
     await page.mouse.click(x - box.width * 0.4, y); await at(1, 'click on the left');
   }
+  // a drawing with the real picture on its back: turn, enlarge, zoom, close, turn back, swipe on
+  const two = content.presentations.flatMap((p) => p.slides.map((s, i) => ({ s, hash: `#/prica/${p.id}/${i + 1}` }))).find(({ s }) => s.image && s.art);
+  if (check(two, 'player: no slide has both a drawing and a picture')) {
+    await page.goto(`${site.url}${two.hash}`); await page.locator('.flip').waitFor();
+    const turned = () => page.evaluate(() => document.querySelector('.flip').classList.contains('turned'));
+    const card = await page.locator('.flip').boundingBox();
+    check(!(await turned()), `player ${size.name}: the drawing is not in front`);
+    await page.mouse.click(card.x + card.width / 2, card.y + card.height / 3);
+    check(await turned() && await page.evaluate((h) => location.hash === h, two.hash), `player ${size.name}: a tap does not turn the card`);
+    await page.waitForTimeout(800);
+    await inspect(page, size.name, `${two.hash} turned`);
+    await page.click('.flip-back .big-open');
+    check(await page.locator('dialog.big[open]').count() === 1, `player ${size.name}: the picture does not open`);
+    await inspect(page, size.name, `${two.hash} large`);
+    const wide = () => page.evaluate(() => { const i = document.querySelector('.big img'), r = i.getBoundingClientRect(); return Math.min(r.width, (r.height * i.naturalWidth) / i.naturalHeight); }); // the picture itself, without the empty sides
+    const before = await wide(); await page.locator('.big img').click();
+    check(await wide() > before * 1.3, `player ${size.name}: a tap does not zoom the picture`);
+    await page.keyboard.press('Escape');
+    check(await page.locator('dialog.big[open]').count() === 0 && await page.evaluate((h) => location.hash === h, two.hash), `player ${size.name}: Escape does not only close the picture`);
+    await page.click('.flip-btn'); check(!(await turned()), `player ${size.name}: the drawing does not come back`);
+    await page.keyboard.press('ArrowUp'); check(await turned(), `player ${size.name}: the up arrow does not turn the card`);
+  }
   await page.goto(`${site.url}#/prica/${story.id}/${story.slides.length + 1}`);
   await page.locator('.slide.end').waitFor();
   await page.keyboard.press('Escape');
