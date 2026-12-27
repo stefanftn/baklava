@@ -1,0 +1,10 @@
+[
+ { "q": "Koja dva kontinenta razdvaja Bosfor?", "options": ["Evropu i Aziju", "Evropu i Afriku", "Aziju i Afriku"], "answer": 0, "why": "Jedna obala je evropska, druga azijska, a grad je na obe.", "slide": 1, "level": 1, "sources": ["w-bosporus"] },
+ { "q": "Koliko je Bosfor širok na najužem mestu?", "options": ["Oko 200 metara", "Oko 700 metara", "Oko 3 kilometra"], "answer": 1, "why": "Najuže je oko 700 metara, zato su baš tu podignute dve tvrđave.", "slide": 2, "level": 2, "sources": ["w-bosporus"] },
+ { "q": "Zašto slana voda u Bosforu teče pri dnu?", "options": ["Zato što je toplija", "Zato što je teža", "Zato što je brža"], "answer": 1, "why": "Slana voda je teža od slatkije, pa tone i teče ispod nje, u suprotnom smeru.", "slide": 3, "level": 1, "sources": ["w-bosporus"] },
+ { "q": "Od čega je bio Darijev most preko Bosfora?", "options": ["Od povezanih brodova", "Od kamenih stubova", "Od debelih konopaca"], "answer": 0, "why": "Mandrokle sa Samosa povezao je brodove od obale do obale.", "slide": 4, "level": 1, "sources": ["w-bosphorus-bridge"] },
+ { "q": "Koja je tvrđava starija?", "options": ["Rumeli hisar", "Anadolu hisar", "Iste su godine"], "answer": 1, "why": "Anadolu hisar je završen 1394, a Rumeli hisar 1452.", "slide": 5, "level": 2, "sources": ["w-anadoluhisari", "w-rumelihisari"] },
+ { "q": "Šta je jalija?", "options": ["Kuća na samoj vodi", "Mali ribarski čamac", "Pristanište za brodove"], "answer": 0, "why": "Jalije su letnje kuće uz Bosfor, sa mestom za čamac u prizemlju.", "slide": 6, "level": 1, "sources": ["w-bosporus"] },
+ { "q": "Koje godine je otvoren prvi stalni most preko Bosfora?", "options": ["1923.", "1973.", "2003."], "answer": 1, "why": "Otvoren je 30. oktobra 1973, dan posle pedesetog rođendana republike.", "slide": 9, "level": 2, "sources": ["w-bosphorus-bridge"] },
+ { "q": "Šta su graditelji podmorske pruge našli na Jenikapiju?", "options": ["Riznicu sa zlatom", "Zaboravljenu tamnicu", "Luku sa 34 broda"], "answer": 2, "why": "Našli su luku cara Teodosija i u njoj 34 potonula broda.", "slide": 11, "level": 1, "sources": ["w-yenikapi"] }
+]
