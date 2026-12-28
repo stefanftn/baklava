@@ -3,6 +3,7 @@ import { db, byId, esc, rich, plural } from '../store.js';
 import { createMap, lookAt, NOW } from '../mapview.js';
 import { placeHtml, placePicture } from '../placecard.js';
 import { icon } from '../icons.js';
+import { leaveBy } from '../trail.js';
 
 export const ready = true;
 let map = null, root = null, route = null, onKey = null, step = 0;
@@ -52,8 +53,9 @@ export function render(el, [id, n], { name, same } = {}) {
     <aside class="place-card walk-panel" aria-label="Stanica"><div class="pc-scroll"></div><a class="ib pc-close" href="#/rute" aria-label="Sve šetnje" title="Sve šetnje">${icon('close')}</a>
     <div class="walk-bar"><a class="ib" aria-label="Prethodna stanica" title="Prethodna stanica">${icon('prev')}</a><p role="status"></p><a class="ib main" aria-label="Sledeća stanica" title="Sledeća stanica">${icon('next')}</a></div></aside></div>`;
   map = createMap(el.querySelector('.map-stage'), { label: `Šetnja ${r.title}`, onPick: (p, k) => { const i = p ? r.stops.findIndex((s) => s.place === p) : k; if (i >= 0) location.hash = `#/ruta/${r.id}/${i + 1}`; } });
-  onKey = (e) => { if (e.target.closest?.('.map-svg')) return; if (e.key === 'ArrowRight' && step < r.stops.length) location.hash = `#/ruta/${r.id}/${step + 1}`; if (e.key === 'ArrowLeft' && step > 0) location.hash = `#/ruta/${r.id}${step > 1 ? `/${step - 1}` : ''}`; if (e.key === 'Escape') location.hash = '#/rute'; };
+  onKey = (e) => { if (e.target.closest?.('.map-svg')) return; if (e.key === 'ArrowRight' && step < r.stops.length) location.hash = `#/ruta/${r.id}/${step + 1}`; if (e.key === 'ArrowLeft' && step > 0) location.hash = `#/ruta/${r.id}${step > 1 ? `/${step - 1}` : ''}`; if (e.key === 'Escape') el.querySelector('.pc-close').click(); };
   addEventListener('keydown', onKey);
+  leaveBy(el.querySelector('.pc-close'));
   show(at, 0);
 }
 function close() { map?.destroy(); map = null; route = null; removeEventListener('keydown', onKey); }

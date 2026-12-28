@@ -6,6 +6,7 @@ import { epochMotif } from '../art/tiles.js';
 import { iconButton } from '../ui.js';
 import { icon } from '../icons.js';
 import { canShow } from '../sections.js';
+import { leaveBy } from '../trail.js';
 
 export const ready = true;
 let map = null, root = null, open = null, person = null, year = NOW, stops = [], onKey = null;
@@ -75,7 +76,9 @@ export function render(el, [id], { same, name } = {}) {
     r.addEventListener('input', () => { let y = toYear(r.value / 1000); const s = stops.find((q) => Math.abs(toShare(q) * 1000 - r.value) < 3); if (s) y = s; setYear(y, { move: false }); if (open && byId.places.get(open).built > y) location.hash = back(); });
     root.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => jump(Number(b.dataset.t))));
     setYear(year); pads(); map.home(0);
-    onKey = (e) => { if (e.key === 'Escape' && open) location.hash = back(); };
+    // a card opened from another section closes into it; one opened on the map stays on the map
+    leaveBy(root.querySelector('.pc-close'), (o) => o.direct);
+    onKey = (e) => { if (e.key === 'Escape' && open) root.querySelector('.pc-close').click(); };
     addEventListener('keydown', onKey);
   }
   root.querySelector('.pc-close').href = back();

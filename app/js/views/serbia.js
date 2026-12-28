@@ -8,6 +8,7 @@ import { icon } from '../icons.js';
 import { canShow } from '../sections.js';
 import { chip, tagHtml, talesHtml } from '../ui.js';
 import { flipHtml } from '../flip.js';
+import { leaveBy } from '../trail.js';
 import { wordsHtml, startWords } from './serbia-words.js';
 
 export const ready = true;
@@ -56,6 +57,7 @@ function show(id, focus) {
   for (const a of wrap.querySelectorAll('.branch a')) a.toggleAttribute('aria-current', a.dataset.id === (e || list()[0]).id);
   const story = wrap.querySelector('.srb-story');
   story.innerHTML = storyHtml(e || list()[0]);
+  leaveBy(story.querySelector('.srb-close'), (o) => o.direct);
   const narrow = matchMedia('(max-width: 899px)').matches;
   if (narrow) {
     if (e) scrollTo(0, 0); else if (was) scrollTo(0, listY);

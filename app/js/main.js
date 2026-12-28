@@ -4,6 +4,8 @@ import { startOffline } from './offline.js';
 import * as home from './views/home.js';
 import * as story from './views/story.js';
 import { SECTIONS } from './sections.js';
+import { origin, cameBack, savedScroll } from './trail.js';
+import { esc } from './store.js';
 
 // First part of the hash -> view module { render(root, args), leave?() }, and the navigation item it belongs to
 const VIEWS = { '': [home, 'home'], prica: [story, 'home'] };
@@ -19,6 +21,20 @@ app.innerHTML = `<nav id="nav" aria-label="Glavni meni"><b class="brand" aria-hi
 const root = document.getElementById('view');
 let current = null;
 
+// Screens reached from another section show the way back. Stories and people have their own button for it.
+function wayBack(name) {
+  root.querySelector('.way-back')?.remove();
+  const o = ['', 'prica', 'osoba'].includes(name) ? null : origin();
+  document.body.toggleAttribute('data-from', !!o);
+  if (!o) return;
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'way-back';
+  b.setAttribute('aria-label', `Nazad: ${o.label}`);
+  b.innerHTML = `${icon('prev')}<span>${esc(o.label)}</span>`;
+  b.addEventListener('click', o.go);
+  root.prepend(b);
+}
+
 function route() {
   const [name = '', ...args] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
   const [view, nav] = VIEWS[name] || VIEWS[''];
@@ -28,7 +44,12 @@ function route() {
   document.body.dataset.view = name || 'home';
   for (const a of document.querySelectorAll('[data-nav]')) a.toggleAttribute('aria-current', a.dataset.nav === nav);
   view.render(root, args, { same, name });
-  if (!same) { scrollTo(0, 0); root.scrollTop = 0; }
+  wayBack(name);
+  if (!same) {
+    const y = cameBack() ? savedScroll() : 0;
+    scrollTo(0, y); root.scrollTop = 0;
+    if (y) requestAnimationFrame(() => scrollTo(0, y));
+  }
 }
 
 try {

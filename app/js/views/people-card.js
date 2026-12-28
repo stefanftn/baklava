@@ -6,6 +6,7 @@ import { tile } from '../art/tiles.js';
 import { P, R, G, saz, rosette } from '../art/svg.js';
 import { tagHtml, talesHtml } from '../ui.js';
 import { flipHtml } from '../flip.js';
+import { swap } from '../trail.js';
 import { bust, bustArt } from '../art/bust.js';
 import { shortName, reignText, lifeText, isWoman, tied } from './people-text.js';
 
@@ -34,7 +35,7 @@ const kinIds = (p) => new Set([p.father, p.mother, ...(p.consorts || []), ...db.
 
 export function renderCard(root, id, { back, focus }) {
   const p = get(id);
-  if (!p) { location.replace('#/loza'); return; }
+  if (!p) { swap('#/loza'); return; }
   const kin = family(p), known = kinIds(p);
   const near = rel.peopleNear(id).filter((o) => !known.has(o.id));
   const places = rel.placesOf(id), stories = rel.storiesOfPerson(id), serbia = canShow.serbia() ? rel.serbiaOfPerson(id) : [];
