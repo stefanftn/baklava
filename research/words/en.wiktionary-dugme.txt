@@ -1,0 +1,28 @@
+düğme
+https://en.wiktionary.org/?oldid=90039434
+
+== Turkish ==
+
+
+=== Etymology ===
+From Ottoman Turkish دوگمه (düğme, döğme, dügme, dögme), a derivation of Proto-Turkic *tüg- (“to tie in a knot; make a loop”).
+See Bashkir төймә (töymä), Salar dügme for cognates.
+
+
+=== Pronunciation ===
+IPA(key): /dyːme/
+
+
+=== Noun ===
+düğme (definite accusative düğmeyi, plural düğmeler)
+
+button (knob or small disc serving as a fastener)
+button, (mechanical device meant to be pressed with a finger in order to open or close an electric circuit or to activate a mechanism)
+Synonyms: buton, tuş
+
+
+==== Declension ====
+
+
+==== Derived terms ====
+düğmeli

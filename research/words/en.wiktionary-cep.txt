@@ -1,0 +1,26 @@
+cep
+https://en.wiktionary.org/?oldid=95614394
+
+== Turkish ==
+
+
+=== Etymology ===
+From Ottoman Turkish جیب (ceb, cep), from Arabic جَيْب (jayb, “pocket”).
+
+
+=== Pronunciation ===
+IPA(key): /d͡ʒep/
+
+
+=== Noun ===
+cep (definite accusative cebi, plural cepler)
+
+pocket
+(colloquial) mobile phone
+
+
+==== Declension ====
+
+
+==== Derived terms ====
+cep telefonu

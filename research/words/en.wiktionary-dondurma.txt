@@ -1,0 +1,42 @@
+dondurma
+https://en.wiktionary.org/?oldid=94584007
+
+== Turkish ==
+
+
+=== Pronunciation ===
+(etymology 1): IPA(key): /don.duɾˈma/
+(etymology 2): IPA(key): /donˈduɾ.ma/
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish طوڭدرمه (doŋdurma). By surface analysis, dondur- (“to freeze”) +‎ -ma (“verbal noun”).
+Cognate with Gagauz dondurma (“ice cream”).
+
+
+==== Noun ====
+dondurma (definite accusative dondurmayı, plural dondurmalar)
+
+verbal noun of dondurmak
+ice cream
+
+
+===== Declension =====
+
+
+===== Derived terms =====
+dondurmacı (“ice cream seller”)
+
+
+=== Etymology 2 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Verb ====
+dondurma
+
+second-person singular negative imperative of dondurmak
+
+
+=== Further reading ===
+“dondurma”, in Turkish dictionaries, Türk Dil Kurumu

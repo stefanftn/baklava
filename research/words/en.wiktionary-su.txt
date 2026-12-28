@@ -1,0 +1,70 @@
+su
+https://en.wiktionary.org/?oldid=96656953
+
+== Turkish ==
+
+
+=== Pronunciation ===
+IPA(key): /su/, [sʊ]
+Hyphenation: su
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish صو, from Old Anatolian Turkish صو, from Proto-Turkic *sub.
+Cognate with Old Turkic 𐰽𐰆𐰉 (sub).
+
+
+==== Noun ====
+su (definite accusative suyu, plural sular)
+
+water; H₂O
+Synonym: (obsolete) ab
+a body of water such as a lake or an ocean
+water supplied for drinking, cooking, cleaning, etc.
+
+juice
+the fragrant, distilled liquid obtained from flowers or the leaves of certain plants
+the liquid part of a food or dish
+(dialectal, used with 'yıkamak' (to wash) and a numeral) a time, an occurence
+
+the temper or hardness imparted to a metal tool by heating and then quenching it in water
+a decorative border or ornamental band along the edge of a carpet, fabric, miniature or other similar object
+(of wood) the grain, the direction of the fibers
+
+
+===== Declension =====
+The declension of su is irregular: the genitive form of the singular is suyun and not sunun; also, the third-person-singular possessive is suyu and not susu.
+Female given name Su and all other words that end in "-su" such as pusu have regular declension.
+
+
+===== Derived terms =====
+
+
+=== Etymology 2 ===
+Inherited from Old Anatolian Turkish صو (su), from Proto-Turkic *sü (“army”).
+
+
+==== Noun ====
+su
+
+only used in su uyur, düşman uyumaz
+
+
+===== Derived terms =====
+
+
+=== Etymology 3 ===
+From French soutache, from Hungarian sujtás (“ribbon, braid”).
+
+
+==== Noun ====
+su (definite accusative suyu, plural sular)
+
+(rare) clipping of sutaş (“soutache”).
+
+
+=== Further reading ===
+“su”, in Turkish dictionaries, Türk Dil Kurumu
+
+
+

@@ -1,0 +1,82 @@
+var
+https://en.wiktionary.org/?oldid=96658626
+
+== Turkish ==
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish وار (var), from Old Anatolian Turkish وار (var), from Proto-Turkic *bār (“there is”). Compare Old Turkic 𐰉𐰺 (b¹r¹ /⁠bar⁠/).
+
+
+==== Pronunciation ====
+IPA(key): /vɑɾ/, [vɑ̈ɾ̞̊]; (as the first element of a compound word) /ˈvɑːɾ/, [vɑ̈́ːɾ]
+Hyphenation: var
+
+
+==== Adjective ====
+var (not comparable)
+
+there is, there are (not a verb)
+
+it exists
+
+Expressing possession, equivalent of have.
+
+
+==== Determiner ====
+var
+
+(dated or literary) every, all
+
+
+===== Usage notes =====
+• As an adjective, var is only used predicatively.
+• In the phrases “var olmak” and “var etmek”, the word is pronounced with a long vowel (va:r).
+
+
+===== Antonyms =====
+yok (there isn't, not have)
+
+
+===== Derived terms =====
+
+
+==== Noun ====
+var (definite accusative varı, plural varlar)
+
+everything one has
+belongings, possession, wealth
+
+
+=== Etymology 2 ===
+
+
+==== Pronunciation ====
+IPA(key): /vɑɾ/, [vɑ̈ɾ̞̊]
+Hyphenation: var
+
+
+==== Interjection ====
+var
+
+go ahead
+
+An expression of encouragement of the following verb, go ahead
+Synonym: haydi
+(Niğde) scram, go away, get out, piss off
+Synonym: defol
+
+
+==== Verb ====
+var
+
+second-person singular imperative of varmak
+
+
+=== Further reading ===
+“var”, in Turkish dictionaries, Türk Dil Kurumu
+Nişanyan, Sevan (2002–), “var”, in Nişanyan Sözlük
+“var”, in Türkiye'de halk ağzından derleme sözlüğü [Compilation Dictionary of Popular Speech in Turkey] (in Turkish), Ankara: Türk Dil Kurumu, 1963–1982
+
+
+

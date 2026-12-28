@@ -1,0 +1,44 @@
+selam
+https://en.wiktionary.org/?oldid=91676714
+
+== Turkish ==
+
+
+=== Alternative forms ===
+slm
+
+
+=== Etymology ===
+From Ottoman Turkish سلام (selam), from Old Anatolian Turkish سلام, from Arabic سَلَام (salām) (the sense 'greeting' of the Arabic word is likely a semantic loan from Aramaic שְׁלָמָא / ܫܠܵܡܵܐ (šəlāmā), compare its Hebrew cognate שלום (shalóm, “hello”)), likely via Classical Persian سلام (salām).
+Cognate with Gagauz seläm (“hi”), and Azerbaijani salam (“hi, hello”).
+
+
+=== Pronunciation ===
+IPA(key): (noun) /seˈlam/, (noun, definite accusative) /se.laːˈmɯ/, (greeting) /ˈse.lam/
+Hyphenation: se‧lam
+
+
+=== Interjection ===
+selam
+
+hi
+
+
+=== Noun ===
+selam (definite accusative selamı, plural selamlar)
+
+"hello" or an equivalent greeting
+
+
+==== Declension ====
+
+
+==== See also ====
+selam vermek
+selamlamak
+selamlaşmak
+selam söylemek
+
+
+=== Further reading ===
+“selam”, in Turkish dictionaries, Türk Dil Kurumu

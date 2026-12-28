@@ -1,0 +1,39 @@
+küçük
+https://en.wiktionary.org/?oldid=93564208
+
+== Turkish ==
+
+
+=== Etymology ===
+From Ottoman Turkish كوچوك (küçük, “small, little”), from Old Anatolian Turkish كِچُوكْ (kiçük, “small, little”), from Proto-Turkic *kičük, *kičüg (“small, little”). Cognate with Old Turkic 𐰚𐰃𐰲𐰏 (kičig), Karakhanid [script needed] (kičüg), Kazakh кіші (kiši), кішкене (kiškene), Uyghur كىچىك (kichik), Kyrgyz кичинекей (kicinekey), Shor кичиг, Yakut куччугуй (kuččuguy), etc. According to Clauson it is hard to explain the final /k/ and rounded vowels in modern languages like Turkish and they should be regarded as borrowings from Persian کوچک (kučak, “small”). However this is unlikely and can not be justified solely based on this assumption due to forms like küçü-l- (“to become small”), diminutive form küçü-cük and preservation of /ç/ despite the long vowel of the Persian form.
+
+
+=== Pronunciation ===
+IPA(key): /cyˈtʃyc/
+
+Hyphenation: kü‧çük
+
+
+=== Adjective ===
+küçük
+
+small, little
+minor, of little importance
+
+
+==== Declension ====
+
+
+==== Antonyms ====
+büyük
+
+
+==== Derived terms ====
+
+
+==== Related terms ====
+küçücük, küçüklük, küçülmek
+-cik, -cük (diminutive suffix)
+
+
+=== References ===

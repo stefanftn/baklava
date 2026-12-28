@@ -1,0 +1,39 @@
+simit
+https://en.wiktionary.org/?oldid=93722507
+
+== Turkish ==
+
+
+=== Etymology ===
+From Ottoman Turkish سمید (simit), from Persian سمید (semid, “semolina”), from Arabic سَمِيد (samīd, “semolina”), from Aramaic סְמִידָא / ܣܡܻܝܕܳܐ (səmīḏā), from Akkadian 𒆠𒅔𒆠𒅔𒄯𒄯 (/⁠samīdu⁠/, “a type of fine groats, coarse flour, semolina”), related to Akkadian 𒀀𒊏𒄯𒄯 (/⁠samādu⁠/, “to grind fine”).
+
+
+=== Pronunciation ===
+IPA(key): /siˈmit/
+
+
+=== Noun ===
+simit (definite accusative simidi, plural simitler)
+
+A bagel or ring doughnut shaped bread roll covered with sesame seeds.
+
+life buoy, life preserver
+(archaic) rosco, coulouri
+
+
+==== Declension ====
+
+
+==== Synonyms ====
+(dialectal, İzmir) gevrek
+
+
+==== Derived terms ====
+kandil simidi
+simitçi
+simitçilik
+
+
+=== Further reading ===
+“simit”, in Turkish dictionaries, Türk Dil Kurumu
+Ayverdi, İlhan (2010), “simit”, in Misalli Büyük Türkçe Sözlük, a reviewed and expanded single-volume edition, Istanbul: Kubbealtı Neşriyatı

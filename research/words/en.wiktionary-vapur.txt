@@ -1,0 +1,32 @@
+vapur
+https://en.wiktionary.org/?oldid=96380601
+
+== Turkish ==
+
+
+=== Etymology ===
+Inherited from Ottoman Turkish واپور (vapur, vapor), borrowed from Italian vapore (“steamship”).
+
+
+=== Pronunciation ===
+IPA(key): /va.puɾ/
+Hyphenation: va‧pur
+
+
+=== Noun ===
+vapur (definite accusative vapuru, plural vapurlar)
+
+(dated, nautical) steamship, steamboat
+ferry
+
+
+==== Declension ====
+
+
+==== Alternative forms ====
+bapur, bafur, bapır, babır, papur, papor (dialectal)
+
+
+==== Derived terms ====
+dilenci vapuru
+vapurcu

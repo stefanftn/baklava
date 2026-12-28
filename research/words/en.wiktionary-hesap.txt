@@ -1,0 +1,44 @@
+hesap
+https://en.wiktionary.org/?oldid=96640672
+
+== Turkish ==
+
+
+=== Etymology ===
+Inherited from Ottoman Turkish حساب (hısâb), borrowed from Arabic حِسَاب (ḥisāb, “account, calculation”).  
+
+
+=== Pronunciation ===
+IPA(key): /heˈsap/
+
+Hyphenation: he‧sap
+
+
+=== Noun ===
+hesap (definite accusative hesabı, plural hesaplar)
+
+calculation
+account (an official fund in bank; a registered user on a digital platform; an explanation or recollection of an event)
+bill
+
+arithmetic
+Synonym: aritmetik
+
+
+==== Declension ====
+
+
+==== Derived terms ====
+
+
+==== Related terms ====
+
+
+=== References ===
+
+
+=== Further reading ===
+“hesap”, in Turkish dictionaries, Türk Dil Kurumu
+Ayverdi, İlhan (2010), “hesap”, in Misalli Büyük Türkçe Sözlük, a reviewed and expanded single-volume edition, Istanbul: Kubbealtı Neşriyatı
+Çağbayır, Yaşar (2007), “hesap”, in Ötüken Türkçe Sözlük (in Turkish), volume 1, Istanbul: Ötüken Neşriyat, page 1936
+Nişanyan, Sevan (2002–), “hesap”, in Nişanyan Sözlük

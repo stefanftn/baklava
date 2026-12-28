@@ -1,0 +1,41 @@
+ortak
+https://en.wiktionary.org/?oldid=92683223
+
+== Turkish ==
+
+
+=== Etymology ===
+
+Inherited from Ottoman Turkish اورتاق (ortak), ultimately from Proto-Turkic *orta (“middle”), from the verb *or-. Compare orta.
+
+
+=== Pronunciation ===
+IPA(key): /oɾˈtak/
+
+Hyphenation: or‧tak
+
+
+=== Noun ===
+ortak (definite accusative ortağı, plural ortaklar)
+
+each of those who work together and are associated with one another by a common interest, partner, associate
+Synonyms: şerik, partner
+co-wife
+Synonym: kuma
+
+
+==== Declension ====
+
+
+=== Adjective ===
+ortak
+
+pertaining to or belonging to more than one person or thing, common, shared; formed through the participation of more than one person, joint
+Synonym: müşterek
+
+
+=== Derived terms ===
+
+
+=== Further reading ===
+“ortak”, in Turkish dictionaries, Türk Dil Kurumu

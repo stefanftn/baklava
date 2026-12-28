@@ -1,0 +1,43 @@
+yol
+https://en.wiktionary.org/?oldid=96677010
+
+== Turkish ==
+
+
+=== Pronunciation ===
+IPA(key): [jɔɫ]
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish یول, from Proto-Turkic *yōl (“road”). Compare Old Turkic 𐰖𐰆𐰞 (yol).
+
+
+==== Noun ====
+yol (definite accusative yolu, plural yollar)
+
+path, road, way
+voyage
+Synonym: yolculuk
+
+
+===== Declension =====
+
+
+===== Derived terms =====
+
+
+===== Related terms =====
+
+
+=== Etymology 2 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Verb ====
+yol
+
+second-person singular imperative of yolmak
+
+
+=== References ===
+Redhouse, James W. (1890), “یول”, in A Turkish and English Lexicon‎[1], Constantinople: A. H. Boyajian, page 2218

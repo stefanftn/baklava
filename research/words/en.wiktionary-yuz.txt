@@ -1,0 +1,92 @@
+yüz
+https://en.wiktionary.org/?oldid=92309503
+
+== Turkish ==
+
+
+=== Pronunciation ===
+IPA(key): /jyz/
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish یوز (yüz, “hundred”), from Old Anatolian Turkish یُوزۡ (yüz, “hundred”), from Proto-Common Turkic *yǖz (“hundred”), from Proto-Turkic *yǖŕ (“hundred”)
+Cognate with Old Turkic 𐰘𐰇𐰕 (yüz, “hundred”), Chuvash ҫӗр (śĕr, “hundred”), Kazakh жүз (jüz, “hundred”), Kyrgyz жүз (jüz, “hundred”), Turkmen ýüz (“hundred”), Tuvan чүс (çüs, “hundred”), Uzbek yuz (“hundred”), Yakut сүүс (süüs, “hundred”).
+
+
+==== Numeral ====
+yüz
+
+hundred
+
+
+===== Usage notes =====
+The indefinite article is not used:
+yüz lira ― one hundred liras
+iki yüz lira ― two hundred liras
+bin yüz lira ― one thousand and one hundred liras
+
+
+===== Derived terms =====
+
+
+=== Etymology 2 ===
+Inherited from Ottoman Turkish یوز (yüz, “face”), from Old Anatolian Turkish یوز (yüz), from Proto-Turkic *yǖŕ (“face”).
+Cognate with Azerbaijani üz (“face”), Old Turkic 𐰘𐰃𐰕 (yüz, “face”), Kyrgyz жүз (jüz, “face”), Turkmen ýüz (“face, surface”), Uzbek yuz (“face, cheek”), Yakut сүүс (süüs, “forehead”).
+
+
+==== Noun ====
+yüz (definite accusative yüzü, plural yüzler)
+
+(anatomy) face
+Synonyms: bet, beniz, sima, surat, çehre
+
+lining
+face, surface, cutting edge
+Synonym: yüzey
+side, aspect
+sense of shame, shame
+
+the blade of sharp tools
+courage, audacity
+Synonym: cüret
+
+
+===== Declension =====
+
+
+===== Derived terms =====
+
+
+==== Postposition ====
+yüz
+
+(in possessive with ablative) (with possessive pronoun) because of
+
+
+===== Derived terms =====
+
+
+=== Etymology 3 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Verb ====
+yüz
+
+second-person singular imperative of yüzmek (to swim)
+
+
+=== Etymology 4 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Verb ====
+yüz
+
+second-person singular imperative of yüzmek (to flay)
+
+
+=== Further reading ===
+“yüz”, in Turkish dictionaries, Türk Dil Kurumu
+Ayverdi, İlhan (2010), “yüz”, in Misalli Büyük Türkçe Sözlük, a reviewed and expanded single-volume edition, Istanbul: Kubbealtı Neşriyatı
+Nişanyan, Sevan (2002–), “yüz”, in Nişanyan Sözlük

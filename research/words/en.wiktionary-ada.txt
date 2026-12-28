@@ -1,0 +1,60 @@
+ada
+https://en.wiktionary.org/?oldid=96656312
+
+== Turkish ==
+
+
+=== Pronunciation ===
+IPA(key): [ada]
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish آطه (ada), from Proto-Turkic *ātag.
+
+
+==== Noun ====
+ada (definite accusative adayı, plural adalar)
+
+island, isle, a contiguous area of land totally surrounded by water
+city block, the smallest part of a town or city enclosed by streets
+
+
+===== Declension =====
+
+
+===== Derived terms =====
+
+
+===== Descendants =====
+→ Northern Kurdish: ada
+→ Zazaki: ada
+
+
+==== Further reading ====
+“ada”, in Turkish dictionaries, Türk Dil Kurumu
+Ayverdi, İlhan (2010), “ada”, in Misalli Büyük Türkçe Sözlük, a reviewed and expanded single-volume edition, Istanbul: Kubbealtı Neşriyatı
+Çağbayır, Yaşar (2007), “ada5”, in Ötüken Türkçe Sözlük (in Turkish), volume 1, Istanbul: Ötüken Neşriyat, page 107
+Nişanyan, Sevan (2002–), “ada”, in Nişanyan Sözlük
+
+
+=== Etymology 2 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Noun ====
+ada
+
+dative singular of ad
+
+
+=== Etymology 3 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Verb ====
+ada
+
+second-person singular imperative of adamak
+
+
+

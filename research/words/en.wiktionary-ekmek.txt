@@ -1,0 +1,60 @@
+ekmek
+https://en.wiktionary.org/?oldid=93622901
+
+== Turkish ==
+
+
+=== Pronunciation ===
+IPA(key): /ecˈmec/
+
+
+=== Etymology 1 ===
+From Ottoman Turkish اكمك (ekmek), from Old Anatolian Turkish اتمك (etmek), from Proto-Common Turkic *etmek. The medial consonant -t- is irregularly changed to -k- to avoid homophony with the verb etmek (“to do”) as expected.
+
+
+==== Noun ====
+ekmek (definite accusative ekmeği, plural ekmekler)
+
+bread
+Synonyms: nan, nanıaziz, (dialectal) çörek
+(figurative) one's source of money
+Synonym: kazanç
+daily bread, source of one's sustenance
+
+
+===== Declension =====
+
+
+===== Derived terms =====
+
+
+=== Etymology 2 ===
+Inherited from Ottoman Turkish اكمك (ekmek), from Old Anatolian Turkish اكمك (ekmek), from Proto-Turkic *ek- (“to sow”). Compare to Azerbaijani əkmək (“to sow”), Southern Altai эк- (ek-, “to aim at, curve”), etc.
+
+
+==== Verb ====
+ekmek (third-person singular simple present eker)
+
+(transitive) to sow, to plant
+Synonym: (for a plant) dikmek
+(transitive) to utilize soil for agriculture
+(ditransitive) to sprinkle, to scatter
+Synonym: serpmek
+(transitive, colloquial) to give somebody the slip, to evade, to ditch
+Synonyms: atlatmak, savuşmak
+(transitive, colloquial) to waste money
+(transitive, colloquial) to beat in a race
+
+
+===== Conjugation =====
+
+
+===== Derived terms =====
+
+
+=== Further reading ===
+“ekmek”, in Turkish dictionaries, Türk Dil Kurumu
+“ekmek”, in Türkiye'de halk ağzından derleme sözlüğü [Compilation Dictionary of Popular Speech in Turkey] (in Turkish), Ankara: Türk Dil Kurumu, 1963–1982
+Ayverdi, İlhan (2010), “ekmek”, in Misalli Büyük Türkçe Sözlük, a reviewed and expanded single-volume edition, Istanbul: Kubbealtı Neşriyatı
+XIII. Yüzyılından Beri Türkiye Türkçesiyle Yazılmış Kitaplarından Toplanan Tanıklarıyle Tarama Sözlüğü (Türk Dil Kurumu yayınları; 212)‎[2] (in Turkish), Ankara: Türk Dil Kurumu, 1963–1977
+Nişanyan, Sevan (2002–), “ekmek”, in Nişanyan Sözlük

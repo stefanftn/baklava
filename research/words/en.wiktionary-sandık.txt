@@ -1,0 +1,43 @@
+sandık
+https://en.wiktionary.org/?oldid=89801410
+
+== Turkish ==
+
+
+=== Pronunciation ===
+IPA(key): [sɑnˈdɯk]
+Hyphenation: san‧dık
+
+
+=== Etymology 1 ===
+Inherited from Ottoman Turkish صندوق (sandık), borrowed from Arabic صَنْدُوق (ṣandūq), borrowed from Aramaic צנדוק (ṣəndūq, “coffer, especially one storing documents, safe-guarding precious items”), borrowed from Ancient Greek σῠνθήκη (sŭnthḗkē), from σῠντῐ́θημῐ (sŭntĭ́thēmĭ, “to place or put together”), from συν- (sun-) + τίθημι (títhēmi).
+
+
+==== Noun ====
+sandık (definite accusative sandığı, plural sandıklar)
+
+chest, trunk
+coffer, strongbox
+(by extension) ballot box
+Synonym: seçim sandığı
+
+
+===== Declension =====
+
+
+===== Derived terms =====
+
+
+==== References ====
+Nişanyan, Sevan (2002–), “sandık”, in Nişanyan Sözlük
+Redhouse, James W. (1890), “صندوق”, in A Turkish and English Lexicon‎[1], Constantinople: A. H. Boyajian, page 1187
+
+
+=== Etymology 2 ===
+See the etymology of the corresponding lemma form.
+
+
+==== Verb ====
+sandık
+
+first-person plural indicative simple past of sanmak
