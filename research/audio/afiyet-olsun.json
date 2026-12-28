@@ -1,0 +1,26 @@
+[
+ {
+  "file": "LL-Q256 (tur)-ToprakM-afiyet olsun.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0933333333333333,
+  "bytes": 105004
+ },
+ {
+  "file": "LL-Q256 (tur)-MustafaCavlak-afiyet olsun.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY-SA 4.0",
+  "author": "Speaker: MustafaCavlak Recorder: MustafaCavlak",
+  "date": "2026-12-06",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.192,
+  "bytes": 114476
+ }
+]

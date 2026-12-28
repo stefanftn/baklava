@@ -1,0 +1,110 @@
+[
+ {
+  "file": "LL-Q256 (tur)-ToprakM-iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY-SA 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2021-09-18",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0533333333333332,
+  "bytes": 101164
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-on iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2022-11-13",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0533333333333332,
+  "bytes": 101164
+ },
+ {
+  "file": "LL-Q256 (tur)-Veravi95-yirmi iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC0",
+  "author": "Speaker: Veravi95 Recorder: Veravi95",
+  "date": "2023-12-29",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.296,
+  "bytes": 124460
+ },
+ {
+  "file": "LL-Q256 (tur)-Veravi95-altmış iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC0",
+  "author": "Speaker: Veravi95 Recorder: Veravi95",
+  "date": "2023-12-29",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.344,
+  "bytes": 129068
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-otuz iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0533333333333332,
+  "bytes": 101164
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-elli iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-11-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0773333333333333,
+  "bytes": 103468
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-kırk iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2025-04-19",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.9866666666666667,
+  "bytes": 94764
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-yetmiş iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2025-04-19",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.1173333333333333,
+  "bytes": 107308
+ },
+ {
+  "file": "LL-Q256 (tur)-UsuYus-doksan iki.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: UsuYus Recorder: UsuYus",
+  "date": "2026-06-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0156009070294785,
+  "bytes": 89620
+ }
+]

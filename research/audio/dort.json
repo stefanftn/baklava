@@ -1,0 +1,122 @@
+[
+ {
+  "file": "LL-Q256 (tur)-ToprakM-dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY-SA 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2021-09-18",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.8501587301587301,
+  "bytes": 75028
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-on dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2022-11-13",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.968,
+  "bytes": 92972
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-otuz dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.992,
+  "bytes": 95276
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-yirmi dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.912,
+  "bytes": 87596
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-altmış dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0133333333333334,
+  "bytes": 97324
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-elli dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-11-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.9253333333333333,
+  "bytes": 88876
+ },
+ {
+  "file": "LL-Q256 (tur)-MustafaCavlak-kırk dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: MustafaCavlak Recorder: MustafaCavlak",
+  "date": "2025-11-27",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.216,
+  "bytes": 116780
+ },
+ {
+  "file": "LL-Q256 (tur)-Yağız Kart-kırk dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC0",
+  "author": "Speaker: Yağız Kart Recorder: Yağız Kart",
+  "date": "2026-03-24",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.9333333333333333,
+  "bytes": 89644
+ },
+ {
+  "file": "LL-Q256 (tur)-Yağız Kart-yetmiş dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC0",
+  "author": "Speaker: Yağız Kart Recorder: Yağız Kart",
+  "date": "2026-03-24",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.24,
+  "bytes": 119084
+ },
+ {
+  "file": "LL-Q256 (tur)-UsuYus-doksan dört.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: UsuYus Recorder: UsuYus",
+  "date": "2026-06-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.9513605442176871,
+  "bytes": 83954
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "file": "LL-Q256 (tur)-ToprakM-yol.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY-SA 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2021-09-18",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.9430385487528344,
+  "bytes": 83220
+ },
+ {
+  "file": "LL-Q256 (tur)-Veravi95-yol.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC0",
+  "author": "Speaker: Veravi95 Recorder: Veravi95",
+  "date": "2023-11-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.872,
+  "bytes": 83756
+ },
+ {
+  "file": "LL-Q256 (tur)-hdayetozsoy-yol.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Hdayetozsoy",
+  "date": "2026-03-15",
+  "desc": "yol kelimesinin Türkçe telaffuzu",
+  "mime": "audio/wav",
+  "seconds": 1.029,
+  "bytes": 98828
+ },
+ {
+  "file": "LL-Q256 (tur)-Astacoid-yol.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY-SA 4.0",
+  "author": "Speaker: Astacoid Recorder: Astacoid",
+  "date": "2026-08-22",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.8986666666666666,
+  "bytes": 86316
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "file": "LL-Q256 (tur)-ToprakM-sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY-SA 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2021-09-18",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0359183673469388,
+  "bytes": 91412
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-on sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2022-11-13",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0533333333333332,
+  "bytes": 101164
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-otuz sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.1546666666666667,
+  "bytes": 110892
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-altmış sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-02-08",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.3146666666666667,
+  "bytes": 126252
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-yirmi sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-06-14",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.0293333333333334,
+  "bytes": 98860
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-elli sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2024-11-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.1866666666666668,
+  "bytes": 113964
+ },
+ {
+  "file": "LL-Q256 (tur)-ToprakM-kırk sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: ToprakM Recorder: ToprakM",
+  "date": "2025-04-19",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 0.96,
+  "bytes": 92204
+ },
+ {
+  "file": "LL-Q256 (tur)-MustafaCavlak-seksen sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: MustafaCavlak Recorder: MustafaCavlak",
+  "date": "2026-03-14",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.304,
+  "bytes": 125228
+ },
+ {
+  "file": "LL-Q256 (tur)-Yağız Kart-seksen sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC0",
+  "author": "Speaker: Yağız Kart Recorder: Yağız Kart",
+  "date": "2026-03-24",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.36,
+  "bytes": 130604
+ },
+ {
+  "file": "LL-Q256 (tur)-UsuYus-doksan sekiz.wav",
+  "w": 0,
+  "h": 0,
+  "license": "CC BY 4.0",
+  "author": "Speaker: UsuYus Recorder: UsuYus",
+  "date": "2026-06-01",
+  "desc": "Audio pronunciation file from the Lingua Libre project.",
+  "mime": "audio/wav",
+  "seconds": 1.105578231292517,
+  "bytes": 97556
+ }
+]
