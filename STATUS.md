@@ -13,7 +13,7 @@
 | Priče bez potvrde | `feature/unproven-tales` | gotovo |
 | 11. Završni pregled | `fix/final-review` | gotovo |
 | Povratak odakle se došlo | `feature/way-back` | gotovo |
-| Reči za put sa zvukom, priča o hrani | `feature/words` | u toku: snimke i slike preuzima `Fetch data` |
+| Reči za put sa zvukom, priča o hrani | `feature/words` | gotovo |
 
 ## Otvoreno
 - **Snimci reči:** niko ih još nije preslušao; pet reči nema snimak (hoş geldiniz, hoş bulduk, görüşürüz, sağ ol, rica ederim), pa njih čita glas uređaja ako ga ima.
