@@ -232,6 +232,24 @@ async function player(site, size) {
   await context.close();
 }
 
+// ---------- Narrow phones ----------
+// The bar of a story and the menu stay whole on the screen, however many slides a story has.
+async function narrow(site) {
+  for (const [width, height] of [[320, 568], [360, 640], [375, 667]]) {
+    const { context, page } = await open(site, `narrow ${width}`, { ...SIZES[0], width, height });
+    const cut = (where) => page.evaluate((w) => [...document.querySelectorAll('.bar .ib, #nav a')].filter((e) => e.offsetParent || getComputedStyle(e).position === 'fixed').map((e) => [e, e.getBoundingClientRect()])
+      .filter(([, r]) => r.width && (r.left < -0.5 || r.right > innerWidth + 0.5 || r.bottom > innerHeight + 0.5 || r.width < 43.5 || r.height < 43.5)).map(([e, r]) => `${w}: ${e.getAttribute('aria-label') || e.textContent.trim()} ${Math.round(r.left)}-${Math.round(r.right)}`), where);
+    const bad = [];
+    for (const p of content.presentations) {
+      await page.goto(`${site.url}#/prica/${p.id}/${p.slides.length}`); await page.locator('.bar .ib').first().waitFor();
+      bad.push(...await cut(p.id));
+    }
+    await page.goto(`${site.url}#/reci`); await page.locator('.rw').first().waitFor(); bad.push(...await cut('menu'));
+    check(!bad.length, `narrow ${width}: off the screen: ${bad.join('; ')}`);
+    await context.close();
+  }
+}
+
 // ---------- Words for the trip ----------
 async function wordsScreen(site, size) {
   const { context, page } = await open(site, `words ${size.name}`, size);
@@ -443,6 +461,7 @@ const run = async (name, fn) => { const t = Date.now(); try { const r = await fn
 await Promise.all([
   ...SIZES.map((s) => run(`screens ${s.name}`, () => screens(site, s))),
   run('offline', offline),
+  run('narrow phones', () => narrow(site)),
   (async () => { for (const s of SIZES) await run(`words ${s.name}`, () => wordsScreen(site, s)); })(),
   (async () => {
     for (const s of SIZES) await run(`player ${s.name}`, () => player(site, s));

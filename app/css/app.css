@@ -150,7 +150,7 @@ figure { margin: 0; } figcaption, .cap { font-size: 1rem; line-height: 1.25; col
 /* ---------- Story player ---------- */
 body[data-view=prica] #nav { display: none; }
 body[data-view=prica] #view { padding: 0; }
-.player { position: fixed; inset: 0; display: flex; flex-direction: column; background: var(--glaze); overflow: hidden; }
+.player { position: fixed; inset: 0; display: flex; flex-direction: column; background: var(--glaze); overflow: hidden; overflow: clip; } /* clip: a tap must never scroll the player sideways */
 .stage { flex: 1; min-height: 0; position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .slide { position: absolute; inset: 0; display: grid; grid-template-rows: minmax(0, 46fr) auto; grid-template-rows: minmax(120px, 1fr) auto; }
 .slide .media { min-height: 0; position: relative; background: var(--pale); display: flex; flex-direction: column; overflow: hidden; }
@@ -164,11 +164,12 @@ body[data-view=prica] #view { padding: 0; }
 .slide.cover { background: var(--cobalt); } .slide.cover .media { background: var(--cobalt); }
 .slide.cover .words { background: var(--glaze); }
 .bar { flex: none; display: flex; align-items: center; gap: .6rem; padding: .6rem var(--pad) calc(.6rem + var(--safe-b)); border-top: 6px solid var(--cobalt); }
-.dots { flex: 1; display: flex; justify-content: center; gap: clamp(3px, 1.2vw, 12px); }
-.dots i { width: 10px; height: 10px; transform: rotate(45deg); border: 2px solid var(--cobalt); flex: none; }
+.dots { flex: 1 1 0; min-width: 0; display: flex; justify-content: center; align-items: center; gap: clamp(3px, 1.2vw, 12px); }
+.dots i { width: 10px; aspect-ratio: 1; min-width: 0; transform: rotate(45deg); border: 2px solid var(--cobalt); flex: 0 1 auto; } /* they shrink, the buttons never leave the screen */
 .dots i.done { background: var(--turq); border-color: var(--turq); } .dots i.now { background: var(--tomato); border-color: var(--tomato); }
-@media (min-width: 900px) { .dots i { width: 14px; height: 14px; } }
-@media (min-width: 1700px) { .dots i { width: 22px; height: 22px; } }
+@media (max-width: 400px) { .bar { gap: .5rem; padding-inline: .7rem; } .dots { gap: 3px; } .dots i { border-width: 1.5px; } }
+@media (min-width: 900px) { .dots i { width: 14px; } }
+@media (min-width: 1700px) { .dots i { width: 22px; } }
 @media (min-width: 640px) {
   .slide { grid-template: minmax(0, 1fr) / minmax(0, 58fr) minmax(0, 42fr); }
   .words { max-height: none; height: 100%; padding: 2rem calc(var(--pad) * 1.4); display: flex; flex-direction: column; }
