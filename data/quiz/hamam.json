@@ -1,0 +1,10 @@
+[
+ { "q": "Šta je krasilo Zeuksipovo kupatilo?", "options": ["Statue", "Akvarijumi", "Satovi"], "answer": 0, "why": "Bilo ih je više od osamdeset, među njima Homer i Cezar.", "slide": 2, "level": 2, "sources": ["w-baths-of-zeuxippus"] },
+ { "q": "Kojim redom se ide kroz hamam?", "options": ["Od vrelog ka hladnom", "Od hladnijeg ka vrelom", "Svejedno je"], "answer": 1, "why": "Telo se tako polako navikava na toplotu.", "slide": 3, "level": 1, "sources": ["w-turkish-bath"] },
+ { "q": "Kako se zove mermerna ploča u sredini hamama?", "options": ["Sultanov sto", "Beli jastuk", "Pupčani kamen"], "answer": 2, "why": "Na njoj se leži, znoji i trlja.", "slide": 4, "level": 1, "sources": ["w-haseki-hurrem-sultan-hamami"] },
+ { "q": "Šta prolazi ispod poda hamama?", "options": ["Vreo vazduh", "Podzemna reka", "Tajni prolaz"], "answer": 0, "why": "Tako su i Rimljani grejali kupatila.", "slide": 5, "level": 1, "sources": ["w-hypocaust"] },
+ { "q": "Zašto se u hamamu nose nanule?", "options": ["Da se bude viši", "Da se ne oklizne", "Da se čuje ko dolazi"], "answer": 1, "why": "Mokar mermer je veoma klizav.", "slide": 7, "level": 1, "sources": ["w-turkish-bath"] },
+ { "q": "Šta su majke tražile u hamamu?", "options": ["Izgubljen nakit", "Dobru kuvaricu", "Ženu za sina"], "answer": 2, "why": "Bilo je to jedno od retkih mesta gde su se žene okupljale.", "slide": 10, "level": 1, "sources": ["w-turkish-bath"] },
+ { "q": "Ko je sagradio Huremin hamam kraj Aja Sofije?", "options": ["Sinan", "Jasmund", "Antemije"], "answer": 0, "why": "Godine 1556, na mestu starog Zeuksipovog kupatila.", "slide": 11, "level": 2, "sources": ["w-haseki-hurrem-sultan-hamami"] },
+ { "q": "Zašto je 1768. zabranjeno zidanje novih hamama?", "options": ["Bili su preglasni", "Trošili su previše drva i vode", "Niko nije dolazio"], "answer": 1, "why": "Stari su smeli samo da se popravljaju.", "slide": 12, "level": 2, "sources": ["w-cemberlitas-hamami"] }
+]
