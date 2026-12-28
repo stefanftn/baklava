@@ -112,12 +112,15 @@ for (const s of read('research/searches.json', [])) {
   } catch (e) { warn(`${s.id}: ${e.message}`); }
 }
 
-// 3. Chosen images -> img/<id>.webp + data/images.json
-const requests = read('data/image-requests.json', []);
-const meta = read('data/images.json', {});
+// 3. Chosen images (data/image-requests/*.json) -> img/<id>.webp + data/images/<id>.json
+const REQ = 'data/image-requests';
+const requests = fs.existsSync(REQ) ? fs.readdirSync(REQ).filter((f) => f.endsWith('.json')).flatMap((f) => read(`${REQ}/${f}`, [])) : [];
 for (const r of requests) {
   const out = `img/${r.id}.webp`;
-  if (fs.existsSync(out) && meta[r.id]?.file === r.file) continue;
+  const side = `data/images/${r.id}.json`;
+  const old = read(side, null);
+  const want = JSON.stringify([r.file, r.crop, r.width, r.q]);
+  if (fs.existsSync(out) && old?.want === want) continue;
   try {
     const width = r.width || 1280;
     const j = await api('commons.wikimedia.org', { action: 'query', titles: `File:${r.file}`, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(Math.max(width, 1280)) });
@@ -135,13 +138,9 @@ for (const r of requests) {
     fs.mkdirSync('img', { recursive: true });
     execFileSync('cwebp', ['-quiet', '-m', '6', '-q', String(r.q || 68), png, '-o', out]);
     const [ow, oh] = execFileSync('identify', ['-format', '%w %h', png]).toString().split(' ').map(Number);
-    meta[r.id] = { file: x.file, author: x.author, license: x.license, date: x.date, desc: x.desc, w: ow, h: oh };
+    write(side, `${JSON.stringify({ ...{ file: x.file, author: x.author, license: x.license, date: x.date, desc: x.desc, w: ow, h: oh }, want }, null, 1)}\n`);
     await sleep(400);
   } catch (e) { warn(`${r.id}: ${e.message}`); }
-}
-if (requests.length) {
-  const sorted = Object.fromEntries(Object.entries(meta).filter(([id]) => requests.some((r) => r.id === id)).sort(([a], [b]) => (a < b ? -1 : 1)));
-  write('data/images.json', `${JSON.stringify(sorted, null, 1)}\n`);
 }
 
 // 3b. Chosen recordings (data/audio-requests.json) -> audio/<id>.mp3 + data/audio/<id>.json. Silence is cut and the loudness evened out.
