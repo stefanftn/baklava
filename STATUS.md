@@ -14,6 +14,10 @@
 | 11. Završni pregled | `fix/final-review` | gotovo |
 | Povratak odakle se došlo | `feature/way-back` | gotovo |
 | Reči za put sa zvukom, priča o hrani | `feature/words` | gotovo |
+| Dugmad na uskim telefonima | `fix/phone-bottom` | gotovo, na sajtu |
+| Priča o janičarima | `data/janicari` | gotovo, slike stižu posebno |
+| Priča o ženama koje su vladale | `data/zene` | gotovo, slike stižu posebno |
+| Orijent ekspres, hamam, voda za grad | `data/orijent-ekspres`, `data/hamam`, `data/voda` | u izradi |
 
 ## Otvoreno
 - **Snimci reči:** niko ih još nije preslušao; pet reči nema snimak (hoş geldiniz, hoş bulduk, görüşürüz, sağ ol, rica ederim), pa njih čita glas uređaja ako ga ima.
