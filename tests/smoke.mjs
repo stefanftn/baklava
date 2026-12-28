@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { chromium } from 'playwright';
+import { launch } from './browser.mjs';
 import { startServer } from '../scripts/static-server.mjs';
 
 const siteDir = path.resolve(process.argv[2] || '_site');
@@ -19,7 +19,7 @@ const failures = new Set(), warnings = new Set();
 const fail = (m) => { if (failures.has(m)) return; failures.add(m); console.error('FAIL:', m); if (process.env.GITHUB_ACTIONS) console.log(`::error::${m}`); };
 const check = (ok, m) => { if (!ok) fail(m); return ok; };
 
-const browser = await chromium.launch();
+const browser = await launch();
 // A picture that is requested but not downloaded yet is reported by validate.mjs; here it is only a warning.
 const isPendingImage = (u) => { const id = u.match(/\/img\/([^/?]+)\.webp/)?.[1]; return id && !content.images[id]; };
 async function open(site, name, size = SIZES[1], opts = {}) {
@@ -384,7 +384,21 @@ const cacheOf = (page, scope) => page.evaluate(async (s) => (await (await caches
 const waitText = (page, text, what, timeout = 60000) => page.waitForFunction((t) => document.querySelector('.offline-line')?.textContent.includes(t), text, { timeout }).then(() => true, async () => { fail(`offline: ${what}: "${await page.locator('.offline-line').textContent().catch(() => 'no line')}"`); return false; });
 
 // The good news comes as a short note. What stays is a mark on the page, and an empty line on the home screen.
-const waitReady = (page, what) => page.waitForSelector('html[data-offline=ready]', { state: 'attached', timeout: 60000 }).then(() => true, async () => { fail(`offline: ${what}: "${await page.locator('.offline-line').textContent().catch(() => 'no line')}"`); return false; });
+const waitReady = (page, what, timeout = 60000) => page.waitForSelector('html[data-offline=ready]', { state: 'attached', timeout }).then(() => true, async () => { fail(`offline: ${what}: "${await page.locator('.offline-line').textContent().catch(() => 'no line')}"`); return false; });
+
+// After an installation the app asks for the download again by itself, up to a second later. If the server
+// recovered before that, the download would finish without the button. So the server stays broken until
+// the worker is active and nothing has asked for the broken files for a while.
+async function settled(page, requests, broken) {
+  await page.bringToFront(); // a tab in the background gets its events late
+  await page.waitForFunction(async () => (await navigator.serviceWorker.getRegistration())?.active?.state === 'activated', null, { timeout: 20000 });
+  const asked = () => requests.filter((r) => broken.test(r)).length;
+  for (let before = -1; before !== asked();) { before = asked(); await page.waitForTimeout(1500); }
+  await page.locator('[data-retry]').waitFor({ timeout: 5000 });
+}
+
+// The app also tries again by itself after 60 seconds. Only the button can finish sooner.
+const BY_BUTTON = 30000;
 
 async function offline() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'baklava-'));
@@ -416,9 +430,10 @@ async function offline() {
     if (!await waitText(page, 'Nije sve preuzeto', 'an interrupted download is not reported')) return;
     let keys = await cacheOf(page, scope);
     check(keys.length === files.length - 2 && !keys.some((k) => /proba-[12]\./.test(k)), `offline: expected ${files.length - 2} files after the interruption, found ${keys.length}`);
+    await settled(page, requests, /proba-[12]\./);
     rules.clear(); requests.length = 0;
     await page.click('[data-retry]');
-    if (!await waitReady(page, 'the download does not finish')) return;
+    if (!await waitReady(page, 'the button does not finish the download', BY_BUTTON)) return;
     check(await page.locator('.ready-note').textContent({ timeout: 2000 }).catch(() => '') === READY, 'offline: no note when everything is here');
     check(!(await page.locator('.offline-line').textContent()), 'offline: the line stays on the home screen');
     check(await page.waitForFunction(() => !document.querySelector('.ready-note'), null, { timeout: 6000 }).then(() => true, () => false), 'offline: the note does not go away');
@@ -441,9 +456,10 @@ async function offline() {
     await waitText(page, 'Nije sve preuzeto', 'a new version with a missing file claims to be ready');
     keys = await cacheOf(page, scope);
     check(keys.some((k) => k.endsWith(`proba-0.webp?h=${hashOf(IMG(0, 'v1'))}`)), 'offline: the old picture is gone before the new one arrived');
+    await settled(page, requests, /proba-0\./);
     rules.clear();
     await page.click('[data-retry]');
-    await waitReady(page, 'the new version does not get ready');
+    await waitReady(page, 'the button does not finish the new version', BY_BUTTON);
     keys = await cacheOf(page, scope);
     check(keys.length === files.length && keys.some((k) => k.endsWith(`proba-0.webp?h=${hashOf(IMG(0, 'v2'))}`)), 'offline: the new version left the cache in a wrong state');
     check(requests.every((r) => /sw\.js$|proba-0\.webp$/.test(r)), `offline: the update fetched more than what changed: ${[...new Set(requests)].slice(0, 5)}`);
