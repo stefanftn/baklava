@@ -29,13 +29,13 @@ Osnovna jedinica je pločica, kvadrat bez razmaka i bez zaobljenih uglova.
 ```
 telefon 390            računar 1280
 +-----------------+    +--------------------------------+
-| Istanbul        |    | Istanbul     poč map loz srb ? |
+| Istanbul        |    | Istanbul       pločice mapa ost |
 +-----+-----+-----+    +----+----+----+----+----+----+--+
 |priča|priča|priča|    |pr. |pr. |pr. |pr. |pr. |pr. |
 +-----+-----+-----+    +----+----+----+----+----+----+
-|   ... 12 ...    |    |pr. |pr. |pr. |pr. |pr. |pr. |
-|celina x 6       |    +----+----+----+----+----+----+
-+-navigacija------+    |cel.|cel.|cel.|cel.|cel.|cel.|
+|      ...        |    |pr. |pr. |pr. |pr. |pr. |pr. |
+|                 |    +----+----+----+----+----+----+
++-navigacija------+    |pr. |pr. |pr. |pr. |pr. |pr. |
                        +----+----+----+----+----+----+
 
 slajd, telefon         slajd, računar
@@ -61,13 +61,13 @@ slajd, telefon         slajd, računar
 - **Šiljati luk**: ulaz. Naslovni slajd svake priče i kartice ličnosti stoje u luku.
 - **Romb**: jedan slajd u nizu, jedna stanica rute.
 
-Celine imaju pločice na kobaltnoj podlozi (beli crtež), priče na beloj. Tako se na zidu odmah razlikuju.
+Priče imaju pločice na beloj podlozi i stoje na početnoj. Celine imaju kobaltne pločice (beli crtež) i stoje na strani „Ostalo“. Meni ima samo tri stavke: Pločice, Mapa, Ostalo. Nova celina dobija pločicu na „Ostalo“, a ne novo mesto u meniju.
 
 ## Crteži
 Kontura kobalt, ravne površine, najviše jedna crvena tačka po crtežu. Bez prelaza i senki. Zgrade se prepoznaju po silueti: kupola, broj minareta, kula.
 
 ## Ikonice
-Jedna debljina linije, kvadratni završeci, crtane za ovaj sajt. Gde je značenje opšte poznato (dalje, nazad, zatvori) nema reči. U navigaciji na telefonu reč ima samo otvorena celina. Svaka ikonica ima ime za čitač ekrana.
+Jedna debljina linije, kvadratni završeci, crtane za ovaj sajt. Gde je značenje opšte poznato (dalje, nazad, zatvori) nema reči. U meniju ikonica stoji uz reč, osim na položenom telefonu. Svaka ikonica ima ime za čitač ekrana.
 
 ## Pokret
 Samo kao odgovor na dodir: pločica se oboji kad se otvori, slajd klizi u smeru prsta, mapa se pomera do stanice. `prefers-reduced-motion` gasi sve.

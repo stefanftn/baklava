@@ -82,7 +82,15 @@ async function inspect(page, name, hash) {
     if (img && isPendingImage(`/${img[1]}`)) warnings.add(`picture not downloaded yet: ${img[1].split('/').pop()}`); else fail(`${name} #/${hash}: ${m}`);
   }
 }
-const sectionsOf = (page) => page.$$eval('.wall a[href]', (a) => a.map((x) => x.getAttribute('href').replace(/^#\//, '')).filter((h) => !h.startsWith('prica/')));
+// The menu, and the tiles on the screen "Ostalo"
+const sectionsOf = async (page) => {
+  await go(page, 'ostalo');
+  const all = await page.$$eval('#nav a[href], .wall a[href]', (a) => a.map((x) => x.getAttribute('href').replace(/^#\//, '')).filter(Boolean));
+  await go(page, '');
+  check(all.length > 7, `the menu and "Ostalo" lead to only ${all.length} screens`);
+  check(await page.locator('.wall a:not([data-story])').count() === 0, 'the home wall holds more than stories');
+  return all;
+};
 
 // ---------- Every screen on both sizes ----------
 async function screens(site, size) {

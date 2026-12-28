@@ -31,9 +31,9 @@ export const rewrite = (hash) => { history.replaceState(history.state, '', hash)
 // An address that does not exist gives way to another one
 export const swap = (hash) => { swapping = true; location.replace(hash); };
 
-const FAMILY = { mapa: 'mapa', mesto: 'mapa', 'mapa-osoba': 'mapa', rute: 'rute', ruta: 'rute' };
+const FAMILY = { mapa: 'mapa', mesto: 'mapa', 'mapa-osoba': 'mapa', rute: 'rute', ruta: 'rute', ostalo: '' }; // "Ostalo" is a menu, like the wall
 const parts = (h) => decodeURIComponent(h.replace(/^#\/?/, '')).split('/');
-const family = (h) => { const [name] = parts(h); return FAMILY[name] || name; };
+const family = (h) => { const [name] = parts(h); return FAMILY[name] ?? name; };
 const label = (h) => {
   const [name, id] = parts(h);
   return { prica: byId.presentations.get(id)?.title, osoba: byId.people.get(id)?.name, mesto: byId.places.get(id)?.name, ruta: byId.routes.get(id)?.title, srbija: db.serbia.timeline.find((e) => e.id === id)?.title || 'Srbija i Carigrad', loza: 'Loza i ličnosti', kviz: 'Kviz', rute: 'Šetnje', reci: 'Reči za put', 'o-sajtu': 'O sajtu' }[name] || 'Mapa';

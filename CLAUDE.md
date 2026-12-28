@@ -51,7 +51,8 @@ data/audio/<id>.json, audio/              GENERISANO u Actions (autor, licenca, 
 data/sources.json                         izvori (scripts/make-sources.mjs)
 data/image-requests/<tema>.json           koje slike se traže sa Commons-a, opis i potpis
 data/images/<id>.json, img/               GENERISANO u Actions (autor, licenca, webp)
-app/js/sections.js                        spisak celina; celina se vidi kad njen ekran ima ready = true
+app/js/sections.js                        spisak celina; celina se vidi na strani „Ostalo“ kad njen ekran ima ready = true
+app/js/wall.js                            zid pločica za početnu (priče) i „Ostalo“ (celine)
 app/js/flip.js                            crtež napred, prava slika pozadi; slika preko celog ekrana
 app/js/sound.js                           pušta snimak; bez snimka turski glas uređaja, ako ga ima
 app/js/trail.js                           odakle je čitalac došao: krstić i dugme gore levo vraćaju tamo
@@ -63,7 +64,7 @@ app/js/art/bust.js                        portreti; polje `look` u people.json b
 docs/DESIGN.md, docs/AUTHORING.md         dizajn sistem; kako se piše i crta sadržaj
 ```
 
-Adrese: `#/`, `#/prica/<id>/<slajd>`, `#/mapa`, `#/mesto/<id>`, `#/mapa-osoba/<id>`, `#/loza[/<id>]`, `#/osoba/<id>`, `#/srbija[/<id>]`, `#/rute`, `#/ruta/<id>[/<stanica>]`, `#/reci`, `#/kviz`, `#/o-sajtu`.
+Adrese: `#/`, `#/ostalo`, `#/prica/<id>/<slajd>`, `#/mapa`, `#/mesto/<id>`, `#/mapa-osoba/<id>`, `#/loza[/<id>]`, `#/osoba/<id>`, `#/srbija[/<id>]`, `#/rute`, `#/ruta/<id>[/<stanica>]`, `#/reci`, `#/kviz`, `#/o-sajtu`.
 
 **Priče bez potvrde** ne brišu se i ne mešaju sa proverenim tekstom: idu u polje `tales`, u okvir sa oznakom „Legenda“ ili „Nepotvrđeno“ (vidi `docs/AUTHORING.md`).
 

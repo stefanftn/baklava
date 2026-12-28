@@ -63,9 +63,7 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 #nav { position: fixed; z-index: 20; inset: auto 0 0 0; height: calc(var(--nav) + var(--safe-b)); padding-bottom: var(--safe-b); display: flex; background: var(--cobalt); color: var(--glaze); }
 #nav a { flex: 1 1 0; min-width: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; text-decoration: none; font-size: 1rem; line-height: 1; }
 #nav a .ico { width: 28px; height: 28px; }
-#nav a span { display: none; }
-#nav a[aria-current] { background: var(--glaze); color: var(--cobalt); font-weight: 700; flex-grow: 1.5; }
-#nav a[aria-current] span { display: block; }
+#nav a[aria-current] { background: var(--glaze); color: var(--cobalt); font-weight: 700; }
 #nav a:focus-visible { outline-offset: -5px; }
 #view { min-height: 100dvh; padding-bottom: calc(var(--nav) + var(--safe-b)); }
 @media (min-width: 900px), (min-width: 640px) and (max-height: 520px) {
@@ -74,16 +72,15 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
   #nav .brand { display: block; margin: auto auto auto 0; font: 400 calc(var(--bar) * .5)/1 'Yeseva One', serif; }
   #nav a, #nav a[aria-current] { flex: 0 0 auto; min-width: calc(var(--bar) * 1.15); padding: 0 .6rem; gap: 6px; font-size: var(--small); }
   #nav a[aria-current] { background: var(--cobalt); color: var(--glaze); }
-  #nav a span { display: block; }
   #nav a .ico { width: 1.9em; height: 1.9em; }
   #view { padding: var(--bar) 0 0; }
   .home-head { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
   .home .wall { border-top: 0; }
 }
-@media (min-width: 640px) and (max-height: 520px) { #nav a span, #nav a[aria-current] span { display: none; } }
+@media (min-width: 640px) and (max-height: 520px) { #nav a span { display: none; } }
 
 /* ---------- Home: the wall ---------- */
-.wall { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 6px solid var(--cobalt); }
+.wall { display: grid; grid-template-columns: repeat(var(--narrow), 1fr); border-block: 6px solid var(--cobalt); }
 .cell { display: block; position: relative; }
 .wide-only, .below { display: none; }
 .cell .tile { width: 100%; height: auto; }
@@ -95,15 +92,18 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 .offline-line:empty { display: none; }
 .link { background: none; border: 0; padding: .6rem .2rem; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; font-weight: 700; }
 @media (min-width: 900px), (min-width: 640px) and (max-height: 520px) {
-  .wall { grid-template-columns: repeat(7, 1fr); } .wide-only { display: block; } .narrow-only { display: none; }
+  .wall { grid-template-columns: repeat(var(--cols), 1fr); } .wide-only { display: block; } .narrow-only { display: none; }
 }
+
+/* a phone on its side: all sections in one row */
+@media (min-width: 640px) and (max-height: 520px) { body[data-view=ostalo] .wall { grid-template-columns: repeat(6, 1fr); } }
 
 /* lying screens with room: the whole wall fits below the bar, and ornament runs on to both edges */
 .wall-side { display: none; }
 @media (min-width: 900px) and (min-height: 521px) {
-  .wall-row { --cell: min(100vw / 7, (100dvh - var(--bar)) / var(--rows)); height: calc(100dvh - var(--bar)); display: flex; justify-content: center; align-items: flex-start; overflow: hidden; }
+  .wall-row { --cell: min(100vw / var(--cols), (100dvh - var(--bar)) / var(--rows)); height: calc(100dvh - var(--bar)); display: flex; justify-content: center; align-items: flex-start; overflow: hidden; }
   .below { display: block; } /* on tall screens the ornament goes on to the lower edge */
-  .wall-row .wall { flex: none; width: calc(var(--cell) * 7); border: 0; }
+  .wall-row .wall { flex: none; width: calc(var(--cell) * var(--cols)); border: 0; }
   .wall-side { flex: 1 1 0; min-width: 0; display: grid; grid-template-columns: repeat(3, var(--cell)); overflow: hidden; align-content: start; }
   .wall-side:first-child { justify-content: end; }
   /* over the corner of the wall, so that the tiles do not jump when it goes away */

@@ -21,6 +21,7 @@
 | Priča o hamamu | `data/hamam` | gotovo |
 | Priča o vodi za grad | `data/voda` | gotovo |
 | Prave slike za pet novih priča | `data/story-pictures` | gotovo |
+| Meni sa tri stavke i strana „Ostalo“ | `feature/more` | gotovo |
 
 ## Otvoreno
 - **Snimci reči:** niko ih još nije preslušao; pet reči nema snimak (hoş geldiniz, hoş bulduk, görüşürüz, sağ ol, rica ederim), pa njih čita glas uređaja ako ga ima.

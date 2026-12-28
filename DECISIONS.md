@@ -23,3 +23,4 @@ Odluke donete bez pitanja, da rad ne stoji. Najnovije su na dnu.
 19. **Priča o hrani.** Jedna priča sa najzanimljivijim jelima, umesto zasebne priče za svako. Kafa, đevrek i janičarska baklava su već u priči o čaršiji, pa se ovde ne ponavljaju.
 20. **Pet novih priča.** Korisnik je izabrao janičare, žene, hamam, Orijent ekspres i vodu za grad. Svaka ide na sajt čim je gotova, sa crtežima, a prave slike se dodaju kad ih preuzimanje donese. Na slajdu „pogodi“ crtež ne oda odgovor: rešenje se nacrta tek posle izbora.
 21. **Nova verzija preuzima smenu.** Kad se instalira vrlo brzo, browser je ponekad ostavi da čeka, pa bi se videla tek pri sledećem otvaranju. Strana je zato posle jedne sekunde podseti porukom `take-over`.
+22. **Meni sa tri stavke.** Predlog korisnika: Pločice (samo priče), Mapa, Ostalo (loza, Srbija, šetnje, reči, kviz, o sajtu). Isto važi na svim ekranima, a nove celine idu na „Ostalo“.
