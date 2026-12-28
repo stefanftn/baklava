@@ -15,7 +15,8 @@ import smacke from './scenes/macke.js';
 import ssrbija from './scenes/srbija.js';
 import shrana from './scenes/hrana.js';
 import sjanicari from './scenes/janicari.js';
+import szene from './scenes/zene.js';
 import suz_slike from './scenes/uz-slike.js';
 
-export const SCENES = { ...stri_imena, ...saja_sofija, ...shipodrom_nika, ...spad_1453, ...ssinan, ...stopkapi, ...scarsija, ...siznik, ...sbosfor, ...slegende, ...srepublika, ...smacke, ...shrana, ...sjanicari, ...ssrbija, ...suz_slike };
+export const SCENES = { ...stri_imena, ...saja_sofija, ...shipodrom_nika, ...spad_1453, ...ssinan, ...stopkapi, ...scarsija, ...siznik, ...sbosfor, ...slegende, ...srepublika, ...smacke, ...shrana, ...sjanicari, ...szene, ...ssrbija, ...suz_slike };
 export const scene = (id) => svg((SCENES[id] || (() => T(200, 200, '?', 90)))(), 400, 400, 'scene');
