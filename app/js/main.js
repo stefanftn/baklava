@@ -3,18 +3,20 @@ import { icon } from './icons.js';
 import { startOffline } from './offline.js';
 import * as home from './views/home.js';
 import * as story from './views/story.js';
+import * as more from './views/more.js';
 import { SECTIONS } from './sections.js';
 import { origin, cameBack, savedScroll } from './trail.js';
 import { esc } from './store.js';
 
 // First part of the hash -> view module { render(root, args), leave?() }, and the navigation item it belongs to
-const VIEWS = { '': [home, 'home'], prica: [story, 'home'] };
-const NAV = [['home', '#/', 'home', 'Početna']];
+const VIEWS = { '': [home, 'home'], prica: [story, 'home'], ostalo: [more, 'ostalo'] };
+const NAV = [['home', '#/', 'home', 'Pločice']];
 for (const s of SECTIONS) {
   if (!s.view.ready) continue;
-  for (const r of s.routes) VIEWS[r] = [s.view, s.id];
-  if (s.icon) NAV.push([s.id, s.href, s.icon, s.short]);
+  for (const r of s.routes) VIEWS[r] = [s.view, s.bar ? s.id : 'ostalo'];
+  if (s.bar) NAV.push([s.id, s.href, s.bar, s.short]);
 }
+NAV.push(['ostalo', '#/ostalo', 'more', 'Ostalo']);
 
 const app = document.getElementById('app');
 app.innerHTML = `<nav id="nav" aria-label="Glavni meni"><b class="brand" aria-hidden="true">Istanbul</b>${NAV.map(([id, href, ico, label]) => `<a href="${href}" data-nav="${id}" aria-label="${label}" title="${label}">${icon(ico)}<span>${label}</span></a>`).join('')}</nav><main id="view" tabindex="-1"></main>`;

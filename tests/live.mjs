@@ -26,6 +26,12 @@ for (const [name, url] of targets) {
       await page.screenshot({ path: `test-results/live-${name}-${vp.width}.png` });
       const wall = await page.$$eval('.wall a[href]', (a) => a.map((x) => x.getAttribute('href')));
       if (!wall.length) problems.push('the wall is empty');
+      wall.push(...await page.$$eval('#nav a[href]', (a) => a.map((x) => x.getAttribute('href')).filter((h) => h !== '#/')));
+      if (wall.includes('#/ostalo')) {
+        await page.evaluate(() => { location.hash = '#/ostalo'; });
+        await page.waitForSelector('body[data-view=ostalo] .wall a');
+        wall.push(...await page.$$eval('.wall a[href]', (a) => a.map((x) => x.getAttribute('href'))));
+      }
       for (const href of wall) {
         await page.evaluate((h) => { location.hash = h; }, href);
         await page.waitForFunction((v) => document.body.dataset.view === v && document.querySelector('#view').textContent.trim(), href.split('/')[1], { timeout: 5000 }).catch(() => problems.push(`${href} does not open`));

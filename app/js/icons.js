@@ -1,6 +1,7 @@
 // Line icons, 24 x 24, one stroke width. Drawn for this site.
 const I = {
   home: '<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
+  more: '<path d="M5 8.5L8.5 12 5 15.5 1.5 12zM12 8.5l3.5 3.5-3.5 3.5L8.5 12zM19 8.5l3.5 3.5-3.5 3.5-3.5-3.5z"/>',
   map: '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',
   tree: '<path d="M12 21V9M12 15H6v-3M12 15h6v-3M9 3h6v6H9zM3 7h6v5H3zM15 7h6v5h-6z"/>',
   crown: '<path d="M4 18L3 7l5 4 4-7 4 7 5-4-1 11zM4 21h16"/>',
