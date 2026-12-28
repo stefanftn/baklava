@@ -19,10 +19,10 @@ function sourcesIn(o, found = new Set()) {
   return found;
 }
 const LANG = { en: 'na engleskom', sr: 'na srpskom', tr: 'na turskom', de: 'na nemačkom', fr: 'na francuskom' };
-const sourceItem = (s) => `<li><b>${esc(latin(s.title))}</b> <span>${[`${s.site === 'Wikipedia' ? 'Vikipedija' : esc(s.site || '')} ${LANG[s.lang] || esc(s.lang || '')}`.trim(), s.revision && `verzija ${s.revision}`, s.license && esc(s.license)].filter(Boolean).join(', ')}</span></li>`;
+const sourceItem = (s) => `<li><b>${esc(latin(s.title))}</b> <span>${[`${({ Wikipedia: 'Vikipedija', Wiktionary: 'Vikirečnik', Wikivoyage: 'Vikiputovanje' }[s.site] || esc(s.site || ''))} ${LANG[s.lang] || esc(s.lang || '')}`.trim(), s.revision && `verzija ${s.revision}`, s.license && esc(s.license)].filter(Boolean).join(', ')}</span></li>`;
 const fold = (title, count, inner) => `<details><summary>${icon('plus')}<span>${esc(title)}</span><small>${count}</small></summary>${inner}</details>`;
 function sourceGroups() {
-  const parts = [...db.presentations.map((p) => [p.title, p]), ['Mesta na mapi', db.places], ['Loza i ličnosti', [db.people, db.rulers]], ['Srbija i Carigrad', db.serbia], ['Šetnje', db.routes], ['Kviz', db.quiz]];
+  const parts = [...db.presentations.map((p) => [p.title, p]), ['Mesta na mapi', db.places], ['Loza i ličnosti', [db.people, db.rulers]], ['Srbija i Carigrad', db.serbia], ['Šetnje', db.routes], ['Reči za put', [db.phrases, db.letters]], ['Kviz', db.quiz]];
   return parts.map(([title, part]) => {
     const list = [...sourcesIn(part)].map((id) => byId.sources.get(id)).filter(Boolean).sort((a, b) => a.title.localeCompare(b.title, 'sr-Latn'));
     return list.length ? fold(title, list.length, `<ul class="ab-list">${list.map(sourceItem).join('')}</ul>`) : '';
@@ -33,6 +33,13 @@ function imagesHtml() {
   if (!list.length) return '';
   return `<section><h2>Slike</h2><p>Fotografije, minijature i portreti su sa Vikimedijine ostave, pod slobodnim licencama ili bez autorskih prava. Neke su isečene da stanu na ekran.</p>
     ${fold('Sve slike i njihovi autori', list.length, `<ul class="ab-images">${list.map(([id, m]) => `<li><img src="img/${esc(id)}.webp" width="${m.w || 96}" height="${m.h || 96}" alt="" loading="lazy" decoding="async"><p>${esc(m.caption || m.alt || '')} <span class="credit">${[m.author, m.license].filter(Boolean).map(esc).join(', ')}</span>${m.file ? ` <span class="credit">${esc(m.file.replace(/\.\w+$/, '').replaceAll('_', ' '))}</span>` : ''}</p></li>`).join('')}</ul>`)}</section>`;
+}
+
+function voicesHtml() {
+  const list = db.phrases.filter((p) => db.recordings[p.id]);
+  if (!list.length) return '';
+  return `<section><h2>Glasovi</h2><p>Turske reči izgovaraju ljudi kojima je turski maternji jezik. Snimke su poklonili Vikimedijinoj ostavi pod slobodnim licencama. Skratili smo im tišinu i ujednačili jačinu.</p>
+    ${fold('Svi snimci i njihovi autori', list.length, `<ul class="ab-list">${list.map((p) => { const m = db.recordings[p.id]; return `<li><b lang="tr">${esc(p.tr)}</b> <span>${[m.author, m.license, m.file.replace(/\.\w+$/, '')].map(esc).join(', ')}</span></li>`; }).join('')}</ul>`)}</section>`;
 }
 
 function wall() {
@@ -70,6 +77,7 @@ export function render(el) {
         <dt><span class="tag">Istoričari se ne slažu</span></dt><dd>Naučnici imaju više odgovora i nijedan još nije pobedio.</dd></dl></section>
     <section class="ab-sources"><h2>Izvori</h2><p>Naslov članka, jezik, tačna verzija koju smo čitali i licenca.</p>${sourceGroups()}</section>
     ${imagesHtml()}
+    ${voicesHtml()}
     <section><h2>Mapa, crteži i slova</h2>
       <p>Obale na mapi nacrtane su prema podacima: © OpenStreetMap contributors, licenca ODbL. Mapa je crtež: stari grad je namerno uvećan, pa ne služi za snalaženje na ulici.</p>
       <p>Pločice, zgrade, likovi i ikonice nacrtani su za ovaj sajt.</p>

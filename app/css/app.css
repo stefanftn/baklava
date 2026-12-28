@@ -85,7 +85,7 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 /* ---------- Home: the wall ---------- */
 .wall { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 6px solid var(--cobalt); }
 .cell { display: block; position: relative; }
-.wide-only { display: none; }
+.wide-only, .below { display: none; }
 .cell .tile { width: 100%; height: auto; }
 .cell[data-story] { touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .cell[data-story] .tile { transition: transform .25s cubic-bezier(.3, 1.6, .5, 1); } .cell.holding { z-index: 1; } .cell.holding .tile { transform: scale(.93); transition: transform .5s ease-out; }
@@ -95,14 +95,15 @@ text.ink { fill: #12356f; } .greek { font-family: 'Yeseva One', serif; letter-sp
 .offline-line:empty { display: none; }
 .link { background: none; border: 0; padding: .6rem .2rem; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; font-weight: 700; }
 @media (min-width: 900px), (min-width: 640px) and (max-height: 520px) {
-  .wall { grid-template-columns: repeat(6, 1fr); } .wide-only { display: block; } .narrow-only { display: none; }
+  .wall { grid-template-columns: repeat(7, 1fr); } .wide-only { display: block; } .narrow-only { display: none; }
 }
 
 /* lying screens with room: the whole wall fits below the bar, and ornament runs on to both edges */
 .wall-side { display: none; }
 @media (min-width: 900px) and (min-height: 521px) {
-  .wall-row { --cell: min(100vw / 6, (100dvh - var(--bar) - 6px) / 3); display: flex; justify-content: center; overflow: hidden; border-bottom: 6px solid var(--cobalt); }
-  .wall-row .wall { flex: none; width: calc(var(--cell) * 6); border: 0; }
+  .wall-row { --cell: min(100vw / 7, (100dvh - var(--bar)) / var(--rows)); height: calc(100dvh - var(--bar)); display: flex; justify-content: center; align-items: flex-start; overflow: hidden; }
+  .below { display: block; } /* on tall screens the ornament goes on to the lower edge */
+  .wall-row .wall { flex: none; width: calc(var(--cell) * 7); border: 0; }
   .wall-side { flex: 1 1 0; min-width: 0; display: grid; grid-template-columns: repeat(3, var(--cell)); overflow: hidden; align-content: start; }
   .wall-side:first-child { justify-content: end; }
   /* over the corner of the wall, so that the tiles do not jump when it goes away */

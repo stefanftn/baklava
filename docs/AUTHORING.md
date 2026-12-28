@@ -44,6 +44,10 @@ Slika se dodaje i na karticu mesta ili ličnosti: polje `"image"` u `places.json
 ## Kviz: `data/quiz/<id>.json`
 `[{ "q": "Pitanje?", "options": ["a", "b", "c"], "answer": 0, "why": "Jedna rečenica.", "slide": 4, "level": 1, "sources": ["w-..."] }]`. Osam pitanja po priči, `level` 1 za decu, 2 za odrasle. Odgovor mora da se nalazi u priči. Pogrešni odgovori su verovatni, ne šašavi, i slične dužine kao tačan.
 
+## Reči za put: `data/phrases.json`
+`{ "id": "merhaba", "group": "Susret", "sr": "Zdravo", "tr": "Merhaba", "say": "merhaba", "note": "Kada se kaže.", "sources": ["wt-merhaba"] }`. `say` je izgovor po naški; ı, ö i ü ostaju, jer su objašnjeni na dnu ekrana. Značenje se proverava u Vikirečniku (`research/words.json` na grani `data/research`).
+Snimak: `research/audio.json` traži snimke na Commons-u, izabrani ide u `data/audio-requests.json` kao `{ "id": "merhaba", "file": "Tačno ime.wav" }`, a `Fetch data` pravi mp3. Bira se govornik kome je turski maternji i, gde može, isti glas za ceo spisak.
+
 ## Provera
 ```bash
 node scripts/validate.mjs

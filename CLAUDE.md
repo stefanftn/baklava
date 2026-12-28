@@ -45,11 +45,15 @@ data/presentations/<id>.json              prezentacije (slajdovi)
 data/routes/<id>.json                     rute; build ih sam pronalazi
 data/serbia.json, rulers.json             Srbija i Carigrad, vladari za klizač
 data/quiz/<tema>.json                     pitanja za kviz
+data/phrases.json                         reči za put: srpski, turski, izgovor, napomena (ekran #/reci)
+data/audio-requests.json                  koji snimak sa Commons-a ide uz koju reč
+data/audio/<id>.json, audio/              GENERISANO u Actions (autor, licenca, mp3)
 data/sources.json                         izvori (scripts/make-sources.mjs)
 data/image-requests/<tema>.json           koje slike se traže sa Commons-a, opis i potpis
 data/images/<id>.json, img/               GENERISANO u Actions (autor, licenca, webp)
 app/js/sections.js                        spisak celina; celina se vidi kad njen ekran ima ready = true
 app/js/flip.js                            crtež napred, prava slika pozadi; slika preko celog ekrana
+app/js/sound.js                           pušta snimak; bez snimka turski glas uređaja, ako ga ima
 app/js/trail.js                           odakle je čitalac došao: krstić i dugme gore levo vraćaju tamo
 app/js/art/scenes/<tema>.js               crteži za slajdove
 data/map.json                             GENERISANO: uprošćene obale iz OSM-a
@@ -59,7 +63,7 @@ app/js/art/bust.js                        portreti; polje `look` u people.json b
 docs/DESIGN.md, docs/AUTHORING.md         dizajn sistem; kako se piše i crta sadržaj
 ```
 
-Adrese: `#/`, `#/prica/<id>/<slajd>`, `#/mapa`, `#/mesto/<id>`, `#/mapa-osoba/<id>`, `#/loza[/<id>]`, `#/osoba/<id>`, `#/srbija[/<id>]`, `#/rute`, `#/ruta/<id>[/<stanica>]`, `#/kviz`, `#/o-sajtu`.
+Adrese: `#/`, `#/prica/<id>/<slajd>`, `#/mapa`, `#/mesto/<id>`, `#/mapa-osoba/<id>`, `#/loza[/<id>]`, `#/osoba/<id>`, `#/srbija[/<id>]`, `#/rute`, `#/ruta/<id>[/<stanica>]`, `#/reci`, `#/kviz`, `#/o-sajtu`.
 
 **Priče bez potvrde** ne brišu se i ne mešaju sa proverenim tekstom: idu u polje `tales`, u okvir sa oznakom „Legenda“ ili „Nepotvrđeno“ (vidi `docs/AUTHORING.md`).
 

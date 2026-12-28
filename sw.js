@@ -10,8 +10,8 @@ const CACHE = `baklava:${SCOPE}`;
 const HASHES = new Map(FILES.map(([p, h]) => [p, h]));
 const keyFor = (p) => `${ROOT}${p}?h=${HASHES.get(p)}`;
 const pathOf = (url) => url.slice(ROOT.length).split('?')[0];
-// Files needed to open the app at all. Images follow in the background.
-const isShell = (p) => !p.startsWith('img/');
+// Files needed to open the app at all. Images and recordings follow in the background.
+const isShell = (p) => !/^(img|audio)\//.test(p);
 const outOfSpace = (e) => e?.name === 'QuotaExceededError';
 
 // The hosting may answer with an older or cut-off file for a while after a new version is published.

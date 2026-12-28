@@ -27,6 +27,8 @@ const I = {
   photo: '<path d="M3 5h18v14H3zM3 17l6-6 5 5 3-3 4 4M15 8h2v2h-2z"/>',
   sketch: '<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4M4 20l5-1"/>',
   bigger: '<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>',
+  sound: '<path d="M4 9h4l5-5v16l-5-5H4z"/><path class="w1" d="M16 9c2 2 2 4 0 6"/><path class="w2" d="M19 6c4 4 4 8 0 12"/>',
+  talk: '<path d="M3 4h12v9H9l-4 4v-4H3zM18 9h3v8h-2v4l-4-4h-4v-1"/>',
   heart: '<path d="M12 20C4 14 3 11 3 8a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1c0 3-1 6-9 12z"/>',
 };
 export const icon = (name) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${I[name] || ''}</svg>`;
