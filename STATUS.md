@@ -19,7 +19,7 @@
 | Priča o ženama koje su vladale | `data/zene` | gotovo, slike stižu posebno |
 | Priča o Orijent ekspresu | `data/orijent-ekspres` | gotovo, slike stižu posebno |
 | Priča o hamamu | `data/hamam` | gotovo, slike stižu posebno |
-| Voda za grad | `data/voda` | u izradi |
+| Priča o vodi za grad | `data/voda` | gotovo, slike stižu posebno |
 
 ## Otvoreno
 - **Snimci reči:** niko ih još nije preslušao; pet reči nema snimak (hoş geldiniz, hoş bulduk, görüşürüz, sağ ol, rica ederim), pa njih čita glas uređaja ako ga ima.

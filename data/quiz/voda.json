@@ -1,0 +1,10 @@
+[
+ { "q": "Zašto je Carigrad morao da dovodi vodu izdaleka?", "options": ["Oko njega je slano more", "Reke su bile zaleđene", "Kiša nikad nije padala"], "answer": 0, "why": "Rečica Likos nije bila dovoljna za tako velik grad.", "slide": 2, "level": 1, "sources": ["w-theodosius-cistern"] },
+ { "q": "Šta je akvadukt?", "options": ["Podzemno jezero", "Most koji nosi vodu", "Brod sa buradima"], "answer": 1, "why": "Kanal preko njega prelazi dolinu.", "slide": 3, "level": 1, "sources": ["w-valens-aqueduct"] },
+ { "q": "Koliko je bio dug vodovod iz 373. godine?", "options": ["28 kilometara", "128 kilometara", "268 kilometara"], "answer": 2, "why": "Kasnije je produžen za još 451 kilometar.", "slide": 4, "level": 2, "sources": ["w-valens-aqueduct"] },
+ { "q": "Ko je 626. presekao vodovod?", "options": ["Avari", "Krstaši", "Osmanlije"], "answer": 0, "why": "Popravljen je tek posle 132 godine.", "slide": 6, "level": 2, "sources": ["w-valens-aqueduct"] },
+ { "q": "Šta je danas u praznoj Aecijevoj cisterni?", "options": ["Bioskop", "Fudbalski stadion", "Parking"], "answer": 1, "why": "Pre toga je u njoj raslo povrće.", "slide": 7, "level": 1, "sources": ["w-cistern-of-aetius"] },
+ { "q": "Čime se Pjer Žil vozio ispod kuća?", "options": ["Kolima", "Splavom od buradi", "Čamcem"], "answer": 2, "why": "Između stubova cisterne, a ispod njega su plivale ribe.", "slide": 8, "level": 1, "sources": ["w-basilica-cistern"] },
+ { "q": "Koliko stubova ima cisterna Hiljadu i jedan stub?", "options": ["224", "1001", "336"], "answer": 0, "why": "Hiljadu i jedan na turskom znači: mnogo.", "slide": 9, "level": 2, "sources": ["w-cistern-of-philoxenos"] },
+ { "q": "Šta znači ime Taksim?", "options": ["Bunar", "Podela", "Kamen"], "answer": 1, "why": "Odatle se voda razvodila po gradu.", "slide": 11, "level": 1, "sources": ["w-taksim-square"] }
+]

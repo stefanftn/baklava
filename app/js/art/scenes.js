@@ -18,7 +18,8 @@ import sjanicari from './scenes/janicari.js';
 import szene from './scenes/zene.js';
 import sorijent from './scenes/orijent.js';
 import shamam from './scenes/hamam.js';
+import svoda from './scenes/voda.js';
 import suz_slike from './scenes/uz-slike.js';
 
-export const SCENES = { ...stri_imena, ...saja_sofija, ...shipodrom_nika, ...spad_1453, ...ssinan, ...stopkapi, ...scarsija, ...siznik, ...sbosfor, ...slegende, ...srepublika, ...smacke, ...shrana, ...sjanicari, ...szene, ...sorijent, ...shamam, ...ssrbija, ...suz_slike };
+export const SCENES = { ...stri_imena, ...saja_sofija, ...shipodrom_nika, ...spad_1453, ...ssinan, ...stopkapi, ...scarsija, ...siznik, ...sbosfor, ...slegende, ...srepublika, ...smacke, ...shrana, ...sjanicari, ...szene, ...sorijent, ...shamam, ...svoda, ...ssrbija, ...suz_slike };
 export const scene = (id) => svg((SCENES[id] || (() => T(200, 200, '?', 90)))(), 400, 400, 'scene');
