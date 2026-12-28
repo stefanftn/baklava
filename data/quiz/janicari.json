@@ -1,0 +1,10 @@
+[
+ { "q": "Šta janičar nosi spreda na kapi?", "options": ["Kašiku", "Pero", "Ključ"], "answer": 0, "why": "To je znak da zajedno jedu i ratuju: bratstvo kašike.", "slide": 4, "level": 1, "sources": ["w-janissary"] },
+ { "q": "Šta je janičarima u početku bilo zabranjeno?", "options": ["Da nose brkove", "Da se žene", "Da primaju platu"], "answer": 1, "why": "Smeli su da se ožene tek kad odu iz službe.", "slide": 3, "level": 1, "sources": ["w-janissary"] },
+ { "q": "Ko je čorbadžija?", "options": ["Dvorski lekar", "Svirač bubnja", "Komandant odreda"], "answer": 2, "why": "Činovi su imali imena iz kuhinje.", "slide": 5, "level": 1, "sources": ["w-janissary"] },
+ { "q": "Kako se zove janičarski orkestar?", "options": ["Mehter", "Odžak", "Divan"], "answer": 0, "why": "Ukinut je zajedno sa janičarima, a obnovljen 1952.", "slide": 7, "level": 1, "sources": ["w-janissary"] },
+ { "q": "Zašto početnici zimi skupljaju sneg?", "options": ["Da ohlade topove", "Da sultan leti pije hladno", "Da ugase požare"], "answer": 1, "why": "Čuvali su ga pod zemljom celo leto.", "slide": 8, "level": 1, "sources": ["w-janissary"] },
+ { "q": "Kog sultana su janičari ubili 1622?", "options": ["Murata Četvrtog", "Osmana Drugog", "Ahmeda Trećeg"], "answer": 1, "why": "Hteo je novu vojsku, a njima je zatvorio kafane.", "slide": 10, "level": 2, "sources": ["w-osman-ii"] },
+ { "q": "Šta je počelo 1804. zbog nasilja dahija?", "options": ["Prvi srpski ustanak", "Seoba Srba", "Boj na Mišaru"], "answer": 0, "why": "Dahije su bile janičari koji nisu slušali sultana.", "slide": 11, "level": 1, "sources": ["w-janissary"] },
+ { "q": "Kako se u Istanbulu zove dan kad su janičari ukinuti?", "options": ["Crni petak", "Tihi dan", "Srećan događaj"], "answer": 2, "why": "Na Balkanu su ga zvali Zao događaj.", "slide": 12, "level": 2, "sources": ["w-auspicious-incident"] }
+]

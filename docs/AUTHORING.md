@@ -33,6 +33,7 @@ Svaki slajd ima `sources`, a gde pominje mesto ili ličnost i `places`, `people`
 ## Crteži: `app/js/art/scenes/<id>.js`
 Izvozi `{ 'id-scene': () => svgString }`, polje 400 x 400 (nebo je već obojeno; površine tla i mora vuci od -300 do 700, jer se na širokom ekranu vidi više). Delovi su u `app/js/art/kit.js` (primitive `P C E R G T`, figure, zgrade, konji, talasi...), zgrade sa mape kroz `placeArt(id)`.
 - Boje samo kroz klase: `k` kobalt, `t` tirkiz, `r` paradajz (najviše jedan detalj po crtežu), `p` bledo, `w` belo, `m` srednje plavo, `l` svetli tirkiz; `o` kontura, `ln` linija, `s1` tanka, `s3` debela.
+- Na slajdu `guess` crtež ne sme da oda odgovor: deo u `<g class="after-reveal">` pojavi se tek posle odgovora, a `before-reveal` tada nestane.
 - Bez `style=`, prelaza i senki. Scena priča ono što piše u tekstu, a ne ukras.
 - Id scene mora biti jedinstven na celom sajtu; počni ga temom.
 
