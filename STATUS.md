@@ -12,8 +12,12 @@
 | 9. Ostale teme | `data/pad-1453-sinan`, `data/topkapi-carsija`, `data/iznik-legende`, `data/bosfor-republika-macke` | gotovo, po dve ili tri teme na grani jer dele crteže |
 | Priče bez potvrde | `feature/unproven-tales` | gotovo |
 | 11. Završni pregled | `fix/final-review` | gotovo |
+| Povratak odakle se došlo | `feature/way-back` | gotovo |
+| Reči za put sa zvukom, priča o hrani | `feature/words` | gotovo |
 
 ## Otvoreno
-- **Turske reči** u celini o Srbiji: izvor potvrđuje da su pozajmljene, ali turski oblici i objašnjenja nisu poređeni sa rečnikom.
+- **Snimci reči:** niko ih još nije preslušao; pet reči nema snimak (hoş geldiniz, hoş bulduk, görüşürüz, sağ ol, rica ederim), pa njih čita glas uređaja ako ga ima.
+- **Nove šetnje i nove priče:** korisnik bira kasnije.
+- **Reč lakrdija** u celini o Srbiji: turski oblik nije potvrđen u rečniku; ostale 44 jesu.
 - **Pravi telefon i Safari:** rad bez interneta je proveren samo u Chromium-u.
 - **Slike:** neki slajdovi, mesta i ličnosti nemaju slobodnu fotografiju, pa tu stoje naši crteži.

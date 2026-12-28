@@ -232,6 +232,53 @@ async function player(site, size) {
   await context.close();
 }
 
+// ---------- Words for the trip ----------
+async function wordsScreen(site, size) {
+  const { context, page } = await open(site, `words ${size.name}`, size);
+  await page.goto(`${site.url}#/reci`); await page.locator('.rw').first().waitFor();
+  const tabs = await page.locator('.layer-tabs [data-group]').count(), seen = new Set(), off = [], mute = [];
+  for (let g = 0; g < tabs; g++) {
+    await page.locator('.layer-tabs [data-group]').nth(g).click();
+    // turning a tile shows the Turkish word and leaves the tile where it was
+    for (const r of await page.evaluate(() => [...document.querySelectorAll('.rw')].map((box) => {
+      const b = box.querySelector('.wt'), a = b.getBoundingClientRect(); b.click();
+      const z = b.getBoundingClientRect();
+      return { id: box.dataset.id, moved: Math.abs(a.left - z.left) + Math.abs(a.top - z.top), text: b.textContent, sound: Boolean(box.querySelector('.rw-play')) };
+    }))) {
+      const w = content.phrases.find((x) => x.id === r.id); seen.add(r.id);
+      if (r.moved > 1 || !r.text.includes(w.tr)) off.push(r.id);
+      if (w.audio && !r.sound) mute.push(r.id);
+    }
+  }
+  check(seen.size === content.phrases.length, `words ${size.name}: ${seen.size} of ${content.phrases.length} words are on the screen`);
+  check(!off.length, `words ${size.name}: badly turned: ${off}`);
+  check(!mute.length, `words ${size.name}: no speaker: ${mute}`);
+  await inspect(page, size.name, 'reci turned');
+  // every recording can be decoded and is not empty or silent
+  const bad = await page.evaluate(async (ids) => {
+    const ctx = new OfflineAudioContext(1, 1, 32000), out = [];
+    for (const id of ids) {
+      try {
+        const b = await ctx.decodeAudioData(await (await fetch(`audio/${id}.mp3`)).arrayBuffer());
+        const loud = b.getChannelData(0).reduce((m, x) => Math.max(m, Math.abs(x)), 0);
+        if (b.duration < 0.2 || b.duration > 5 || loud < 0.1) out.push(`${id} ${b.duration.toFixed(2)} s, peak ${loud.toFixed(2)}`);
+      } catch (e) { out.push(`${id} ${e.message}`); }
+    }
+    return out;
+  }, content.phrases.filter((w) => w.audio).map((w) => w.audio));
+  check(!bad.length, `words ${size.name}: recordings: ${bad.join('; ')}`);
+  // the speaker turns the tile, plays, and stops by itself
+  const first = content.phrases.find((w) => w.audio);
+  if (check(first, 'words: there are no recordings')) {
+    await page.locator('.layer-tabs [data-group]', { hasText: first.group }).click();
+    const box = page.locator(`.rw[data-id="${first.id}"]`);
+    await box.locator('.rw-play').click();
+    check(await page.waitForFunction((id) => document.querySelector(`.rw[data-id="${id}"].turned.speaking`), first.id, { timeout: 2000 }).then(() => true, () => false), `words ${size.name}: the speaker does not play`);
+    check(await page.waitForFunction(() => !document.querySelector('.speaking'), null, { timeout: 6000 }).then(() => true, () => false), `words ${size.name}: the word does not end`);
+  }
+  await context.close();
+}
+
 // ---------- Quiz ----------
 async function quiz(site, size, teams) {
   const name = `quiz ${teams} team(s) ${size.name}`;
@@ -396,6 +443,7 @@ const run = async (name, fn) => { const t = Date.now(); try { const r = await fn
 await Promise.all([
   ...SIZES.map((s) => run(`screens ${s.name}`, () => screens(site, s))),
   run('offline', offline),
+  (async () => { for (const s of SIZES) await run(`words ${s.name}`, () => wordsScreen(site, s)); })(),
   (async () => {
     for (const s of SIZES) await run(`player ${s.name}`, () => player(site, s));
     for (const [s, t] of [[SIZES[0], 1], [SIZES[0], 2], [SIZES[1], 2]]) await run(`quiz ${t} ${s.name}`, () => quiz(site, s, t));

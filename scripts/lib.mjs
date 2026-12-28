@@ -29,6 +29,16 @@ export function loadImages() {
   for (const r of requests) if (meta[r.id]) images[r.id] = { ...meta[r.id], author: meta[r.id].author || r.author, alt: r.alt, caption: r.caption };
   return { requests, images };
 }
+// Phrases for the trip. A recording is named in data/audio-requests.json (same id); author and licence are written by Actions.
+export function loadPhrases() {
+  const { phrases, letters } = readJson('data/phrases.json', { phrases: [], letters: [] });
+  const recordings = {};
+  for (const r of readJson('data/audio-requests.json', [])) {
+    const m = readJson(`data/audio/${r.id}.json`, null);
+    if (m && fs.existsSync(path.join(ROOT, `audio/${r.id}.mp3`))) recordings[r.id] = m;
+  }
+  return { phrases: phrases.map((p) => (recordings[p.id] ? { ...p, audio: p.id } : p)), letters, recordings };
+}
 const readQuiz = () => {
   const d = path.join(ROOT, 'data/quiz');
   return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json')).sort().flatMap((f) => readJson(`data/quiz/${f}`).map((q) => ({ story: f.replace(/\.json$/, ''), ...q }))) : [];
@@ -46,6 +56,7 @@ export function loadContent() {
     rulers: readJson('data/rulers.json', { eras: [], rulers: [] }),
     quiz: readQuiz(),
     images: loadImages().images,
+    ...loadPhrases(),
     sources: readJson('data/sources.json', []),
     map: readJson('data/map.json', null),
   };

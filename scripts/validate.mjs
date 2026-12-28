@@ -3,7 +3,7 @@
 // downloaded yet are a warning; with --strict (CI) they are an error.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, loadContent, loadImages } from './lib.mjs';
+import { ROOT, readJson, loadContent, loadImages } from './lib.mjs';
 import { SCENES } from '../app/js/art/scenes.js';
 import { PLACE_ART } from '../app/js/art/places.js';
 import { EMBLEMS } from '../app/js/art/tiles.js';
@@ -94,6 +94,17 @@ for (const [t, list] of [['person', c.people], ['place', c.places], ['story', c.
 }
 for (const e of c.serbia.timeline) { const w = `serbia ${e.id || e.year}`; year(w, e.year); sourced(w, e); known(w, e.people, people, 'person'); known(w, e.places, places, 'place'); if (e.story) known(w, [e.story], stories, 'presentation'); if (e.image || e.art) picture(w, e, true); if (words(e.text) > 80) err(w, `text has ${words(e.text)} words`); }
 for (const x of c.serbia.words) sourced(`word ${x.word}`, x);
+const recorded = new Set();
+for (const r of readJson('data/audio-requests.json', [])) {
+  recorded.add(r.id);
+  const m = c.recordings[r.id], w = `recording ${r.id}`;
+  if (!c.phrases.some((p) => p.id === r.id)) err(w, 'no phrase with this id');
+  if (!m) (strict ? errors : warnings).push(`${w}: not downloaded yet`);
+  else { if (!m.author || !m.license) err(w, 'no author or licence'); if (!(m.seconds > 0.15 && m.seconds < 6)) err(w, `${m.seconds} seconds`); }
+}
+ids(c.phrases, 'phrases');
+for (const p of c.phrases) { const w = `phrase ${p.id}`; for (const k of ['sr', 'tr', 'say', 'group']) if (!p[k]) err(w, `no ${k}`); sourced(w, p); }
+for (const l of c.letters) { if (!l.letter || !l.text) err('letters', 'no letter or text'); sourced(`letter ${l.letter}`, l); }
 for (const r of c.rulers.rulers) { year(`ruler ${r.name}`, r.from); year(`ruler ${r.name}`, r.to); if (r.person) known(`ruler ${r.name}`, [r.person], people, 'person'); }
 c.quiz.forEach((q, i) => {
   const w = `quiz ${q.story} ${i + 1}`;
@@ -107,7 +118,7 @@ for (const o of [...c.places, ...c.people]) if (o.image) image(`card ${o.id}`, o
 for (const id of Object.keys(c.images)) if (!c.images[id].author || !c.images[id].license) err(`image ${id}`, 'no author or licence');
 
 // Language: Latin script, no long dashes, no links in stories
-const RAW = new Set(['sources', 'images', 'map']);
+const RAW = new Set(['sources', 'images', 'map', 'recordings']);
 (function walk(o, at) {
   if (typeof o === 'string') {
     if (/[–—]/.test(o)) err(at, `long dash in "${o.slice(0, 60)}"`);

@@ -56,7 +56,8 @@ async function connect() {
     const found = await navigator.serviceWorker.register('sw.js');
     if (found !== reg) found.addEventListener('updatefound', () => watch(found.installing));
     reg = found;
-    if (reg.active) ask(); else watch(reg.installing || reg.waiting);
+    // registering again does not look for a new version by itself, and the browser's own check may come late
+    if (reg.active) { ask(); reg.update().catch(() => {}); } else watch(reg.installing || reg.waiting);
   } catch (e) {
     if (e.name === 'SecurityError' || e.name === 'NotSupportedError') update({ supported: false }); else failed();
   }

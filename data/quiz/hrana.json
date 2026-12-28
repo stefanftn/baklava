@@ -1,0 +1,10 @@
+[
+ { "q": "Šta kuvar mora dobro da skuva da bi dobio posao u palati?", "options": ["Pirinač", "Jagnje", "Ribu"], "answer": 0, "why": "Kuvare su proveravali na najjednostavnijem jelu.", "slide": 3, "level": 1, "sources": ["w-ottoman-cuisine"] },
+ { "q": "Šta je tavukgesu?", "options": ["Supa od dagnji", "Slatki puding sa piletinom", "Pita sa sirom"], "answer": 1, "why": "Ime znači pileće grudi, a meso je rastavljeno na tanke niti.", "slide": 4, "level": 1, "sources": ["w-tavuk-gogsu"] },
+ { "q": "Koje jelo se zove „imam se onesvestio“?", "options": ["Punjena paprika", "Punjeni patlidžan", "Pečeni krompir"], "answer": 1, "why": "Imam bajildi je patlidžan punjen lukom i paradajzom.", "slide": 5, "level": 1, "sources": ["w-imam-bayildi"] },
+ { "q": "Odakle je reč kumpir stigla u Anadoliju?", "options": ["Sa Balkana", "Iz Egipta", "Iz Persije"], "answer": 0, "why": "Doneli su je balkanski Turci, a rođaka je našeg krompira.", "slide": 6, "level": 2, "sources": ["w-kumpir"] },
+ { "q": "Zašto se u Turskoj posle Prvog svetskog rata pije sve više čaja?", "options": ["Kafa je bila zabranjena", "Kafa je postala skupa", "Čaj je stizao na poklon"], "answer": 1, "why": "Kafa se uvozila i bila je skupa, a čaj je mogao da se gaji kod kuće.", "slide": 7, "level": 2, "sources": ["w-tea-in-turkey"] },
+ { "q": "Uz koju priču ide slatkiš ašura?", "options": ["O Trojanskom konju", "O Aladinovoj lampi", "O Nojevoj barci"], "answer": 2, "why": "Priča kaže da je skuvana od svega što je na barci ostalo.", "slide": 8, "level": 1, "sources": ["w-ashure"] },
+ { "q": "Koliko je bozadžinica u 17. veku izbrojao Evlija Čelebija?", "options": ["Trideset", "Tri stotine", "Tri hiljade"], "answer": 1, "why": "U njima je radilo više od hiljadu ljudi.", "slide": 10, "level": 2, "sources": ["w-boza"] },
+ { "q": "Šta je imaret?", "options": ["Kuhinja sa besplatnom hranom", "Pijaca začina", "Carska poslastičarnica"], "answer": 0, "why": "Krajem 18. veka imareti u gradu hrane i trideset hiljada ljudi dnevno.", "slide": 12, "level": 1, "sources": ["w-imaret"] }
+]
