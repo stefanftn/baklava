@@ -99,5 +99,21 @@
 {"id": "kac", "q": "kaç"},
 {"id": "ne-kadar", "q": "ne kadar"},
 {"id": "var", "q": "var"},
-{"id": "yok", "q": "yok"}
+{"id": "yok", "q": "yok"},
+{"id": "hosgeldiniz", "q": "hoşgeldiniz"},
+{"id": "hos-geldin", "q": "hoş geldin"},
+{"id": "sagol", "q": "sağol"},
+{"id": "gorusmek-uzere", "q": "görüşmek üzere"},
+{"id": "buyrun", "q": "buyrun"},
+{"id": "buyur", "q": "buyur"},
+{"id": "ozur", "q": "özür"},
+{"id": "rica", "q": "rica"},
+{"id": "tesekkur", "q": "teşekkür"},
+{"id": "memnun-oldum", "q": "memnun oldum"},
+{"id": "anlamadim", "q": "anlamadım"},
+{"id": "iyiyim2", "q": "iyiyim"},
+{"id": "dost", "q": "dost"},
+{"id": "gunes", "q": "güneş"},
+{"id": "bayram", "q": "bayram"},
+{"id": "kapi2", "q": "kapı"}
 ]

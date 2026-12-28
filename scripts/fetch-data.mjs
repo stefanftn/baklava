@@ -30,6 +30,11 @@ const api = async (host, params) => {
 };
 const strip = (h = '') => h.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;|&#160;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').toLowerCase();
+const FREE = /^(cc0|cc[ -]by|public domain|pd|no restrictions|attribution|fal|gfdl)/i;
+const info = (p) => {
+  const i = p.imageinfo?.[0]; const m = i?.extmetadata || {};
+  return i && { file: p.title.replace(/^File:/, ''), w: i.width, h: i.height, license: strip(m.LicenseShortName?.value), author: strip(m.Artist?.value).slice(0, 160), date: strip(m.DateTimeOriginal?.value).slice(0, 60), desc: strip(m.ImageDescription?.value).slice(0, 220), thumb: i.thumburl, mime: i.mime };
+};
 const T0 = Date.now(), late = () => Date.now() - T0 > 18 * 60000; // stop in time so that what we have gets committed
 const warn = (m) => console.log(`::warning::${m}`);
 
@@ -68,9 +73,11 @@ for (const s of read('research/audio.json', [])) {
   const f = `research/audio/${s.id}.json`;
   if (fs.existsSync(f)) continue;
   try {
-    const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: `intitle:"${s.q}" filetype:audio`, gsrnamespace: '6', gsrlimit: '50', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata' });
-    const list = (j.query?.pages || []).filter((p) => /^File:(LL-Q256 |Tr-)/i.test(p.title)).map((p) => ({ ...info(p), seconds: p.imageinfo?.[0]?.duration, bytes: p.imageinfo?.[0]?.size }));
-    if (list.length) write(f, JSON.stringify(list, null, 1)); else warn(`audio ${s.id}: none among ${j.query?.pages?.length ?? 0}`);
+    const find = async (q) => ((await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: `${q} filetype:audio`, gsrnamespace: '6', gsrlimit: '50', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata' })).query?.pages || []).filter((p) => /^File:(LL-Q256 |Tr-)/i.test(p.title));
+    let pages = await find(`intitle:"Q256" intitle:"${s.q}"`);
+    if (!pages.length) pages = await find(`intitle:"${s.q}"`);
+    const list = pages.map((p) => ({ ...info(p), seconds: p.imageinfo?.[0]?.duration, bytes: p.imageinfo?.[0]?.size }));
+    if (list.length) write(f, JSON.stringify(list, null, 1)); else warn(`audio ${s.id}: none`);
     await sleep(500);
   } catch (e) { warn(`audio ${s.id}: ${e.message}`); }
 }
@@ -84,12 +91,6 @@ for (const t of read('research/raw.json', [])) {
     write(f, j.query.pages[0].revisions[0].slots.main.content);
   } catch (e) { warn(`raw ${t}: ${e.message}`); }
 }
-
-const FREE = /^(cc0|cc[ -]by|public domain|pd|no restrictions|attribution|fal|gfdl)/i;
-const info = (p) => {
-  const i = p.imageinfo?.[0]; const m = i?.extmetadata || {};
-  return i && { file: p.title.replace(/^File:/, ''), w: i.width, h: i.height, license: strip(m.LicenseShortName?.value), author: strip(m.Artist?.value).slice(0, 160), date: strip(m.DateTimeOriginal?.value).slice(0, 60), desc: strip(m.ImageDescription?.value).slice(0, 220), thumb: i.thumburl, mime: i.mime };
-};
 
 // 2. Commons searches, with a numbered contact sheet for each
 for (const s of read('research/searches.json', [])) {
