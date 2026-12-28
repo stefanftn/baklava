@@ -88,6 +88,7 @@ async function downloadAll() {
 }
 
 self.addEventListener('message', (e) => {
+  if (e.data === 'take-over') { e.waitUntil(self.skipWaiting()); return; }
   if (e.data !== 'download') return;
   running ??= downloadAll().finally(() => { running = null; });
   e.waitUntil(running);

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "hamam-krov",
+  "file": "Rooftop of Çemberlitaş Hamamı.jpg",
+  "alt": "Kupola hamama spolja, puna malih ispupčenja",
+  "caption": "Kupola hamama Čemberlitaš, gledana sa krova."
+ },
+ {
+  "id": "hamam-nanule-foto",
+  "file": "Çinili Hamam, Zeyrek 38.jpg",
+  "alt": "Stare drvene nanule na visokim potpeticama u muzejskoj vitrini",
+  "caption": "Stare nanule u muzeju hamama Činili.",
+  "crop": [
+   0.02,
+   0.24,
+   0.93,
+   0.57
+  ]
+ },
+ {
+  "id": "hamam-hurem-foto",
+  "file": "Bath of Roxelane Istanbul 2007.jpg",
+  "alt": "Zgrada od kamena i cigle sa velikom kupolom, oko nje drveće",
+  "caption": "Huremin hamam kraj Aja Sofije."
+ },
+ {
+  "id": "hamam-cemberlitas-foto",
+  "file": "2013-01-02 Çemberlitaş Hamamı Istanbul.jpg",
+  "alt": "Hamam sa kupolom iznad ulice sa radnjama",
+  "caption": "Hamam Čemberlitaš iz 1584. i danas radi."
+ }
+]

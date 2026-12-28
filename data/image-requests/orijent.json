@@ -1,0 +1,44 @@
+[
+ {
+  "id": "orijent-reklama",
+  "file": "Aff ciwl orient express4 jw.jpg",
+  "alt": "Stari šareni plakat sa natpisom Orient Express i slikom Carigrada",
+  "caption": "Reklama za Orijent ekspres iz 1888. godine."
+ },
+ {
+  "id": "orijent-vagon",
+  "file": "Orient Express Buchs.jpg",
+  "alt": "Tamnoplavi vagon sa velikim zlatnim grbom",
+  "caption": "Stari vagon Nagelmakersove firme, sa zlatnim grbom."
+ },
+ {
+  "id": "orijent-restoran",
+  "file": "Lille flandres orient express wagon restaurant.jpg",
+  "alt": "Dugačak plavi vagon na stanici",
+  "caption": "Stari vagon-restoran Orijent ekspresa na stanici u Francuskoj."
+ },
+ {
+  "id": "orijent-stanica-foto",
+  "file": "Bahnhofsfront-Istanbul-Sirkeci retouched 2.jpg",
+  "alt": "Stanica od cigle sa kupolom, dva tornja i okruglim prozorom",
+  "caption": "Stara zgrada stanice Sirkedži."
+ },
+ {
+  "id": "orijent-pera-foto",
+  "file": "Pera Palas Hotel, İstanbul (13080114043).jpg",
+  "alt": "Visoka ugaona zgrada sa mnogo prozora i balkona, crno-bela fotografija",
+  "caption": "Hotel Pera Palas na staroj fotografiji."
+ },
+ {
+  "id": "orijent-soba-411",
+  "file": "Hotel Pera Palace - Istanbul.jpg",
+  "alt": "Hotelska soba sa mesinganim krevetom i slikama na zidu",
+  "caption": "Soba 411 u hotelu Pera Palas, posvećena Agati Kristi."
+ },
+ {
+  "id": "orijent-nagelmakers",
+  "file": "Georges Nagelmackers par Nadar.jpg",
+  "alt": "Stara fotografija čoveka sa bradom, u dugom kaputu, sa šeširom u ruci",
+  "caption": "Žorž Nagelmakers na fotografiji čuvenog Nadara."
+ }
+]

@@ -40,8 +40,12 @@ function ask() {
   listen();
 }
 // The first installation has no active worker yet. When it fails (connection, space) nobody else would tell the reader.
+// A new worker takes over by itself, but now and then the browser leaves it waiting when it was installed
+// very quickly. Without a reminder the reader would stay on the old version until the next visit.
+const takeOver = () => setTimeout(() => reg?.waiting?.postMessage('take-over'), 1000);
 function watch(worker) {
   worker?.addEventListener('statechange', () => {
+    if (worker.state === 'installed') takeOver();
     if (worker.state === 'activated') ask();
     if (worker.state === 'redundant' && !reg.active) failed();
   });
@@ -57,7 +61,7 @@ async function connect() {
     if (found !== reg) found.addEventListener('updatefound', () => watch(found.installing));
     reg = found;
     // registering again does not look for a new version by itself, and the browser's own check may come late
-    if (reg.active) { ask(); reg.update().catch(() => {}); } else watch(reg.installing || reg.waiting);
+    if (reg.active) { ask(); reg.update().then(takeOver, () => {}); } else watch(reg.installing || reg.waiting);
   } catch (e) {
     if (e.name === 'SecurityError' || e.name === 'NotSupportedError') update({ supported: false }); else failed();
   }
