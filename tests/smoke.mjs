@@ -142,6 +142,28 @@ async function player(site, size) {
     await page.mouse.move(x + 100, y); await page.mouse.down(); await page.mouse.move(x - 100, y, { steps: 5 }); await page.mouse.up(); await at(2, 'drag');
     await page.mouse.click(x - box.width * 0.4, y); await at(1, 'click on the left');
   }
+  // the way back: closing a card returns to the section it was opened from, to the same spot
+  {
+    const at = () => page.evaluate(() => [location.hash, Math.round(scrollY)]);
+    const ends = async (hash, what) => check(await page.waitForFunction((h) => location.hash === h, hash, { timeout: 3000 }).then(() => true, () => false), `player ${size.name}: ${what}: at ${(await at())[0]} instead of ${hash}`);
+    await page.goto(`${site.url}#/srbija`); await page.locator('.trace').first().waitFor();
+    await page.locator('.trace').first().scrollIntoViewIfNeeded(); await page.waitForTimeout(150);
+    const y = (await at())[1];
+    await page.locator('.trace').first().click(); await page.locator('.place-card .pc-close').waitFor();
+    check((await page.locator('.way-back').textContent()) === 'Srbija i Carigrad', `player ${size.name}: a place does not name the way back`);
+    await page.locator('.pc-close').click(); await ends('#/srbija', 'closing a place opened from Serbia');
+    await page.waitForTimeout(150);
+    check(Math.abs((await at())[1] - y) < 60, `player ${size.name}: the way back lost the spot: ${(await at())[1]} instead of ${y}`);
+    // place -> person -> place, and a story in between: every step returns
+    await page.goto(`${site.url}#/mesto/sulejmanija`); await page.locator('.place-card .who a').first().click(); await page.locator('.person .row[href^="#/prica/"]').first().click();
+    await page.locator('.player').waitFor(); await page.locator('[data-go="1"]').click();
+    await page.locator('.shut').click(); await page.locator('.person').waitFor();
+    await page.locator('.person .back').click(); await ends('#/mesto/sulejmanija', 'back from a person');
+    // from the menu there is nothing to return to
+    await page.goto(`${site.url}#/`); await page.locator('#nav a[data-nav=mapa]').click(); await page.locator('.map-svg').waitFor();
+    check(!(await page.locator('.way-back').count()), `player ${size.name}: a way back where there is none`);
+    await page.goto(`${site.url}#/`); await page.locator('.wall').waitFor(); // the stories below start from the wall
+  }
   // before and after: the line follows the finger, also far from the middle of the picture, and the slide stays
   for (const p of content.presentations) for (const [i, s] of p.slides.entries()) if (s.kind === 'compare') {
     const hash = `#/prica/${p.id}/${i + 1}`;

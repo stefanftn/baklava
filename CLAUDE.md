@@ -50,6 +50,7 @@ data/image-requests/<tema>.json           koje slike se traže sa Commons-a, opi
 data/images/<id>.json, img/               GENERISANO u Actions (autor, licenca, webp)
 app/js/sections.js                        spisak celina; celina se vidi kad njen ekran ima ready = true
 app/js/flip.js                            crtež napred, prava slika pozadi; slika preko celog ekrana
+app/js/trail.js                           odakle je čitalac došao: krstić i dugme gore levo vraćaju tamo
 app/js/art/scenes/<tema>.js               crteži za slajdove
 data/map.json                             GENERISANO: uprošćene obale iz OSM-a
 scripts/                                  build, validate, add-route, fetch-data, static-server

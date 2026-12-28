@@ -5,6 +5,7 @@ import { coverArt, tile } from '../art/tiles.js';
 import { canShow } from '../sections.js';
 import { icon } from '../icons.js';
 import { flipHtml, turn } from '../flip.js';
+import { origin, leaveBy, rewrite, swap } from '../trail.js';
 import { figureHtml, creditHtml, chip, tagHtml, talesHtml, iconButton, reducedMotion } from '../ui.js';
 
 let story, at = 0, root, onKey;
@@ -36,10 +37,11 @@ const body = (s) => {
   return `${tagHtml(s.tag)}${h}<p>${rich(s.text)}</p>${links(s)}`;
 };
 const closing = () => {
+  const from = origin();
   const i = db.presentations.indexOf(story), next = db.presentations[(i + 1) % db.presentations.length];
   return `<section class="slide end"><div class="media"><div class="cell glazed fresh">${tile(story.emblem, esc(story.short))}</div></div>
     <div class="words"><h2 tabindex="-1">Pločica je na zidu.</h2><p>${esc(story.end || 'Ova priča je sada deo vašeg zida.')}</p>${talesHtml(story.tales)}
-    <div class="actions">${next && next !== story ? `<a class="btn" href="#/prica/${next.id}">${icon('next')}<span>${esc(next.title)}</span></a>` : ''}<a class="btn quiet" href="#/">${icon('home')}<span>Zid pločica</span></a></div></div></section>`;
+    <div class="actions">${next && next !== story ? `<a class="btn" href="#/prica/${next.id}">${icon('next')}<span>${esc(next.title)}</span></a>` : ''}${from ? `<a class="btn quiet from" href="#/">${icon('prev')}<span>${esc(from.label)}</span></a>` : ''}<a class="btn quiet" href="#/">${icon('home')}<span>Zid pločica</span></a></div></div></section>`;
 };
 
 function draw(dir = 0) {
@@ -51,7 +53,7 @@ function draw(dir = 0) {
   root.querySelector('.pos').textContent = `Slajd ${Math.min(at + 1, story.slides.length)} od ${story.slides.length}`;
   root.querySelector('[data-go="-1"]').disabled = at === 0;
   root.querySelector('[data-go="1"]').disabled = at === count() - 1;
-  if (s) wire(s, stage);
+  if (s) wire(s, stage); else if (stage.querySelector('.from')) leaveBy(stage.querySelector('.from'));
   // the next picture should already be there when the finger moves
   const n = story.slides[at + 1];
   for (const id of [n?.image, n?.before?.image, n?.after?.image]) if (id) new Image().src = `img/${id}.webp`;
@@ -91,21 +93,22 @@ function wire(s, stage) {
 function go(d) {
   const n = at + d;
   if (n < 0 || n >= count()) return;
-  history.replaceState(null, '', `#/prica/${story.id}/${n + 1}`);
+  rewrite(`#/prica/${story.id}/${n + 1}`);
   at = n; draw(d);
 }
 
 export function render(el, [id, n]) {
   root = el;
   story = byId.presentations.get(id);
-  if (!story) { location.replace('#/'); return; }
+  if (!story) { swap('#/'); return; }
   progress.open(story.id);
   at = Math.min(Math.max(Number(n || 1) - 1, 0), count() - 1);
   root.innerHTML = `<article class="player" aria-label="${esc(story.title)}"><div class="stage"></div>
-    <footer class="bar"><a class="ib" href="#/" aria-label="Zatvori priču" title="Zatvori priču">${icon('close')}</a>
+    <footer class="bar"><a class="ib shut" href="#/" aria-label="Zatvori priču" title="Zatvori priču">${icon('close')}</a>
     <div class="dots" aria-hidden="true">${story.slides.map(() => '<i></i>').join('')}<i></i></div><span class="pos sr"></span>
     ${iconButton('prev', 'Prethodni slajd', '', 'data-go="-1"')}${iconButton('next', 'Sledeći slajd', 'main', 'data-go="1"')}</footer></article>`;
   root.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => go(Number(b.dataset.go))));
+  leaveBy(root.querySelector('.shut'));
   const stage = root.querySelector('.stage');
   let x0 = null, y0 = 0;
   stage.addEventListener('pointerdown', (e) => { x0 = e.target.closest('.media.compare') ? null : e.clientX; y0 = e.clientY; });
@@ -126,7 +129,7 @@ export function render(el, [id, n]) {
     if (['ArrowRight', 'PageDown'].includes(e.key) || (e.key === ' ' && !e.target.closest?.('button, a'))) { e.preventDefault(); go(1); }
     if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
     if (['ArrowUp', 'ArrowDown'].includes(e.key) || (e.key === 'Enter' && !e.target.closest?.('button, a'))) { const card = root.querySelector('.flip'); if (card) { e.preventDefault(); turn(card); } }
-    if (e.key === 'Escape') location.hash = '#/';
+    if (e.key === 'Escape') root.querySelector('.shut').click();
   };
   removeEventListener('keydown', onKey);
   addEventListener('keydown', onKey);

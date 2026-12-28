@@ -2,6 +2,7 @@
 // Rows are plain HTML; the vine that joins fathers and sons is drawn behind them after the layout is measured.
 import { db, byId, esc } from '../store.js';
 import { canShow } from '../sections.js';
+import { rewrite } from '../trail.js';
 import { icon } from '../icons.js';
 import { epochMotif } from '../art/tiles.js';
 import { P, C, G, saz, carnation, star, crescent, rep } from '../art/svg.js';
@@ -132,7 +133,7 @@ function choose(id, write = true) {
   t.panel.firstElementChild.innerHTML = p ? panelHtml(p) : guide();
   t.panel.firstElementChild.scrollTop = 0;
   if (write && id) reveal();
-  if (write) history.replaceState(history.state, '', id ? `#/loza/${id}` : '#/loza');
+  if (write) rewrite(id ? `#/loza/${id}` : '#/loza');
   draw();
 }
 
