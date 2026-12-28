@@ -1,0 +1,10 @@
+[
+ { "q": "Ko u haremu ima najviše mesto?", "options": ["Sultanova majka", "Sultanova sestra", "Najstarija robinja"], "answer": 0, "why": "Zove se valide sultan. Bez nje niko ne ulazi i ne izlazi.", "slide": 2, "level": 1, "sources": ["w-imperial-harem"] },
+ { "q": "Šta je Sulejman učinio za Hurem, a drugi sultani za robinje nisu?", "options": ["Dao joj je vojsku", "Venčao se sa njom", "Napravio joj je brod"], "answer": 1, "why": "Prvo ju je oslobodio, a onda se oženio njome.", "slide": 3, "level": 1, "sources": ["w-hurrem-sultan"] },
+ { "q": "Kada će, piše Hurem, proći kuga?", "options": ["Kad padne sneg", "Kad procvetaju lale", "Kad opadne lišće"], "answer": 2, "why": "Tako su govorili stari, piše ona Sulejmanu.", "slide": 4, "level": 2, "sources": ["w-hurrem-sultan"] },
+ { "q": "Koja kraljica je Safiji poslala kočiju?", "options": ["Francuska", "Engleska", "Španska"], "answer": 1, "why": "Jelisaveta Prva. Dve vladarke su se dopisivale.", "slide": 6, "level": 1, "sources": ["w-safiye-sultan-wife-of-murad-iii"] },
+ { "q": "Odakle je Kosem slušala sednice sa vezirima?", "options": ["Iza zavese", "Sa krova", "Iz bašte"], "answer": 0, "why": "Vladala je umesto maloletnog sina Murata Četvrtog.", "slide": 7, "level": 1, "sources": ["w-kosem-sultan"] },
+ { "q": "Zašto je Kosem prerušena išla po zatvorima?", "options": ["Da traži špijune", "Da plati tuđe dugove", "Da prebroji stražare"], "answer": 1, "why": "Dužnike su potom puštali kućama.", "slide": 8, "level": 1, "sources": ["w-kosem-sultan"] },
+ { "q": "Šta je Turhan sagradila na ulazu u Dardanele?", "options": ["Dva svetionika", "Dve palate", "Dve tvrđave"], "answer": 2, "why": "Po jednu na svakoj obali. Obe i danas stoje.", "slide": 10, "level": 2, "sources": ["w-turhan-sultan"] },
+ { "q": "Koliko je trajala gradnja Nove džamije?", "options": ["66 godina", "6 godina", "16 godina"], "answer": 0, "why": "Safija ju je počela, a Turhan završila.", "slide": 11, "level": 2, "sources": ["w-new-mosque-istanbul"] }
+]

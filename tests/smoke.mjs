@@ -183,6 +183,15 @@ async function player(site, size) {
     }
     check(await page.evaluate((h) => location.hash === h, hash), `player ${size.name}: ${hash}: moving the line changes the slide`);
   }
+  // after an answer both the right and the wrong option stay readable
+  for (const p of content.presentations) for (const [i, s] of p.slides.entries()) if (s.kind === 'guess') {
+    await page.goto(`${site.url}#/prica/${p.id}/${i + 1}`); await page.locator(`[data-opt="${(s.answer + 1) % s.options.length}"]`).click();
+    const low = await page.evaluate(() => {
+      const lum = (c) => c.match(/[\d.]+/g).slice(0, 3).map((v) => { const x = v / 255; return x <= 0.04 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }).reduce((n, x, k) => n + x * [0.2126, 0.7152, 0.0722][k], 0);
+      return ['right', 'miss'].filter((k) => { const c = getComputedStyle(document.querySelector(`.options .${k}`)), a = lum(c.color), b = lum(c.backgroundColor); return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05) < 4.5; });
+    });
+    check(!low.length, `player ${size.name}: ${p.id}/${i + 1}: hard to read: ${low}`);
+  }
   // a drawing with the real picture on its back: turn, enlarge, zoom, close, turn back, swipe on
   const two = content.presentations.flatMap((p) => p.slides.map((s, i) => ({ s, hash: `#/prica/${p.id}/${i + 1}` }))).find(({ s }) => s.image && s.art);
   if (check(two, 'player: no slide has both a drawing and a picture')) {

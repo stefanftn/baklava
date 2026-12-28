@@ -167,6 +167,8 @@ body[data-view=prica] #view { padding: 0; }
 .dots { flex: 1 1 0; min-width: 0; display: flex; justify-content: center; align-items: center; gap: clamp(3px, 1.2vw, 12px); }
 .dots i { width: 10px; aspect-ratio: 1; min-width: 0; transform: rotate(45deg); border: 2px solid var(--cobalt); flex: 0 1 auto; } /* they shrink, the buttons never leave the screen */
 .dots i.done { background: var(--turq); border-color: var(--turq); } .dots i.now { background: var(--tomato); border-color: var(--tomato); }
+/* part of a drawing that would give the answer away */
+.slide:not(.revealed) .after-reveal, .slide.revealed .before-reveal { display: none; }
 @media (max-width: 400px) { .bar { gap: .5rem; padding-inline: .7rem; } .dots { gap: 3px; } .dots i { border-width: 1.5px; } }
 @media (min-width: 900px) { .dots i { width: 14px; } }
 @media (min-width: 1700px) { .dots i { width: 22px; } }
@@ -202,7 +204,7 @@ body[data-view=prica] #view { padding: 0; }
 .layer-tabs button[aria-pressed=true] { background: var(--cobalt); color: var(--glaze); }
 [data-part] { cursor: pointer; transition: opacity .25s; } [data-part].dim { opacity: .28; }
 .options { flex-direction: column; } .options button:disabled { cursor: default; opacity: 1; color: var(--muted); border-color: var(--mid); }
-.options .right { background: var(--cobalt); color: var(--glaze); opacity: 1 !important; } .options .miss { border-color: var(--tomato); color: var(--tomato); opacity: 1 !important; }
+.options button.right:disabled { background: var(--cobalt); color: var(--glaze); opacity: 1 !important; } .options button.miss:disabled { border-color: var(--tomato); color: var(--tomato); opacity: 1 !important; }
 
 /* ---------- Drawing in front, picture on the back ---------- */
 .flip { position: relative; flex: 1; align-self: stretch; min-width: 0; min-height: 0; width: 100%; perspective: 1600px; background: var(--cobalt); cursor: pointer; }
