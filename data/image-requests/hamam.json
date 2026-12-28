@@ -9,7 +9,13 @@
   "id": "hamam-nanule-foto",
   "file": "Çinili Hamam, Zeyrek 38.jpg",
   "alt": "Stare drvene nanule na visokim potpeticama u muzejskoj vitrini",
-  "caption": "Stare nanule u muzeju hamama Činili."
+  "caption": "Stare nanule u muzeju hamama Činili.",
+  "crop": [
+   0.02,
+   0.24,
+   0.93,
+   0.57
+  ]
  },
  {
   "id": "hamam-hurem-foto",
