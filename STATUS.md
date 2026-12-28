@@ -15,15 +15,16 @@
 | Povratak odakle se došlo | `feature/way-back` | gotovo |
 | Reči za put sa zvukom, priča o hrani | `feature/words` | gotovo |
 | Dugmad na uskim telefonima | `fix/phone-bottom` | gotovo, na sajtu |
-| Priča o janičarima | `data/janicari` | gotovo, slike stižu posebno |
-| Priča o ženama koje su vladale | `data/zene` | gotovo, slike stižu posebno |
-| Priča o Orijent ekspresu | `data/orijent-ekspres` | gotovo, slike stižu posebno |
-| Priča o hamamu | `data/hamam` | gotovo, slike stižu posebno |
-| Priča o vodi za grad | `data/voda` | gotovo, slike stižu posebno |
+| Priča o janičarima | `data/janicari` | gotovo |
+| Priča o ženama koje su vladale | `data/zene` | gotovo |
+| Priča o Orijent ekspresu | `data/orijent-ekspres` | gotovo |
+| Priča o hamamu | `data/hamam` | gotovo |
+| Priča o vodi za grad | `data/voda` | gotovo |
+| Prave slike za pet novih priča | `data/story-pictures` | gotovo |
 
 ## Otvoreno
 - **Snimci reči:** niko ih još nije preslušao; pet reči nema snimak (hoş geldiniz, hoş bulduk, görüşürüz, sağ ol, rica ederim), pa njih čita glas uređaja ako ga ima.
-- **Nove šetnje i nove priče:** korisnik bira kasnije.
+- **Nove šetnje:** korisnik bira kasnije.
 - **Reč lakrdija** u celini o Srbiji: turski oblik nije potvrđen u rečniku; ostale 44 jesu.
 - **Pravi telefon i Safari:** rad bez interneta je proveren samo u Chromium-u.
 - **Slike:** neki slajdovi, mesta i ličnosti nemaju slobodnu fotografiju, pa tu stoje naši crteži.
