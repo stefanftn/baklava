@@ -4,7 +4,7 @@
  "license": "CC BY-SA 4.0",
  "date": "2024-08-03 17:01:46",
  "desc": "Tiled Hammam, Zeyrek",
- "w": 960,
- "h": 1280,
- "want": "[\"Çinili Hamam, Zeyrek 38.jpg\",null,null,null]"
+ "w": 1190,
+ "h": 973,
+ "want": "[\"Çinili Hamam, Zeyrek 38.jpg\",[0.02,0.24,0.93,0.57],null,null]"
 }
