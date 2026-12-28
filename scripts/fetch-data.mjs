@@ -47,6 +47,34 @@ for (const a of read('research/articles.json', [])) {
   } catch (e) { warn(`${a}: ${e.message}`); }
 }
 
+// 1a. Dictionary and phrasebook pages: "en.wiktionary:merhaba" -> research/words/
+for (const a of read('research/words.json', [])) {
+  const [site, title] = a.split(/:(.*)/);
+  const f = `research/words/${site}-${slug(title.toLocaleLowerCase('tr'))}.txt`;
+  if (fs.existsSync(f)) continue;
+  try {
+    const p = (await api(`${site}.org`, { action: 'query', prop: 'extracts|info', explaintext: '1', redirects: '1', titles: title })).query.pages[0];
+    if (p.missing || !p.extract) { warn(`no page ${a}`); continue; }
+    // of a dictionary page only the Turkish part is needed
+    const part = site.includes('wiktionary') ? (p.extract.match(/^== Turkish ==\n[\s\S]*?(?=^== [^=]|(?![\s\S]))/m)?.[0] || '') : p.extract;
+    if (!part) { warn(`no Turkish part in ${a}`); continue; }
+    write(f, `${p.title}\nhttps://${site}.org/?oldid=${p.lastrevid}\n\n${part}\n`);
+    await sleep(300);
+  } catch (e) { warn(`${a}: ${e.message}`); }
+}
+
+// 1c. Recordings of Turkish words on Commons -> research/audio/<id>.json
+for (const s of read('research/audio.json', [])) {
+  const f = `research/audio/${s.id}.json`;
+  if (fs.existsSync(f)) continue;
+  try {
+    const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: `intitle:"${s.q}" filetype:audio`, gsrnamespace: '6', gsrlimit: '50', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata' });
+    const list = (j.query?.pages || []).filter((p) => /^File:(LL-Q256 |Tr-)/i.test(p.title)).map((p) => ({ ...info(p), seconds: p.imageinfo?.[0]?.duration, bytes: p.imageinfo?.[0]?.size }));
+    if (list.length) write(f, JSON.stringify(list, null, 1)); else warn(`audio ${s.id}: none among ${j.query?.pages?.length ?? 0}`);
+    await sleep(500);
+  } catch (e) { warn(`audio ${s.id}: ${e.message}`); }
+}
+
 // 1b. Raw wikitext, for the tables that plain text leaves out
 for (const t of read('research/raw.json', [])) {
   const f = `research/raw/${slug(t)}.wiki`;

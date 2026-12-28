@@ -13,6 +13,8 @@ on:
       - research/articles.json
       - research/searches.json
       - research/osm.json
+      - research/words.json
+      - research/audio.json
       - data/image-requests.json
   workflow_dispatch:
 
