@@ -1,0 +1,10 @@
+[
+ { "q": "Koja dva grada je spajao Orijent ekspres?", "options": ["Pariz i Istanbul", "London i Atinu", "Rim i Moskvu"], "answer": 0, "why": "Išao je s kraja na kraj Evrope.", "slide": 1, "level": 1, "sources": ["w-orient-express"] },
+ { "q": "Šta je bilo za desert na probnoj vožnji 1882?", "options": ["Baklava", "Puding od čokolade", "Sladoled"], "answer": 1, "why": "Posle kamenica, supe, ribe i mesa.", "slide": 3, "level": 1, "sources": ["w-orient-express"] },
+ { "q": "Kako su putnici 1883. prešli poslednji deo puta?", "options": ["Balonom", "Kočijom", "Brodom"], "answer": 2, "why": "Od Varne se plovilo Crnim morem.", "slide": 5, "level": 1, "sources": ["w-orient-express"] },
+ { "q": "Kroz koja dva naša grada je voz išao od 1885?", "options": ["Beograd i Niš", "Novi Sad i Suboticu", "Kragujevac i Užice"], "answer": 0, "why": "Od Niša se dalje putovalo kočijom do Plovdiva.", "slide": 6, "level": 1, "sources": ["w-orient-express"] },
+ { "q": "Pored čije bašte prolazi pruga do stanice Sirkedži?", "options": ["Patrijarhove", "Sultanove", "Gradske"], "answer": 1, "why": "Uz zidine donje bašte Topkapija, sa dozvolom sultana Abdula Aziza.", "slide": 7, "level": 2, "sources": ["w-sirkeci-railway-station"] },
+ { "q": "Šta je hotel Pera Palas imao prvi u gradu?", "options": ["Bazen", "Bioskop", "Električni lift"], "answer": 2, "why": "Bio je drugi takav u Evropi.", "slide": 8, "level": 1, "sources": ["w-pera-palace-hotel"] },
+ { "q": "Koliko dana je voz 1929. bio zarobljen u snegu?", "options": ["Šest", "Dva", "Dvadeset"], "answer": 0, "why": "Mećava ga je zaustavila kod Čerkezkeja, već u Turskoj.", "slide": 9, "level": 2, "sources": ["w-murder-on-the-orient-express"] },
+ { "q": "Ko u knjizi Agate Kristi rešava zločin u vozu?", "options": ["Šerlok Holms", "Poaro", "Gospođica Marpl"], "answer": 1, "why": "Voz je u knjizi zavejan kod Vinkovaca.", "slide": 10, "level": 1, "sources": ["w-murder-on-the-orient-express"] }
+]

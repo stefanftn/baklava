@@ -1,5 +1,5 @@
 // The tile wall. A tile is 200 x 200 and joins its neighbours without a gap: corners form whole rosettes.
-import { P, C, R, G, E, T, rep, rosette, tulip, carnation, saz, bud, arch, dome, crescent, star, cat, waves, galley, crenels, bricks, stem, portrait } from './svg.js';
+import { P, C, R, G, E, T, rep, roundArch, rosette, tulip, carnation, saz, bud, arch, dome, crescent, star, cat, waves, galley, crenels, bricks, stem, portrait } from './svg.js';
 import { placeArt } from './places.js';
 
 const at = (inner, s = 1, y = 128) => G(inner, 100, y, s);
@@ -24,6 +24,9 @@ export const EMBLEMS = {
   hrana: () => E(100, 122, 68, 14, 't o') + E(100, 118, 54, 9, 'w o') + [[70, 100, 0], [130, 100, 0], [100, 66, 1]].map(([x, y, top]) => G(P('M-32-4V12L0 28 32 12V-4L0 12Z', 'm o') + P('M0 12V28M-32 4L0 20 32 4', 'ln') + P('M0-20L32-4 0 12-32-4Z', 'w o') + rep(3, (i) => C(-9 + i * 9, -4 + (i % 2) * 3 - 1, 3.4, top ? 'r' : 't')), x, y)).join(''),
   janicari: () => P('M66 118L68 66C78 34 124 36 142 72 152 92 156 112 152 130 138 122 128 112 122 98V118Z', 'w o') + P('M88 44C112 48 132 76 142 118', 'ln s1') + R(62, 102, 66, 22, 'k o') + rep(3, (i) => rosette(76 + i * 19, 113, 7, 6, 'w', 'm', 'r')) + P('M95 104V74', 'ln s3') + E(95, 62, 9, 14, 'm o') + E(95, 62, 4.5, 8.5, 'w'),
   zene: () => P('M52 118L44 64 70 88 100 44 130 88 156 64 148 118Z', 't o') + R(50, 114, 100, 14, 'k o') + rep(5, (i) => C(62 + i * 19, 121, 3.4, 'w')) + C(100, 44, 6, 'r o') + C(44, 63, 5, 'w o') + C(156, 63, 5, 'w o') + G(R(-22, -14, 44, 28, 'w o') + P('M-22-14L0 4 22-14', 'ln') + C(0, 4, 5, 'r o'), 100, 95),
+  orijent: () => P('M40 116L28 132H58Z', 'r o') + R(48, 76, 62, 38, 'k o', 7) + P('M58 76L54 52H78L74 76Z', 'k o') + R(50, 46, 32, 8, 't o') + R(108, 58, 38, 56, 't o') + R(116, 66, 22, 20, 'w o') + R(103, 50, 50, 9, 'k o') + C(48, 92, 6, 'w o') + R(46, 112, 102, 8, 'm o') + [[66, 122], [94, 122], [130, 122]].map(([x, y]) => C(x, y, 11, 'w o') + C(x, y, 3, 'k')).join('') + P('M66 122H130', 'ln s3') + [[72, 36, 6], [88, 30, 8], [108, 32, 10]].map(([x, y, r]) => C(x, y, r, 'w o')).join(''),
+  hamam: () => P('M44 124V96H156V124Z', 'w o') + P('M50 96C50 60 74 44 100 44 126 44 150 60 150 96Z', 'k o') + rep(3, (k) => rep(3 + k * 2, (i) => star(100 + (i - 1 - k) * 17, 58 + k * 14, 5.5, 'w', 6))) + arch(86, 124, 28, 26, 't o') + rep(2, (i) => P(`M${64 + i * 72} 118c-5-5 5-9 0-15`, 'ln tl')) + P('M92 44H108L105 34H95Z', 'r o'),
+  voda: () => R(38, 74, 124, 54, 'w o') + rep(3, (i) => roundArch(46 + i * 38, 128, 30, 38, 'k o')) + R(32, 62, 136, 13, 't o') + P('M40 68q8-5 15 0t15 0 15 0 15 0 15 0 15 0 15 0 15 0', 'ln wl') + P('M100 22C90 36 86 42 86 48A14 14 0 0 0 114 48C114 42 110 36 100 22Z', 'm o') + rep(3, (i) => C(61 + i * 38, 84, 3.6, 'r')),
   kviz: () => P('M76 66C74 36 128 34 126 66 124 84 100 84 100 106', 'ln s3 q') + C(100, 124, 7, 'r o') + saz(74, 66, 0.4, -130, true) + bud(134, 106, 0.9, 40, 't') + bud(66, 106, 0.9, -40, 't'),
   sajt: () => P('M100 52C80 40 56 42 42 48V118C58 112 82 112 100 124 118 112 142 112 158 118V48C144 42 120 40 100 52Z', 'w o') + P('M100 52V124', 'ln') + rep(3, (i) => P(`M54 ${66 + i * 14}C66 ${63 + i * 14} 78 ${64 + i * 14} 88 ${70 + i * 14}M146 ${66 + i * 14}C134 ${63 + i * 14} 122 ${64 + i * 14} 112 ${70 + i * 14}`, 'ln s1')),
 };
