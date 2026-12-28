@@ -61,6 +61,7 @@ data/map.json                             GENERISANO: uprošćene obale iz OSM-a
 scripts/                                  build, validate, add-route, fetch-data, static-server
 tests/smoke.mjs                           Playwright test; tests/live.mjs proverava objavljen sajt
 app/js/art/bust.js                        portreti; polje `look` u people.json bira kapu, bradu i predmet
+tests/browser.mjs                         pokreće Chromium za sve testove; ako nema onog iz Playwright-a, uzima već instaliran
 docs/DESIGN.md, docs/AUTHORING.md         dizajn sistem; kako se piše i crta sadržaj
 ```
 

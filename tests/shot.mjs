@@ -2,13 +2,13 @@
 // Screenshots for looking at the design. Usage: node tests/shot.mjs <siteDir> <outDir> <hash>[@click selector][+...] ...
 // SIZES=phone,desktop,tv  OPENED=id,id
 import fs from 'node:fs';
-import { chromium } from 'playwright';
+import { launch } from './browser.mjs';
 import { startServer } from '../scripts/static-server.mjs';
 const [dir, out, ...list] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const { server, url } = await startServer(dir);
 const SIZE = { phone: [390, 844], desktop: [1280, 800], tv: [1920, 1080], user: [1892, 873], tablet: [820, 1180], land: [844, 390] };
-const b = await chromium.launch();
+const b = await launch();
 await Promise.all((process.env.SIZES || 'phone,desktop').split(',').map(async (n) => {
   const ctx = await b.newContext({ viewport: { width: SIZE[n][0], height: SIZE[n][1] }, serviceWorkers: 'block', reducedMotion: 'reduce' });
   await ctx.addInitScript((o) => { if (o) localStorage.setItem('baklava:opened', JSON.stringify(o.split(','))); }, process.env.OPENED || '');

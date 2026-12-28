@@ -2,11 +2,11 @@
 // Opens the published site and every branch preview, with every section on their walls.
 // The main site must also get ready for offline use and open again without a network. Usage: node tests/live.mjs <siteUrl>
 import fs from 'node:fs';
-import { chromium } from 'playwright';
+import { launch } from './browser.mjs';
 
 const root = process.argv[2].replace(/\/?$/, '/');
 fs.mkdirSync('test-results', { recursive: true });
-const browser = await chromium.launch();
+const browser = await launch();
 const get = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(`${r.status} ${u}`); return r.text(); };
 const list = await get(`${root}preview/?t=${Date.now()}`).catch(() => '');
 const targets = [['main', root], ...[...list.matchAll(/<li><a href="([^"]+)">/g)].map((m) => [m[1].replace('/', ''), `${root}preview/${m[1]}`])];
