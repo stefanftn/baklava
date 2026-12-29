@@ -48,6 +48,7 @@ const readQuiz = () => {
 export function loadContent() {
   return {
     places: readJson('data/places.json', []),
+    pins: readJson('data/pins.json', []),
     people: readJson('data/people.json', []),
     links: readJson('data/links.json', []),
     presentations: readDir('data/presentations').sort(byOrder),

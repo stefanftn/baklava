@@ -42,6 +42,7 @@ index.html, manifest.webmanifest, sw.js
 app/js, app/css, app/fonts, app/icons     aplikacija
 data/places.json, people.json, links.json mesta, ličnosti, veze (person, place, type)
 data/presentations/<id>.json              prezentacije (slajdovi)
+data/pins.json                            crvene tačke na mapi, samo natpis, bez kartice
 data/routes/<id>.json                     rute; build ih sam pronalazi
 data/serbia.json, rulers.json             Srbija i Carigrad, vladari za klizač
 data/quiz/<tema>.json                     pitanja za kviz

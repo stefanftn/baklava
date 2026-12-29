@@ -38,16 +38,17 @@ const curve = (pts) => pts.slice(1).reduce((d, p, i) => {
   return `${d}C${b[0] + (p[0] - a[0]) * k} ${b[1] + (p[1] - a[1]) * k} ${p[0] - (c[0] - b[0]) * k} ${p[1] - (c[1] - b[1]) * k} ${p[0]} ${p[1]}`;
 }, `M${pts[0]}`);
 
-export function createMap(el, { onPick, label = 'Mapa Istanbula' }) {
+export function createMap(el, { onPick, label = 'Mapa Istanbula', pins = [] }) {
   const places = db.places;
   const at = new Map(places.map((p) => [p.id, p]));
   const [vx, vy, vw, vh] = db.map.view;
   const st = { x: 0, y: 0, k: 1, year: NOW, sel: null, only: null, route: null, step: 0, pad: { t: 0, r: 0, b: 0, l: 0 } };
   el.classList.add('map');
-  el.innerHTML = `<svg class="map-svg" role="group" aria-label="${esc(label)}"><g class="world">${base()}<g class="way"></g></g><g class="marks">${places.map((p) => `<g class="mark" data-id="${p.id}" tabindex="0" role="button"><g class="pic"></g><path class="dot" d="M0-9L9 0 0 9-9 0Z"/><text text-anchor="middle"></text></g>`).join('')}</g><g class="nums"></g></svg>
+  el.innerHTML = `<svg class="map-svg" role="group" aria-label="${esc(label)}"><g class="world">${base()}<g class="way"></g></g><g class="marks">${places.map((p) => `<g class="mark" data-id="${p.id}" tabindex="0" role="button"><g class="pic"></g><path class="dot" d="M0-9L9 0 0 9-9 0Z"/><text text-anchor="middle"></text></g>`).join('')}</g><g class="nums"></g><g class="pins">${pins.map((p) => `<g class="pin"><circle r="7"/><text text-anchor="middle">${esc(p.label)}</text></g>`).join('')}</g></svg>
     <div class="zoom"><button type="button" class="ib" data-z="1.6" aria-label="Uveličaj" title="Uveličaj">${icon('plus')}</button><button type="button" class="ib" data-z=".625" aria-label="Umanji" title="Umanji">${icon('minus')}</button></div>`;
   const svg = el.querySelector('svg'), world = svg.querySelector('.world'), way = svg.querySelector('.way'), nums = svg.querySelector('.nums');
   const marks = new Map([...svg.querySelectorAll('.mark')].map((g) => [g.dataset.id, { g, pic: g.querySelector('.pic'), text: g.querySelector('text'), dot: g.querySelector('.dot'), art: '' }]));
+  const pinMarks = [...svg.querySelectorAll('.pin')];
   let W = 1, H = 1, raf = 0, anim = 0, dead = false;
 
   const minK = () => Math.min((W - 0) / vw, H / vh) * 0.98;
@@ -64,6 +65,15 @@ export function createMap(el, { onPick, label = 'Mapa Istanbula' }) {
   function draw() {
     world.setAttribute('transform', `translate(${st.x} ${st.y}) scale(${st.k})`);
     const s = iconScale(), fs = W > 1700 ? 24 : 17, taken = [], icons = [];
+    // pins are red dots of today: always visible, never tapped, and landmarks make room for them
+    pins.forEach((p, i) => {
+      const g = pinMarks[i], X = p.x * st.k + st.x, Y = p.y * st.k + st.y, w = p.label.length * fs * 0.36;
+      g.classList.toggle('gone', st.year < NOW);
+      if (st.year < NOW) return;
+      g.setAttribute('transform', `translate(${X.toFixed(1)} ${Y.toFixed(1)})`);
+      g.querySelector('text').setAttribute('y', fs + 6);
+      taken.push([X - w, Y - 9, X + w, Y + fs + 10]);
+    });
     const stops = st.route ? st.route.stops.map((x) => x.place) : [];
     const rank = (p) => (p.id === st.sel ? 0 : st.only?.has(p.id) ? 1 : stops.includes(p.id) ? 1 : 1 + p.tier);
     for (const p of [...places].sort((a, b) => rank(a) - rank(b) || a.y - b.y)) {

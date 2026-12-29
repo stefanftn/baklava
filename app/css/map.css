@@ -17,8 +17,10 @@ body:is([data-view=mapa], [data-view=mesto], [data-view=mapa-osoba], [data-view=
 .mark.small .pic, .mark.small text { display: none; } .mark.small .dot { display: block; }
 .mark.dim { opacity: .35; pointer-events: none; }
 .mark.on text { font-family: 'Yeseva One', serif; font-weight: 400; font-size: 20px; fill: #c8321f; }
+.pin { pointer-events: none; } .pin circle { fill: #c8321f; stroke: #fbfdfc; stroke-width: 2.5; }
+.pin text { font: 700 17px 'Alegreya Sans', sans-serif; fill: #c8321f; paint-order: stroke; stroke: #fbfdfc; stroke-width: 4.5; stroke-linejoin: round; }
 .mark:focus-visible { outline: none; } .mark:focus-visible text { fill: #c8321f; } .mark:focus-visible .dot { fill: #c8321f; }
-@media (min-width: 1700px) { .mark text { font-size: 24px; } .mark.on text { font-size: 28px; } }
+@media (min-width: 1700px) { .mark text, .pin text { font-size: 24px; } .mark.on text { font-size: 28px; } }
 .zoom { position: absolute; right: .75rem; top: .75rem; display: flex; flex-direction: column; }
 .zoom .ib + .ib { margin-top: -2px; }
 .has-card .zoom { display: none; }

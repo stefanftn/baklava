@@ -48,6 +48,7 @@ for (const p of c.places) {
   if (words(p.text) > 60) err(w, `text has ${words(p.text)} words`);
   let last = -9999; for (const f of p.phases || []) { year(w, f.year); if (f.year < last) err(w, 'phases are not in order'); last = f.year; }
 }
+for (const p of c.pins) { const w = `pin ${p.id}`; if (!p.label) err(w, 'no label'); if (!(p.lon > 28.88 && p.lon < 29.15 && p.lat > 40.955 && p.lat < 41.225)) err(w, 'outside of the map'); }
 for (const p of c.people) {
   const w = `person ${p.id}`;
   if (!p.name || !p.text) err(w, 'no name or text');

@@ -23,6 +23,7 @@ export function projectContent(content) {
     p.x = x + (p.dx || 0); p.y = y + (p.dy || 0);
     delete p.dx; delete p.dy;
   }
+  for (const p of content.pins) [p.x, p.y] = project(p.lon, p.lat);
   for (const r of content.routes) for (const s of r.stops) if (s.via) s.via = s.via.map(([lon, lat]) => project(lon, lat));
   return content;
 }

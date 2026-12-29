@@ -26,3 +26,5 @@ Odluke donete bez pitanja, da rad ne stoji. Najnovije su na dnu.
 22. **Meni sa tri stavke.** Predlog korisnika: Pločice (samo priče), Mapa, Ostalo (loza, Srbija, šetnje, reči, kviz, o sajtu). Isto važi na svim ekranima, a nove celine idu na „Ostalo“.
 23. **Test bez interneta čeka da se aplikacija smiri.** Posle instalacije aplikacija sama ponovi preuzimanje, i do sekundu kasnije. Test je ponekad pre toga popravio server, pa je dugme „Preuzmi ostatak“ nestalo pre klika. Server sada ostaje pokvaren dok se ti pokušaji ne završe. Aplikacija nije menjana.
 24. **Browser za testove.** Koristi se onaj koji traži Playwright. Ako nije preuzet, kao u okruženju u kom radi Claude, uzima se već instaliran Chromium (`tests/browser.mjs`).
+25. **Čamlidža.** Džamija je na mapi od 2019, kada je otvorena. Izvor je engleski članak Vikipedije. Na uspravnom telefonu početni kadar mape je uži, pa se do nje dođe prevlačenjem udesno.
+26. **Crvena tačka HOTEL.** Na izričitu želju korisnika na mapi stoji tačka sa tim natpisom. Pravilo o privatnosti ostaje: bez imena, adrese i drugih podataka. Tačka se vidi samo na mapi za „Danas“, ne može da se dodirne i nema je u šetnjama.
