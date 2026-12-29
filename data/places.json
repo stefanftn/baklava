@@ -917,6 +917,33 @@
   ]
  },
  {
+  "id": "camlidza",
+  "image": "mesto-camlidza",
+  "name": "Velika džamija Čamlidža",
+  "native": "Büyük Çamlıca Camii",
+  "art": "camlidza",
+  "lon": 29.0708,
+  "lat": 41.0347,
+  "built": 2019,
+  "tier": 2,
+  "sub": "Nova džamija na brdu",
+  "text": "Najveća džamija u Turskoj stoji na brdu i vidi se iz velikog dela grada. Nacrtale su je dve žene, Bahar Mizrak i Hajrije Gul Totu. U nju staje 63.000 vernika. Četiri minareta visoka su 107,1 metar, u spomen na bitku iz 1071. Kupola je široka 34 metra, jer je 34 broj Istanbula na registarskim tablicama.",
+  "phases": [
+   {
+    "year": 2019,
+    "text": "Otvorena"
+   },
+   {
+    "year": 2022,
+    "text": "Muzej islamskih civilizacija"
+   }
+  ],
+  "sources": [
+   "w-camlica-mosque"
+  ],
+  "label": "Čamlidža"
+ },
+ {
   "id": "beogradska-suma", "image": "mesto-beogradska-suma",
   "name": "Beogradska šuma",
   "native": "Belgrad Ormanı",

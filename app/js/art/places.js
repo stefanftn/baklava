@@ -34,6 +34,10 @@ export const PLACE_ART = {
   rustem: () => mosque({ r: 24, min: 1, balc: 1, mh: 68, side: 10, body: 34, w: 32 }) + rep(5, (i) => rosette(-26 + i * 13, -30, 4, 6)),
   sokolu: () => minaret(38, 0, 74, { w: 5.5 }) + dome(0, -34, 25, { drum: 9, ts: 0.8 }) + R(-31, -34, 62, 34, 'w o') + R(-31, -34, 62, 8, 't o') + arch(-9, 0, 18, 24, 'r o') + arch(-5, 0, 10, 16, 'w o') + windows(-27, -6, 2, 5, 11, 3, 'm') + windows(14, -6, 2, 5, 11, 3, 'm') + base(52),
   mihrimah: () => mosque({ r: 27, min: 1, balc: 1, mh: 78, side: 8, body: 34, w: 32, c: 'l' }),
+  // on a hill; four tall minarets with three balconies, two lower ones with two at the outer ends
+  camlidza: () => P('M-60 0C-50-14-34-19 0-19S50-14 60 0Z', 't o') + rep(2, (i) => cypress(i ? 40 : -40, -3, 13) + house(i ? 14 : -26, -2, 12, 8, 'w', 'r')) +
+    rep(2, (i) => { const q = i ? 1 : -1; return minaret(q * 48, -13, 50, { balconies: 2, w: 4 }) + minaret(q * 29, -17, 66, { balconies: 3, w: 4.5 }) + minaret(q * 38.5, -15, 66, { balconies: 3, w: 4.5 }); }) +
+    halfDome(-13, -37, 13, -1) + halfDome(13, -37, 13, 1) + dome(0, -39, 18, { c: 'm', drum: 7, ts: 0.7 }) + R(-30, -38, 60, 21, 'w o') + windows(-26, -24, 7, 4.5, 8, 3.4, 'm') + arch(-5, -17, 10, 14, 'k') + base(60),
   ejup: () => cypress(-56, 0, 50) + cypress(57, 0, 50) + mosque({ r: 20, min: 2, balc: 2, mh: 64, side: 14, body: 26, w: 32, c: 't' }),
   carsija: () => rep(3, (r) => rep(4 - r % 2, (i) => dome(-39 + i * 26 + (r % 2) * 13, -30 - r * 13, 12, { top: '', ribs: 1, c: r % 2 ? 'l' : 't' }))) + R(-52, -32, 104, 32, 'w o') + arch(-14, 0, 28, 30, 'k') + arch(-9, 0, 18, 22, 'r o') + arch(-44, 0, 18, 20, 'p o') + arch(26, 0, 18, 20, 'p o') + base(58),
   misir: () => rep(5, (i) => dome(-40 + i * 20, -34, 9, { top: '', ribs: 1, c: 'l' })) + R(-52, -34, 104, 34, 'w o') + dome(0, -40, 15, { ts: 0.6 }) + R(-17, -40, 34, 40, 'w o') + arch(-10, 0, 20, 28, 'k') + rep(4, (i) => G(P('M-7 0L0-12 7 0Z', i % 2 ? 'r o' : 't o'), [-43, -27, 27, 43][i], -2)) + base(58),
