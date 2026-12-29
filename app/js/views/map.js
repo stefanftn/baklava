@@ -71,7 +71,7 @@ export function render(el, [id], { same, name } = {}) {
       <div class="time"><div class="time-top">${iconButton('prev', 'Prethodna promena u gradu', '', 'data-t="-1"')}<div class="time-motif"></div><div class="time-words" aria-live="polite"><p class="time-year"></p><p class="time-ruler"></p></div>${iconButton('next', 'Sledeća promena u gradu', '', 'data-t="1"')}</div>
       <p class="time-news"></p><input type="range" min="0" max="1000" step="1" aria-label="Godina na mapi"></div>
       <aside class="place-card" hidden aria-label="Mesto"><div class="pc-scroll"></div><a class="ib pc-close" aria-label="Zatvori karticu" title="Zatvori karticu">${icon('close')}</a></aside></div>`;
-    map = createMap(root.querySelector('.map-stage'), { onPick: (p) => { if (p) location.hash = `#/mesto/${p}`; else if (open) location.hash = back(); } });
+    map = createMap(root.querySelector('.map-stage'), { pins: db.pins, onPick: (p) => { if (p) location.hash = `#/mesto/${p}`; else if (open) location.hash = back(); } });
     const r = root.querySelector('.time input');
     r.addEventListener('input', () => { let y = toYear(r.value / 1000); const s = stops.find((q) => Math.abs(toShare(q) * 1000 - r.value) < 3); if (s) y = s; setYear(y, { move: false }); if (open && byId.places.get(open).built > y) location.hash = back(); });
     root.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => jump(Number(b.dataset.t))));

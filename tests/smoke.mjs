@@ -170,6 +170,11 @@ async function player(site, size) {
     // from the menu there is nothing to return to
     await page.goto(`${site.url}#/`); await page.locator('#nav a[data-nav=mapa]').click(); await page.locator('.map-svg').waitFor();
     check(!(await page.locator('.way-back').count()), `player ${size.name}: a way back where there is none`);
+    // red dots: on the map of today, not in the past
+    const pins = () => page.locator('.pin:not(.gone)').count();
+    check(await pins() === content.pins.length, `player ${size.name}: a red dot is missing on the map`);
+    await page.locator('.time [data-t="-1"]').click(); await page.waitForTimeout(100);
+    check(await pins() === 0, `player ${size.name}: a red dot on the map of the past`);
     await page.goto(`${site.url}#/`); await page.locator('.wall').waitFor(); // the stories below start from the wall
   }
   // before and after: the line follows the finger, also far from the middle of the picture, and the slide stays
